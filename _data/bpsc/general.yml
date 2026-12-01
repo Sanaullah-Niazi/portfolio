@@ -11772,3 +11772,2337 @@
   check_again: false
   status: published
   added: '2026-11-27'
+- id: gen-874
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Introduce yourself, and tell us about your parents, siblings and what your father does."
+  answer: ""
+  personal: true
+  tips: "Keep the introduction under a minute: name, district, degree and why you want to teach IT. Answer family questions in one or two plain sentences. If you mention a strong skill (for example app development), expect hard questions on it, so only claim what you can explain."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-875
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is your caste or tribe, where are you originally from, and where did you study Islamiyat?"
+  answer: ""
+  personal: true
+  tips: "Answer briefly and politely. Panels use these to start a conversation about your area, so be ready to talk about your village and district."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-876
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "You said you are a developer. What tools do you use, and what are the security concerns in app development?"
+  answer: ""
+  personal: true
+  tips: "Name the languages and tools you really use, describe one project, and mention basic security: input checks, safe storage of passwords, HTTPS, updates and permissions."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-877
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Why is computer science called a science?"
+  answer: "Because it studies computation in a systematic way, like other sciences: it builds theories (algorithms, complexity, information), tests them through experiments and programs, and uses mathematics and logic. It is the science of how information is processed, not only the study of machines."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Computer_science"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-878
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is science, and how are social, applied, allied and political science different?"
+  answer: "Science is the organised study of the world through observation, experiment and evidence. Natural sciences study nature; social sciences study human society (sociology, economics); applied sciences use scientific knowledge for practical needs (engineering, medicine, computing); allied health sciences support medicine (pharmacy, lab technology, physiotherapy); and political science studies government, the state and politics."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Science", "https://en.wikipedia.org/wiki/Branches_of_science"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-879
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is AI?"
+  answer: "Artificial intelligence is the ability of computer systems to do tasks that normally need human intelligence, such as understanding language, recognising images, solving problems and learning from data."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Artificial_intelligence"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-880
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is generative AI (GenAI)?"
+  answer: "AI that creates new content, such as text, images, audio, video or code, after learning patterns from large amounts of data. Examples are ChatGPT, Gemini and Claude for text, and image generators like DALL-E and Midjourney."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Generative_artificial_intelligence"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-881
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Name the giant companies in AI."
+  answer: "Leading AI companies include OpenAI (ChatGPT), Google and Google DeepMind (Gemini), Microsoft, Meta, Anthropic (Claude), Amazon and Nvidia, which makes the chips most AI models are trained on. China has Baidu, Alibaba and DeepSeek."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Artificial_intelligence_industry_in_the_United_States", "https://en.wikipedia.org/wiki/Nvidia"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-882
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What are the main functions of a computer, and what do the CU and ALU do?"
+  answer: "A computer does four main jobs: input, processing, storage and output. In the CPU, the control unit (CU) fetches instructions, decodes them and directs all parts of the computer, while the arithmetic logic unit (ALU) does the calculations (add, subtract) and logical comparisons (greater than, equal to)."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Central_processing_unit", "https://en.wikipedia.org/wiki/Arithmetic_logic_unit"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-883
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is Islam, and what are the Arkan-e-Islam?"
+  answer: "Islam means submission to the will of Allah, from the root s-l-m, which also gives salam (peace). Its five pillars are Shahadah, Salah, Zakat, Sawm (fasting in Ramadan) and Hajj."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://sunnah.com/bukhari:8", "https://quran.com/3/19"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-884
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is the difference between Haqooq-ul-Allah and Haqooq-ul-Ibad?"
+  answer: "Haqooq-ul-Allah are the rights of Allah, such as believing in Him and worshipping Him through prayer, fasting and Hajj. Haqooq-ul-Ibad are the rights of people, such as honesty, justice, kindness to parents and neighbours, and not harming others. Scholars teach that Allah may forgive His own rights, but a wrong done to a person is not forgiven until that person forgives it."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://sunnah.com/bukhari:2449", "https://sunnah.com/muslim:2581"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-885
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Why do we focus on worship but neglect the rights of people and good character? Why is the West ahead in morality in some areas?"
+  answer: ""
+  personal: true
+  tips: "Stay calm and balanced; this is a test of your thinking. Say that Islam joins worship and character (the Prophet ﷺ was sent to perfect good character), admit the gap in our practice, and suggest education and example as the cure. Avoid insulting anyone."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-886
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What was the Objectives Resolution?"
+  answer: "A resolution moved by Prime Minister Liaquat Ali Khan and passed by the Constituent Assembly on 12 March 1949. It declared that sovereignty belongs to Allah and that the constitution would follow democracy, freedom, equality and social justice as taught by Islam. It is the preamble of the constitutions and, since 1985, a working part of the 1973 Constitution (Article 2A). Do not mix it up with the One Unit scheme (1955) or the Bogra Formula (1953)."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Objectives_Resolution"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-887
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Which countries are Pakistan's neighbours?"
+  answer: "India to the east, China to the north-east, Afghanistan to the north-west and west, and Iran to the south-west. The Arabian Sea is to the south. Tajikistan is very close in the north, separated only by Afghanistan's narrow Wakhan Corridor."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Borders_of_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-888
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Why is Russia at war with Ukraine?"
+  answer: "Russia annexed Crimea in 2014 and launched a full-scale invasion of Ukraine on 24 February 2022. Russia says it acted over security fears, especially NATO's expansion towards its borders, and over Russian speakers in eastern Ukraine. Ukraine and most UN members call it a violation of Ukraine's sovereignty. Keep your answer factual and neutral."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-889
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is Bab-el-Mandeb, and between which countries does it lie?"
+  answer: "Bab-el-Mandeb (\"gate of grief\") is a narrow strait that joins the Red Sea to the Gulf of Aden and the Indian Ocean. It lies between Yemen on the Arabian Peninsula and Djibouti and Eritrea in the Horn of Africa. Much of the world's shipping to and from the Suez Canal passes through it."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Bab-el-Mandeb"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-890
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is Nvidia, and why is it in the news?"
+  answer: "Nvidia is an American company that designs GPUs (graphics processing units). Its chips are used to train and run most AI models, so the AI boom made it one of the world's most valuable companies. It is often in the news over AI demand and US limits on selling advanced chips to China."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Nvidia"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-891
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "In which Ghazwa was the Prophet's ﷺ tooth broken, and who fought in it?"
+  answer: "In the Battle of Uhud, in Shawwal 3 AH (625 CE), near Mount Uhud north of Madinah. The Muslims of Madinah, about 700, fought the Quraysh of Makkah, about 3,000, led by Abu Sufyan. A tooth of the Prophet ﷺ was broken and he was wounded in the face."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Battle_of_Uhud", "https://sunnah.com/muslim:1791"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-892
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Which is the hottest city in the world?"
+  answer: "There is no single official answer. Jacobabad in Sindh, Pakistan, is often called one of the hottest cities on Earth, with summer days above 50 °C. Kuwait City and Ahvaz in Iran also reach about 50 to 54 °C. The highest air temperature ever recorded, 56.7 °C, was in Death Valley, USA."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Jacobabad", "https://en.wikipedia.org/wiki/Highest_temperature_recorded_on_Earth"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-893
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Which country held elections yesterday, and who won?"
+  answer: ""
+  personal: true
+  tips: "Panels ask about news from the day before. Read the international headlines the night before your interview and remember the country, date and winner."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-894
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "How many seats are there in the Balochistan Provincial Assembly?"
+  answer: "65 seats: 51 general seats, 11 reserved for women and 3 for non-Muslims."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Provincial_Assembly_of_Balochistan"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-895
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "How many seats are there in the Senate and the National Assembly?"
+  answer: "The National Assembly (lower house) has 336 seats: 266 general, 60 reserved for women and 10 for non-Muslims. The Senate (upper house) has 96 seats: 23 for each province (14 general, 4 women, 4 technocrats and ulema, 1 non-Muslim) and 4 for Islamabad."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/National_Assembly_of_Pakistan", "https://en.wikipedia.org/wiki/Senate_of_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-896
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is the difference between the upper house and the lower house?"
+  answer: "The National Assembly (lower house) is elected directly by the people for five years; it elects the Prime Minister and has the final say on the budget (money bills). The Senate (upper house) is elected indirectly by the provincial assemblies, gives every province equal seats, and is never dissolved: half its members retire every three years."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Parliament_of_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-897
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is IT, and what does IT as a school subject cover?"
+  answer: "Information technology is the use of computers, software and networks to store, process and share information. As a subject it covers computer basics, hardware and software, MS Office, internet and email, safe and ethical use, basic programming, databases and networks."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Information_technology"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-898
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is ChatGPT?"
+  answer: "ChatGPT is an AI chatbot made by OpenAI, launched on 30 November 2022. It is built on a large language model and can answer questions, write and summarise text, translate and help with code in a conversation."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/ChatGPT"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-899
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "If an AI model doesn't have the information you ask for, how does it respond?"
+  answer: "A well-designed model should say it does not know or that its information may be out of date. But AI models can also \"hallucinate\", giving a confident but wrong answer, because they predict likely words rather than look up facts. That is why AI answers must be checked against reliable sources."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-900
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What does \"primary\" in primary school mean?"
+  answer: "Primary means first or basic. Primary school (classes 1 to 5 in Pakistan) is the first stage of formal education, the foundation (bunyad) on which all later learning is built."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Primary_school"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-901
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is the literal meaning of Islam?"
+  answer: "Islam literally means submission and obedience, from the Arabic root s-l-m, which also means peace and safety. A Muslim is one who submits to Allah."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://quran.com/3/19", "https://en.wikipedia.org/wiki/Islam"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-902
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Tell us about Namaz, and what does the word mean?"
+  answer: "Namaz is a Persian word; the Quranic word is Salah, which literally means prayer, supplication or connection. It is the second pillar of Islam: five prayers a day (Fajr, Zuhr, Asr, Maghrib, Isha), offered facing the Kaaba after wudu. The Quran says prayer keeps a person away from indecency and evil (Al-Ankabut 29:45)."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://quran.com/29/45", "https://en.wikipedia.org/wiki/Salah"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-903
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "When were the five daily prayers made fard, and was there prayer before that?"
+  answer: "The five daily prayers were made fard on the night of Mi'raj, about a year before the Hijrah. Before that, the Prophet ﷺ and the early Muslims already prayed, for example at night (Surah Al-Muzzammil) and in the morning and evening, but the five fixed prayers came with Mi'raj."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://sunnah.com/bukhari:349", "https://quran.com/73/1-4"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-904
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What does fasting (roza) mean, and why do we fast?"
+  answer: "Roza (sawm) literally means to abstain. It is staying away from food, drink and marital relations from dawn to sunset in Ramadan with the intention of worship. We fast because Allah commanded it so that we may gain taqwa (Al-Baqarah 2:183); it also teaches patience and sympathy for the poor."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://quran.com/2/183"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-905
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What does Hajj mean, and what are its faraiz?"
+  answer: "Hajj literally means to intend or set out for a place. It is the pilgrimage to the Kaaba in Dhul Hijjah. In Hanafi fiqh its three faraiz are Ihram, Wuquf-e-Arafat on 9 Dhul Hijjah, and Tawaf-e-Ziyarat."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://quran.com/3/97", "https://en.wikipedia.org/wiki/Hajj"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-906
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Who can create a new province in Pakistan?"
+  answer: "Under Article 239(4) of the Constitution, a province's boundaries can only be changed by a constitutional amendment passed by a two-thirds majority in both the National Assembly and the Senate, and also approved by two-thirds of the assembly of the province concerned."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Constitution_of_Pakistan", "https://en.wikipedia.org/wiki/Proposed_provinces_and_territories_of_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-907
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Should new provinces be made?"
+  answer: ""
+  personal: true
+  tips: "This is an opinion question on a sensitive topic. Give a short, balanced view (better administration on one side, cost and national unity on the other), mention that the Constitution decides the process, and avoid party politics."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-908
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is AI, and how does it work?"
+  answer: "AI is computer systems doing tasks that need human-like intelligence. Most modern AI uses machine learning: a model is trained on large amounts of data, finds patterns in it, and then uses those patterns to make predictions or decisions on new data, like recognising a face or answering a question."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Machine_learning"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-909
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "How is AI used in health?"
+  answer: "AI reads X-rays, CT scans and other images to spot disease early, helps doctors diagnose, predicts outbreaks, speeds up drug discovery, powers health chatbots and manages hospital records. Doctors still make the final decisions."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Artificial_intelligence_in_healthcare"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-910
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "How do self-driving cars work?"
+  answer: "They use sensors (cameras, radar, lidar, GPS) to see the road, and AI software to recognise lanes, cars, people and signs, plan a route and control steering, speed and brakes. Most cars on the road today are only partly automated and still need a human driver."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Self-driving_car"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-911
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is a chip?"
+  answer: "A chip (integrated circuit or microchip) is a small piece of silicon carrying millions or billions of tiny transistors. Chips work as processors (CPU, GPU), memory and controllers in computers, phones, cars and almost every electronic device."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Integrated_circuit"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-912
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is a sensor?"
+  answer: "A device that detects something in its surroundings, such as heat, light, motion, sound or pressure, and turns it into a signal a computer can read. Examples are a phone's touch screen, a thermostat and a motion detector."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Sensor"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-913
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Which districts make up Loralai division, and what are Loralai's borders?"
+  answer: "Loralai division, created in 2021 from Zhob division, has four districts: Loralai, Barkhan, Musakhel and Duki. Zhob division now has Zhob, Killa Saifullah and Sherani. For the borders of Loralai, check a recent map, because several districts in the area have been split in recent years."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Loralai_Division", "https://en.wikipedia.org/wiki/Zhob_Division"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-914
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is local government, and what does \"local\" mean?"
+  answer: "Local means belonging to a particular area or place. Local government is the third tier of government, after federal and provincial, run by elected councils in districts, towns and union councils for local services like sanitation, streets and small schools. Article 140A of the Constitution requires every province to set it up."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Local_government_in_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-915
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "How would you explain the computer to children?"
+  answer: "Start with what they know: a computer is a machine that takes our instructions, works on them and gives results, like a very fast and obedient helper. Show the real parts (keyboard, mouse, screen), compare input, processing and output to eating, digesting and doing work, and let them try simple tasks right away."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Computer"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-916
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "How many faraiz are there in wudu?"
+  answer: "Four: washing the face, washing both arms up to and including the elbows, wiping a quarter of the head, and washing both feet up to and including the ankles (Al-Ma'idah 5:6)."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://quran.com/5/6"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-917
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is \"Toor Ghar\" in Killa Saifullah district, and why is Killa Saifullah called by that name?"
+  answer: ""
+  personal: true
+  tips: "Panels ask about the history and geography of your own district. Learn the origin of its name, its main mountains, valleys and tribes, and its history, from the district government website or reliable books."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-918
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is the difference between a browser and a search engine?"
+  answer: "A browser is software on your device that opens web pages, such as Chrome, Firefox or Edge. A search engine is a website that finds pages for you, such as Google or Bing. You open a search engine inside a browser."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Web_browser", "https://en.wikipedia.org/wiki/Search_engine"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-919
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is the difference between the internet and the WWW?"
+  answer: "The internet is the global network of connected computers. The World Wide Web is one service on it: web pages linked by hyperlinks and opened in a browser through HTTP. Email and video calls use the internet but are not the Web."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/World_Wide_Web"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-920
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is scrolling on a computer?"
+  answer: "Moving the content on a screen up, down or sideways to see parts that do not fit, using the mouse wheel, scroll bar, arrow keys or a swipe on a touchscreen."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Scrolling"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-921
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is cloud computing?"
+  answer: "Using storage, software and servers over the internet instead of on your own computer, for example Google Drive, Gmail and Microsoft 365. You can reach your files from anywhere and use only what you need."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Cloud_computing"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-922
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Tell us about the 1956 Constitution."
+  answer: "Pakistan's first constitution, in force from 23 March 1956, which made Pakistan an Islamic Republic. It had a parliamentary system with a one-house National Assembly, parity between East and West Pakistan (One Unit in the west), and Iskander Mirza became the first President. It was abrogated when martial law was imposed on 7 October 1958."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Constitution_of_Pakistan_of_1956"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-923
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is information, and what is technology?"
+  answer: "Information is data that has been processed and organised so that it has meaning, for example a list of marks turned into a class average. Technology is the use of scientific knowledge to make tools and systems that solve practical problems. Information technology joins the two."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Information", "https://en.wikipedia.org/wiki/Technology"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-924
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is an HDD, and what is an SSD?"
+  answer: "Both are storage devices. An HDD (hard disk drive) stores data on spinning magnetic disks read by a moving arm; it is cheaper and large but slower. An SSD (solid-state drive) stores data on flash memory chips with no moving parts; it is much faster, quieter and tougher, but costs more per gigabyte."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Hard_disk_drive", "https://en.wikipedia.org/wiki/Solid-state_drive"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-925
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What are the impacts of AI?"
+  answer: "Positive: faster work, better medical diagnosis, personal learning, translation and new jobs in tech. Negative: some jobs replaced, fake videos and misinformation, privacy risks, bias in decisions and over-dependence. The key is to use it responsibly and teach students to check its answers."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-926
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What if control of nuclear weapons were handed over to AI?"
+  answer: ""
+  personal: true
+  tips: "Give a careful view: decisions about nuclear weapons must stay with humans, because AI can make errors, be hacked or misread a situation. Mention that many countries support keeping human control over such decisions."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-927
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Compare communication through fibre optic cable and satellite."
+  answer: "Fibre optic cables send data as light through glass fibres: very fast, high capacity and low delay, but costly to lay over long or rough land. Satellites send signals from space: they reach remote mountains and deserts, but have more delay, less capacity and are affected by weather. Most internet traffic, including under the sea, goes through fibre."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Optical_fiber", "https://en.wikipedia.org/wiki/Communications_satellite"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-928
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is a firewall, and what is an antivirus?"
+  answer: "A firewall is a security system, hardware or software, that checks network traffic and blocks connections that break its rules, like a guard at the gate. An antivirus is software that scans files and programs on your computer to find and remove malware. A firewall stops attacks coming in; an antivirus cleans what got in."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Firewall_(computing)", "https://en.wikipedia.org/wiki/Antivirus_software"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-929
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is system software, and what is application software?"
+  answer: "System software runs the computer itself, such as the operating system (Windows, Linux) and drivers. Application software does tasks for the user, such as MS Word, Excel or a browser, and runs on top of the system software."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/System_software", "https://en.wikipedia.org/wiki/Application_software"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-930
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "When did Balochistan become a province, and which states were there before?"
+  answer: "Balochistan became a full province on 1 July 1970, when One Unit was dissolved. Before 1947 it had British-ruled Chief Commissioner's Province and four princely states: Kalat, Kharan, Makran and Las Bela. The four states joined Pakistan in 1948 and formed the Balochistan States Union in 1952, before One Unit in 1955."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Balochistan,_Pakistan", "https://en.wikipedia.org/wiki/Baluchistan_States_Union"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-931
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Which is a big dam of Balochistan?"
+  answer: "Mirani Dam in Kech district, on the Dasht River about 30 miles west of Turbat, completed in 2006, is one of the largest. Other important dams include Sabakzai Dam in Zhob and Hingol Dam, which is under construction."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Mirani_Dam"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-932
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What does Fort Munro mean, and why is it called that?"
+  answer: "Fort Munro is a hill station in Dera Ghazi Khan district, Punjab, in the Sulaiman Mountains. It is named after Colonel Andrew Munro, a British officer, and was set up in 1866 by Sir Robert Sandeman. A \"fort\" is a strong building for defence and for housing soldiers."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Fort_Munro"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-933
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Why are humans called Ashraf-ul-Makhluqat (the best of creation)?"
+  answer: "Because Allah honoured the children of Adam (Al-Isra 17:70), created them in the best form (At-Tin 95:4), and gave them intellect, free will and knowledge. He made Adam (AS) His khalifa on earth (Al-Baqarah 2:30) and the angels bowed to him."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://quran.com/17/70", "https://quran.com/95/4", "https://quran.com/2/30"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-934
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Where was the first revelation revealed, and who was Waraqa bin Nawfal?"
+  answer: "The first revelation came in the cave of Hira on Jabal al-Nur near Makkah, in 610 CE. Waraqa bin Nawfal was Hazrat Khadija's (RA) cousin, an elderly Christian scholar who knew the earlier scriptures. When she took the Prophet ﷺ to him, he said this was the same angel who came to Hazrat Musa (AS) (Sahih al-Bukhari 3)."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://sunnah.com/bukhari:3"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-935
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What were the Pledges of Aqabah (Bait-e-Aqabah)?"
+  answer: "Two pledges given to the Prophet ﷺ by people of Yathrib (Madinah) at Aqabah near Mina. In 621 CE, 12 people pledged to worship Allah alone and live morally. In 622 CE, about 73 men and 2 women pledged to protect him, which opened the way for the Hijrah."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Pledges_at_al-Aqabah"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-936
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is the Indus Waters Treaty between Pakistan and India?"
+  answer: "Signed in Karachi on 19 September 1960 with the World Bank's help. It gave the three eastern rivers (Ravi, Beas, Sutlej) to India and the three western rivers (Indus, Jhelum, Chenab) mainly to Pakistan, to settle water disputes after partition. In April 2025 India said it was holding the treaty \"in abeyance\", which Pakistan rejected, saying stopping its water would be an act of war."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Indus_Waters_Treaty"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-937
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is computer science?"
+  answer: "Computer science is the study of computation and information: algorithms, programming, data structures, how computers and networks work, and how to solve problems with them. It covers both theory and building real software."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Computer_science"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-938
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is software, and what is hardware?"
+  answer: "Hardware is all the physical parts of a computer you can touch, such as the CPU, RAM, keyboard and monitor. Software is the programs and instructions that tell the hardware what to do, such as Windows and MS Word."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Software", "https://en.wikipedia.org/wiki/Computer_hardware"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-939
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Is RAM hardware or software?"
+  answer: "Hardware. RAM is a physical memory chip on the motherboard that holds running programs and data. It is volatile, so it loses its contents when the power goes off."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Random-access_memory"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-940
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Can we use a computer without an internet connection?"
+  answer: "Yes. The internet is only needed to connect with other computers online. Without it you can still type documents, make spreadsheets, run installed software, play offline games, write programs and use files stored on the computer."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Computer"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-941
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What are the parts of hardware, and how many types of hardware are there?"
+  answer: "Hardware is usually grouped into input devices (keyboard, mouse), processing devices (CPU, motherboard), memory and storage devices (RAM, hard disk, SSD), output devices (monitor, printer) and communication devices (modem, network card)."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Computer_hardware"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-942
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Who is the father of the computer mouse, and who is the father of the computer?"
+  answer: "Douglas Engelbart invented the computer mouse in the 1960s; it was first shown in 1968. Charles Babbage is called the father of the computer for designing the Analytical Engine in the 1830s."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Douglas_Engelbart", "https://en.wikipedia.org/wiki/Charles_Babbage"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-943
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What is a database?"
+  answer: "A database is an organised collection of data stored so it can be easily searched, updated and managed, usually through a database management system (DBMS) like MySQL, Oracle or MS Access. A school's student records are an example."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Database"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-944
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What are the main organs of the United Nations?"
+  answer: "The UN has six principal organs: the General Assembly, the Security Council, the Economic and Social Council (ECOSOC), the Trusteeship Council (inactive since 1994), the International Court of Justice and the Secretariat."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://www.un.org/en/about-us/main-bodies"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-945
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Who went to space from Pakistan, and through which country?"
+  answer: "Muhammad Zeeshan Ali, Pakistan's first astronaut, nominated through SUPARCO. He went with China, flying to China's Tiangong space station on the Shenzhou-24 mission in November 2026."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Shenzhou_24", "https://www.aljazeera.com/news/2026/11/25/pakistan-rejoices-as-countrys-first-astronaut-enters-orbit"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-946
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "What was Muakhat?"
+  answer: "The brotherhood the Prophet ﷺ set up in Madinah soon after the Hijrah (1 AH), pairing each Muhajir from Makkah with an Ansari of Madinah, who shared homes and wealth with them. For example, Hazrat Abdur Rahman bin Auf (RA) was paired with Hazrat Saad bin Rabi (RA)."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://sunnah.com/bukhari:2048"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-947
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "When was the Battle of Badr, and was fasting already fard then?"
+  answer: "Badr was fought on 17 Ramadan 2 AH (March 624 CE). Yes: fasting in Ramadan was made fard in Sha'ban 2 AH, so Badr happened in the very first Ramadan of obligatory fasting."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Battle_of_Badr", "https://quran.com/2/183-185"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-948
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "Explain Tauheed."
+  answer: "Tauheed is belief in the oneness of Allah: He is one in His being, has no partner in His attributes, is the only one who deserves worship, and is the Lord of everything. Surah Al-Ikhlas sums it up. It is the first and most basic belief of Islam."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://quran.com/112"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-949
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 30 Nov 2026"
+  question: "How many constitutions has Pakistan had, and how many fundamental rights does the 1973 Constitution give?"
+  answer: "Three: 1956, 1962 and 1973, plus the interim constitution of 1972 and the Government of India Act 1935 used as an interim law until 1956. In the 1973 Constitution the fundamental rights are in Articles 8 to 28, such as security of person, equality, freedom of speech and religion, and the right to education (Article 25A)."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Constitution_of_Pakistan", "https://en.wikipedia.org/wiki/Fundamental_rights_in_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-950
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "Introduce yourself, and tell us where you live and about your area."
+  answer: ""
+  personal: true
+  tips: "Expect up to ten minutes on your own area: the origin of its name, its crops, its minerals and its problems. Learn these well before the interview, and link them to how IT education could help young people there earn."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-951
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "How is the grade of chromite ore found?"
+  answer: "Chromite is graded by testing a sample in a lab for its chromium oxide (Cr2O3) content and its chromium-to-iron ratio. Ore with a high Cr2O3 percentage and a high Cr:Fe ratio is metallurgical grade, used to make stainless steel; lower grades go to chemicals and refractory bricks. Balochistan's chromite comes mainly from Muslim Bagh in Killa Saifullah."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Chromite"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-952
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What IT education can you give young people in your area so they can earn an income?"
+  answer: ""
+  personal: true
+  tips: "Give practical skills that work with slow internet: typing and office work, graphic design, data entry, basic web pages, mobile repair, and how freelancing platforms work. Mention safe payment and honest work."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-953
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What is IT pedagogy?"
+  answer: "IT pedagogy is the method of teaching IT: planning lessons, explaining concepts with examples, hands-on lab practice, project work and assessing skills. It also means using technology to improve teaching in any subject."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Pedagogy"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-954
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What is a flipped classroom?"
+  answer: "Students learn new content at home through short videos or readings, and class time is used for practice, discussion and problem solving with the teacher's help. It reverses the usual \"lecture in class, homework at home\" model."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Flipped_classroom"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-955
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "When was ChatGPT launched, and what is special about 30 November in AI?"
+  answer: "OpenAI launched ChatGPT to the public on 30 November 2022. It reached about 100 million users within two months, which started the worldwide generative AI boom. So 30 November is remembered as ChatGPT's birthday."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/ChatGPT"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-956
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "How is AI relevant to your area?"
+  answer: ""
+  personal: true
+  tips: "Give two or three local examples: weather and crop advice for farmers, translation and learning apps for students, telemedicine for remote villages. Add one risk, such as misinformation."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-957
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "How can children be protected from the harms of the flood of information online?"
+  answer: "Teach digital literacy: check the source, compare with trusted sites and spot fake news. Use parental controls and safe search, set screen-time limits, keep devices in shared spaces, and talk openly so children report what upsets them. Teachers should model careful use themselves."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Digital_literacy", "https://en.wikipedia.org/wiki/Parental_controls"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-958
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What is the Single National Curriculum?"
+  answer: "A federal programme launched in 2021 to give one common curriculum to all school types in Pakistan (public, private and madrassa), starting with classes 1 to 5, to reduce inequality in education. Since education is a provincial subject, each province decides how to adopt it."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Single_National_Curriculum"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-959
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What was the Cold War?"
+  answer: "The long rivalry from about 1947 to 1991 between the USA with its allies (NATO) and the Soviet Union with its allies (Warsaw Pact). They never fought each other directly but competed through an arms race, the space race, spying and proxy wars. It ended when the Soviet Union broke up in 1991."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Cold_War"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-960
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "Are recent US tariffs on many countries part of a cold war?"
+  answer: "Not a cold war in the classic sense, which was a military and ideological rivalry. Tariffs are taxes on imports, so they are better called a trade war or economic warfare. Some experts do describe US-China rivalry in trade and technology as a \"new cold war\". Give a balanced, neutral answer."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Trade_war", "https://en.wikipedia.org/wiki/Second_Cold_War"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-961
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What is economic warfare, and what is cyber warfare?"
+  answer: "Economic warfare is weakening a rival country through its economy, using sanctions, tariffs, trade bans and blocking access to finance. Cyber warfare is attacking a country's computer systems, such as hacking power grids, banks or government networks, spying on data or spreading disinformation."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Economic_warfare", "https://en.wikipedia.org/wiki/Cyberwarfare"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-962
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "When was the first moon landing?"
+  answer: "On 20 July 1969, by NASA's Apollo 11. Neil Armstrong was the first person to walk on the Moon, followed by Buzz Aldrin, while Michael Collins stayed in orbit."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Apollo_11"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-963
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "Tell us about the recent Chinese space mission."
+  answer: "In November 2026 China's Shenzhou-24 mission flew to the Tiangong space station from Jiuquan. It carried Pakistan's first astronaut, Muhammad Zeeshan Ali, as a payload specialist, the first foreign astronaut to visit China's space station."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Shenzhou_24", "https://www.aljazeera.com/news/2026/11/25/pakistan-rejoices-as-countrys-first-astronaut-enters-orbit"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-964
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "How does a country block another country's online content?"
+  answer: "Methods include DNS blocking (the website's name does not resolve), IP blocking, URL and keyword filtering, deep packet inspection, and asking platforms like YouTube or Netflix to geo-block content in that country. Users sometimes get around it with VPNs."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Internet_censorship", "https://en.wikipedia.org/wiki/Geo-blocking"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-965
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What is the difference between big-data recommendations, AI suggestions and information access control?"
+  answer: "Big-data recommendations suggest content based on patterns in what millions of users clicked or watched. AI suggestions go further, predicting or generating content for you personally from your behaviour. Access control is different: it decides who is allowed to see or change information, using permissions and passwords, rather than what is shown."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Recommender_system", "https://en.wikipedia.org/wiki/Access_control"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-966
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What are social media parental controls?"
+  answer: "Tools that let parents manage children's online use: age-appropriate accounts, limits on screen time, approval of downloads, filtering content and seeing who the child talks to. Apps like Google Family Link and YouTube Kids offer them. They work best together with open conversation."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Parental_controls"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-967
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What is the Great Firewall of China?"
+  answer: "China's system of laws and technologies that controls and censors the internet inside the country. It blocks many foreign sites and apps, such as Google, Facebook and YouTube, and filters content using methods like DNS and IP blocking and deep packet inspection."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Great_Firewall"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-968
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What is the difference between CDN content blocking and a firewall?"
+  answer: "A CDN (content delivery network) stores copies of websites on servers around the world; it can block or geo-restrict content at its servers based on where the user is. A firewall sits on a network or device and filters incoming and outgoing traffic based on security rules. A CDN controls delivery of content; a firewall protects a network."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Content_delivery_network", "https://en.wikipedia.org/wiki/Firewall_(computing)"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-969
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What happened on 30 November in history?"
+  answer: ""
+  personal: true
+  tips: "Panels often ask about the interview date. The night before, check a \"this day in history\" list and remember one or two items, especially any IT one (for 30 November: ChatGPT launched in 2022)."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-970
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What is Arfa Karim famous for?"
+  answer: "Arfa Karim Randhawa was a Pakistani computer prodigy who became the world's youngest Microsoft Certified Professional in 2004, at age 9. She received the President's Pride of Performance award, and died in 2012 at 16. The Arfa Software Technology Park in Lahore is named after her."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Arfa_Karim"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-971
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "Where does the Nile begin and end, and what is its Islamic significance?"
+  answer: "The Nile is the longest river in Africa. The White Nile flows from the Lake Victoria region and the Blue Nile from Lake Tana in Ethiopia; they meet at Khartoum and the river empties into the Mediterranean Sea in Egypt. In the Quran, the mother of Hazrat Musa (AS) was told to place her baby in the river, which carried him to Pharaoh's palace (Ta-Ha 20:39, Al-Qasas 28:7)."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Nile", "https://quran.com/28/7"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-972
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "What skills do you have, and have you earned any money from them?"
+  answer: ""
+  personal: true
+  tips: "Be honest and specific: name your real skills, one project or job, and any income. If you have not earned yet, say how you plan to use the skills and teach them to students."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-973
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "Where is the Sulaiman Range?"
+  answer: "The Sulaiman Mountains run north to south where Balochistan, Khyber Pakhtunkhwa and Punjab meet, west of the Indus. Its highest peak is Takht-e-Sulaiman, about 3,487 m. Fort Munro is on the Punjab side, and Zhob, Sherani, Musakhel and Barkhan districts are on the Balochistan side."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Sulaiman_Mountains"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-974
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "Where does the Indus River begin?"
+  answer: "In western Tibet (China), near Mount Kailash and Lake Mansarovar. It flows through Ladakh into Gilgit-Baltistan, then south through the length of Pakistan, and enters the Arabian Sea near Thatta in Sindh. It is about 3,180 km long."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Indus_River"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-975
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "Which program did two Pakistani brothers make?"
+  answer: "Brothers Basit and Amjad Farooq Alvi of Lahore wrote \"Brain\" in 1986, the first computer virus for IBM PCs, not an antivirus. They said they made it to protect their medical software from piracy. They later founded Brain Telecommunication, an internet service provider."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Brain_(computer_virus)"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-976
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 30 Nov 2026"
+  question: "How many continents are there?"
+  answer: "Seven: Asia (largest), Africa, North America, South America, Antarctica, Europe and Australia (Oceania, smallest). Scientists believe they were once joined in one supercontinent, Pangaea, which broke apart about 200 million years ago."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Continent"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-977
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Where are you from? What does the name of your area (for example Duki or Loralai) mean, and what is its history?"
+  answer: ""
+  personal: true
+  tips: "Learn the origin of your district's name, its famous places, its minerals (for example coal in Duki), its tribes, and when and why the British came to the area. Panels in Zhob division ask this often."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-978
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Where is Thal Chotiali?"
+  answer: "Thal Chotiali is a plain and historic area in the Duki and Loralai region of north-eastern Balochistan. The British passed through it on their route to Kandahar in 1878-1879, and it became part of British Balochistan."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Duki_District"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-979
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Why did the British come to Balochistan?"
+  answer: "Mainly for strategy: to secure routes to Afghanistan during the Anglo-Afghan wars (from 1839) and to block Russian influence in the \"Great Game\". Sir Robert Sandeman made treaties with Kalat and the tribes in 1876, and the area became British Balochistan in 1887."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Balochistan,_Pakistan", "https://en.wikipedia.org/wiki/Robert_Groves_Sandeman"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-980
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "What do matric, middle and intermediate mean?"
+  answer: "Middle is the stage between primary and secondary school (classes 6 to 8). Matric comes from matriculation, which originally meant being enrolled in a university; in Pakistan it is the class 10 exam. Intermediate is the stage between school and university (classes 11 and 12, FA or FSc)."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Education_in_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-981
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "What is the meaning of Namaz, and why do we pray?"
+  answer: "Namaz is the Persian word for Salah, which literally means prayer or connection. We pray because Allah commanded it (Al-Baqarah 2:43), to remember Him (Ta-Ha 20:14) and to be kept away from evil (Al-Ankabut 29:45)."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://quran.com/20/14", "https://quran.com/29/45"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-982
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "What is the purpose of fasting?"
+  answer: "To gain taqwa, consciousness of Allah (Al-Baqarah 2:183). It also teaches self-control and patience, makes us feel the hunger of the poor, and brings forgiveness of sins."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://quran.com/2/183", "https://sunnah.com/bukhari:38"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-983
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Who is your sardar, and what does your father do?"
+  answer: ""
+  personal: true
+  tips: "Answer briefly and respectfully, without praising or criticising anyone. Move back to your education and goals."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-984
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Which countries lie to Pakistan's east, west, north and south?"
+  answer: "East: India. West: Iran and Afghanistan. North: China, with Afghanistan to the north-west. South: there is no country, only the Arabian Sea."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Borders_of_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-985
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "What is the difference between HTTP and HTTPS?"
+  answer: "Both carry web pages between a server and a browser. HTTPS is the secure version: it encrypts the data with TLS so others cannot read or change it, and browsers show a padlock. HTTP uses port 80, HTTPS port 443."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://developer.mozilla.org/en-US/docs/Glossary/HTTPS"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-986
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "What are the ALU and the LU?"
+  answer: "The arithmetic logic unit (ALU) is the part of the CPU that does arithmetic (add, subtract, multiply, divide) and logic operations (AND, OR, NOT, comparisons). Its \"logic unit\" is the part that does the logical operations and comparisons; it is usually built into the ALU."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Arithmetic_logic_unit"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-987
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "What is a computer, and what are its components?"
+  answer: "A computer is an electronic machine that takes input, processes it according to a program, stores data and gives output. Its main components are input devices, the CPU (control unit and ALU), memory (RAM and ROM), storage (hard disk or SSD), output devices and the motherboard that connects them."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Computer_hardware"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-988
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Which country won the 2026 FIFA World Cup?"
+  answer: "Spain. They beat Argentina 1-0 after extra time in the final on 19 July 2026, with Ferran Torres scoring the winner. Argentina's Enzo Fernandez was sent off in stoppage time. The 2026 tournament was hosted by the USA, Canada and Mexico, and was the first with 48 teams."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://www.espn.com/story/_/id/49397462", "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-989
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Who was Hazrat Umm Hani (RA)?"
+  answer: "Umm Hani bint Abi Talib (RA) was the cousin of the Prophet ﷺ, daughter of his uncle Abu Talib and sister of Hazrat Ali (RA). She accepted Islam at the conquest of Makkah. Some narrations say the Prophet ﷺ was at her house on the night of Isra and Mi'raj."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Umm_Hani_bint_Abi_Talib"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-990
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Explain the Prophet's ﷺ journey of Mi'raj."
+  answer: "In one night, about a year before the Hijrah, the Prophet ﷺ was taken on Buraq with Jibrail (AS) from Masjid al-Haram to Masjid al-Aqsa in Jerusalem (Isra), where he led the prophets in prayer. Then he rose through the seven heavens (Mi'raj), met earlier prophets, saw Jannah and Jahannam, and the five daily prayers were made fard."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://quran.com/17/1", "https://sunnah.com/bukhari:349"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-991
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "What are the Arkan-e-Islam?"
+  answer: "Five: Shahadah, Salah, Zakat, Sawm and Hajj."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://sunnah.com/bukhari:8"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-992
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Name the apex courts of Pakistan."
+  answer: "Since the 27th Amendment of November 2025, Pakistan has the Federal Constitutional Court, which decides constitutional questions and federal-provincial disputes, and the Supreme Court, which hears appeals in civil and criminal cases. The Federal Shariat Court checks whether laws agree with Islam."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Federal_Constitutional_Court_of_Pakistan", "https://en.wikipedia.org/wiki/Supreme_Court_of_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-993
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "What is the difference between fundamental rights and human rights?"
+  answer: "Human rights belong to every person everywhere just for being human, such as those in the Universal Declaration of Human Rights. Fundamental rights are the human rights that a country's constitution guarantees and courts can enforce; in Pakistan they are in Articles 8 to 28 of the 1973 Constitution."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Human_rights", "https://en.wikipedia.org/wiki/Fundamental_rights_in_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-994
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "When did Pakistan adopt the UDHR, and where is the UN human rights office?"
+  answer: "The UN General Assembly adopted the Universal Declaration of Human Rights on 10 December 1948 in Paris, and Pakistan voted in favour. Human Rights Day is marked on 10 December. The UN human rights office (OHCHR) and the Human Rights Council are based in Geneva, Switzerland."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://www.un.org/en/about-us/universal-declaration-of-human-rights", "https://www.ohchr.org/en/about-us"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-995
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Who is Iran's Supreme Leader now, who was the previous one, and how are they related?"
+  answer: "Mojtaba Khamenei became Supreme Leader in March 2026, chosen by the Assembly of Experts. He succeeded his father, Ali Khamenei, who had led Iran since 1989 and was killed in an Israeli-US airstrike on 28 February 2026. Iran's foreign minister has been Abbas Araghchi since 2024."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Mojtaba_Khamenei", "https://en.wikipedia.org/wiki/2026_Iranian_supreme_leader_election"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-996
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Who is the father of the computer mouse?"
+  answer: "Douglas Engelbart, who invented it in the 1960s at Stanford Research Institute and first showed it in 1968."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Douglas_Engelbart"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-997
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "What are the current threats to the computer science field?"
+  answer: "AI tools now write code and may replace some entry-level jobs; cyber attacks and ransomware are rising; fake content and misinformation spread fast; privacy is at risk; and skills go out of date quickly. Computer scientists must keep learning and use AI as a tool."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-998
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "Who is the Chief Minister of Balochistan?"
+  answer: "Mir Sarfraz Bugti, who has been Chief Minister since 2 March 2024."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Chief_Minister_of_Balochistan"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-999
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "How many seats are there in the National Assembly, and how many in the Balochistan Assembly?"
+  answer: "The National Assembly has 336 seats: 266 general, 60 for women and 10 for non-Muslims. The Balochistan Assembly has 65 seats: 51 general, 11 for women and 3 for non-Muslims."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/National_Assembly_of_Pakistan", "https://en.wikipedia.org/wiki/Provincial_Assembly_of_Balochistan"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-1000
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "What was Yahya Khan's Legal Framework Order (LFO)?"
+  answer: "The Legal Framework Order of 30 March 1970 set the rules for the 1970 general elections: one person one vote, the end of parity, and a National Assembly of 313 seats that was to write a constitution within 120 days. Alongside it, One Unit was dissolved on 1 July 1970 and Balochistan became a province."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Legal_Framework_Order,_1970"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1001
+  bank: general
+  category: "G88 · Real interview questions: Zhob zone, 1 Dec 2026"
+  question: "How many constitutions has Pakistan had?"
+  answer: "Three permanent constitutions: 1956, 1962 and 1973. The Government of India Act 1935 served as an interim law until 1956, and an interim constitution was used in 1972, so some books count more."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Zhob
+  sources: ["https://en.wikipedia.org/wiki/Constitution_of_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1002
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 1 Dec 2026"
+  question: "If you teach IT at a school, which class would you teach and how?"
+  answer: ""
+  personal: true
+  tips: "Pick a level (for example class 6 to 8 beginners) and give a short plan: start with computer basics, give hands-on practice, then small projects and safe internet use."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1003
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 1 Dec 2026"
+  question: "What IT event happened on 1 December?"
+  answer: ""
+  personal: true
+  tips: "Panels ask about the interview date. Check a \"this day in history\" list for your interview date the night before, especially for IT or science events."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1004
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 1 Dec 2026"
+  question: "What are the advantages and disadvantages of AI?"
+  answer: "Advantages: saves time, works without tiring, helps in medicine, education and farming, translates languages and finds patterns in big data. Disadvantages: some jobs may be lost, it can be wrong or biased, it can create fake content, it raises privacy concerns, and people may depend on it too much."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: ["https://en.wikipedia.org/wiki/Artificial_intelligence"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1005
+  bank: general
+  category: "G88 · Real interview questions: Kalat zone, 1 Dec 2026"
+  question: "Are you an AI expert?"
+  answer: ""
+  personal: true
+  tips: "Be honest. Say what you know and use (for example chatbots for planning lessons), and that you keep learning. Do not claim expertise you cannot show."
+  frequency: 1
+  tags: []
+  asked_in:
+  - Kalat
+  sources: []
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1006
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is the importance of Friday (Jumu'ah)?"
+  answer: "Friday is the best day of the week: Hazrat Adam (AS) was created on it, and the Day of Judgement will come on a Friday (Sahih Muslim 854). Jumu'ah prayer replaces Zuhr, and Muslims are told to leave trade and hurry to it (Al-Jumu'ah 62:9). It has an hour when duas are accepted."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://quran.com/62/9", "https://sunnah.com/muslim:854"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1007
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is the literal meaning of Namaz?"
+  answer: "Namaz is a Persian word meaning prayer or bowing in worship. The Arabic word, Salah, literally means supplication (dua) or connection."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Salah"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1008
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is the difference between intelligence and wisdom?"
+  answer: "Intelligence is the ability to learn, understand and solve problems quickly. Wisdom is knowing how to use knowledge rightly: good judgement, based on experience and values, about what to do and when. A clever person knows a lot; a wise person uses it well."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Intelligence", "https://en.wikipedia.org/wiki/Wisdom"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1009
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is nature?"
+  answer: "Nature is the physical world and everything in it that is not made by humans: plants, animals, land, rivers, oceans, weather and the universe. In Islam it is seen as Allah's creation and signs (ayaat) for those who reflect."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Nature", "https://quran.com/3/190"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1010
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What are the crop seasons of Pakistan?"
+  answer: "Two main seasons. Rabi crops are sown in October to December and harvested in April to May, such as wheat, gram and mustard. Kharif crops are sown in April to June and harvested in October to November, such as rice, cotton, sugarcane and maize."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Agriculture_in_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1011
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "How is water divided in Pakistan?"
+  answer: "Between Pakistan and India, the Indus Waters Treaty (1960) gave the western rivers (Indus, Jhelum, Chenab) to Pakistan and the eastern rivers to India. Inside Pakistan, the 1991 Water Apportionment Accord divides the Indus water between the four provinces, with the Indus River System Authority (IRSA) managing it."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Indus_Waters_Treaty", "https://en.wikipedia.org/wiki/Water_Apportionment_Accord"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1012
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is the real cause of the Russia-Ukraine war?"
+  answer: "The full-scale war began when Russia invaded Ukraine on 24 February 2022, following its annexation of Crimea in 2014. Russia points to NATO's expansion and its security; Ukraine and most UN members call it an attack on Ukraine's sovereignty. Historians also point to disputes over territory, identity and Ukraine's move towards the West. Keep the answer neutral."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-1013
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is the Objectives Resolution?"
+  answer: "Passed by the Constituent Assembly on 12 March 1949, moved by Liaquat Ali Khan. It said sovereignty belongs to Allah and that Pakistan's constitution would be based on Islamic principles of democracy, freedom, equality and justice. Since 1985 it is part of the Constitution as Article 2A."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Objectives_Resolution"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1014
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is a gulf, and what is a strait?"
+  answer: "A gulf is a large part of the sea that cuts deep into the land, like the Persian Gulf or Gulf of Oman. A strait is a narrow waterway that joins two larger seas, like the Strait of Hormuz or Bab-el-Mandeb."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Gulf", "https://en.wikipedia.org/wiki/Strait"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1015
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "When were Zhob and Loralai divisions created?"
+  answer: "Zhob division was created in 1988, split from Quetta division; divisions were abolished from 2000 to 2008 and then restored. Loralai division was created in 2021 from part of Zhob division."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Zhob_Division", "https://en.wikipedia.org/wiki/Loralai_Division"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1016
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is storage in a computer?"
+  answer: "Storage keeps data and programs permanently, even when the computer is off, for example a hard disk, SSD, USB flash drive or memory card. It is different from RAM, which holds data only while the computer is running."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Computer_data_storage"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1017
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is the difference between a virus and a firewall?"
+  answer: "A virus is harmful software that attaches to files and spreads to damage data or systems. A firewall is a security system that monitors network traffic and blocks unauthorised connections. A virus is a threat; a firewall is a protection."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Computer_virus", "https://en.wikipedia.org/wiki/Firewall_(computing)"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1018
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is the difference between computerisation and automation?"
+  answer: "Computerisation means moving manual work onto computers, for example keeping school records in a database instead of registers; people still do the steps. Automation means machines or software carry out a whole process by themselves with little human help, for example a factory robot or an automatic fee reminder."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Automation"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1019
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What was the Prophet ﷺ known as before prophethood?"
+  answer: "As As-Sadiq (the truthful) and Al-Amin (the trustworthy). The people of Makkah trusted him so much that they kept their valuables with him."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Muhammad"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1020
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "If the people of Makkah called him Sadiq and Amin, why did they oppose the Prophet ﷺ?"
+  answer: "Because his message of Tauheed threatened idol worship, which was the source of their religion, pride and income from pilgrims. It also challenged the power of tribal leaders, taught that all people are equal, and asked them to leave the ways of their forefathers."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Muhammad_in_Mecca"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1021
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "Why did the Makkans accept Islam at the conquest of Makkah?"
+  answer: "At the conquest in 8 AH (630 CE), the Prophet ﷺ entered with little fighting and forgave his old enemies with a general amnesty: \"No blame on you today.\" This mercy, the truth of the message they had now seen for years, and the end of the idols in the Kaaba led most Makkans to accept Islam."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Conquest_of_Mecca"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1022
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What was Muakhat, and when and why did the Prophet ﷺ establish it?"
+  answer: "Muakhat was the brotherhood set up in Madinah soon after the Hijrah (1 AH). Each Muhajir from Makkah, who had left home and wealth, was paired with an Ansari of Madinah, who shared his home and income. It solved the Muhajirin's hardship and built unity in the new Muslim community."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://sunnah.com/bukhari:2048"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1023
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "Who was Israel's prime minister, and what happened in its recent election?"
+  answer: "Benjamin Netanyahu has been prime minister since December 2022. In the election of 27 October 2026, no bloc won the 61 seats needed for a majority: Netanyahu's bloc won 53 and Gadi Eisenkot's bloc 48. President Herzog opened coalition talks in November 2026. Check the latest news to see who has formed the government."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://www.aljazeera.com/news/2026/11/5/israels-herzog-accepts-vote-results-opens-talks-on-forming-a-government"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-1024
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "Who is Pakistan's federal finance minister?"
+  answer: "Muhammad Aurangzeb, who has been federal finance minister since March 2024."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Ministry_of_Finance_(Pakistan)"]
+  verified_on: '2026-12-01'
+  check_again: true
+  status: published
+  added: '2026-12-01'
+- id: gen-1025
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "How many constitutions has Pakistan had: three or four? What was the 1972 constitution?"
+  answer: "Three permanent ones: 1956, 1962 and 1973. In between, the National Assembly passed an Interim Constitution in April 1972, after martial law ended, which ran the country until the 1973 Constitution came into force on 14 August 1973. So some people count four."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Constitution_of_Pakistan"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1026
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is a computer, and how would you introduce it?"
+  answer: "A computer is an electronic machine that takes data as input, processes it by following instructions, stores it and gives output. To introduce it, show a real one, name its parts and let students try simple input and output, like typing their name and printing it."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Computer"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1027
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What is RAM, and what is ROM?"
+  answer: "RAM (random access memory) is the working memory that holds programs while they run; it is fast but volatile, so it is erased when power goes off. ROM (read-only memory) holds permanent start-up instructions, such as the BIOS or firmware, and keeps them without power."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Random-access_memory", "https://en.wikipedia.org/wiki/Read-only_memory"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1028
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What are hardware and software, and the main parts of a computer?"
+  answer: "Hardware is the physical parts: input devices, CPU, memory, storage and output devices, joined by the motherboard. Software is the programs that run on it: system software like Windows and applications like MS Word."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Computer_hardware", "https://en.wikipedia.org/wiki/Software"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
+- id: gen-1029
+  bank: general
+  category: "G88 · Real interview questions: Zone not given, 27 Nov and 1 Dec 2026"
+  question: "What challenges have computers brought to human life?"
+  answer: "Less physical activity and health problems from screen time, addiction to phones and games, job losses through automation, cybercrime and privacy loss, fake news, and less face-to-face contact. Used wisely, their benefits are still far greater."
+  personal: false
+  frequency: 1
+  tags: []
+  asked_in: []
+  sources: ["https://en.wikipedia.org/wiki/Digital_media_use_and_mental_health"]
+  verified_on: '2026-12-01'
+  check_again: false
+  status: published
+  added: '2026-12-01'
