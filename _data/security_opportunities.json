@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-13T18:24:32Z",
+ "updated": "2026-12-14T19:59:15Z",
  "sources": [
   {
    "name": "IACR Jobs",
    "home": "https://iacr.org/jobs/",
-   "count": 13
+   "count": 17
   },
   {
    "name": "DAAD PhDGermany",
@@ -117,7 +117,7 @@
    "posted": "2026-09-29",
    "deadline": "2026-12-15",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "National University of Singapore (NUS), School of Computing; Singapore. The ChocoLab at the National University of Singapore (NUS) is recruiting PhD students for the August 2027 intake. We study the security and correctness of the lower levels of computing. We find…",
    "official": "https://chocoresearch.com/openings/"
   },
@@ -136,9 +136,27 @@
    "posted": "2026-12-01",
    "deadline": "2026-12-15",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Max Planck Institute for Security and Privacy (MPI-SP). Shape the Future of Digital Security and Privacy The International Max Planck Research School (IMPRS) for Privacy-Enhancing Technologies for the Digital Society, a joint initiative of the Max Planck Institute for Security…",
    "official": "https://www.mpi-sp.org/imprs"
+  },
+  {
+   "id": "d381bd76adf1",
+   "title": "PhD and Postdoctoral Positions at the Center for Secure Agentic Control, MBZUAI",
+   "url": "https://mbzuai-csac.github.io/",
+   "source": "IACR Jobs",
+   "level": "postdoc",
+   "fields": [
+    "ai"
+   ],
+   "region": "middleeast",
+   "country": "AE",
+   "posted": "2026-12-14",
+   "deadline": "2026-12-15",
+   "rolling": false,
+   "seen": "2026-12-14",
+   "excerpt": "Mohamed bin Zayed University of Artificial Intelligence, Abu Dhabi, UAE. The Center for Secure Agentic Control (CSAC) is a newly established research center at MBZUAI dedicated to the security and control of autonomous AI agents. Individuals, organizations, and governments are…",
+   "official": "https://mbzuai-csac.github.io/"
   },
   {
    "id": "afeea0369267",
@@ -155,7 +173,7 @@
    "posted": "2026-10-30",
    "deadline": "2026-12-31",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "CWI (Centrum Wiskunde & Informatica), Computer Security group; Amsterdam, The Netherlands. CWI Amsterdam has an opening for a fully funded 4-year PhD position in the Computer Security group (headed by Prof. Marten van Dijk), supervised by Dr. Chenglu Jin. The position is part of…",
    "official": "https://www.cwi.nl/en/jobs/vacancies/1348025/"
   },
@@ -173,10 +191,29 @@
    "posted": "2026-12-01",
    "deadline": "2027-01-04",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "£38,448 to £46,970 per annum: UNIVERSITY OF SURREY: The Computer Science Research Centre at the University of Surrey is seeking to recruit an outstanding research fellow ... Surrey, United Kingdom",
    "page_checked": "2026-12-01",
    "official": ""
+  },
+  {
+   "id": "2fbf7a44327d",
+   "title": "Research Fellow · University of Surrey",
+   "url": "https://jobs.surrey.ac.uk/Vacancy.aspx?id=15940&forced=2",
+   "source": "IACR Jobs",
+   "level": "postdoc",
+   "fields": [
+    "crypto",
+    "privacy"
+   ],
+   "region": "uk",
+   "country": "GB",
+   "posted": "2026-12-14",
+   "deadline": "2027-01-04",
+   "rolling": false,
+   "seen": "2026-12-14",
+   "excerpt": "University of Surrey, UK. We are recruiting a Research Fellow in Applied Cryptography and Trusted Computing at the University of Surrey, and I would be grateful if you could pass this on to anyone who may be interested and circulate it more widely as you see fit. The post is in…",
+   "official": "https://jobs.surrey.ac.uk/Vacancy.aspx?id=15940&forced=2"
   },
   {
    "id": "97b2114fafc0",
@@ -193,7 +230,7 @@
    "posted": "2026-10-30",
    "deadline": "2027-01-05",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Newcastle University, UK. PhD Studentship in Privacy-Preserving AI — Newcastle University, UK Applications are invited for a PhD project on “Privacy-Preserving AI for Assessing UK Data Centre Water Demand”, supervised by Dr Aydin Abadi at Newcastle University, with Dr Thomas…",
    "official": "https://iapetus.ac.uk/how-to-apply/"
   },
@@ -211,7 +248,7 @@
    "posted": "2026-12-01",
    "deadline": "2027-01-07",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Deadline: January 7, 2027 Applications are open for the Nuffield College PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s 2027/2028. This scholarship is available as part of the Konrad Adenauer Synergy Research Project “Rethinking Global Governance and…",
    "page_checked": "2026-12-01",
    "official": ""
@@ -230,7 +267,7 @@
    "posted": "2026-11-23",
    "deadline": "2027-01-08",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Institute of Science and Technology Austria (ISTA). Fully Funded PhD Positions in Cryptography and Computer Science at ISTA, Austria The Institute of Science and Technology Austria (ISTA), an international research institute located just outside Vienna, invites applications for…",
    "official": "https://phd.pages.ista.ac.at/phd-application-admission/"
   },
@@ -249,7 +286,7 @@
    "posted": "2026-11-12",
    "deadline": "2027-01-10",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Postdoctoral Research Fellow in Privacy-Preserving Cryptography MathQuEST Postdoctoral Researcher on post-quantum cryptography This Postdoctoral position at Monash University is to undertake research on post-quantum cryptography as part of the ARC Centre of Excellence in…",
    "page_checked": "2026-11-12",
    "official": ""
@@ -288,10 +325,29 @@
    "posted": "2026-10-21",
    "deadline": "2027-01-17",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Technical University of Darmstadt, Germany. The Cryptography and Privacy Engineering Group (ENCRYPTO) @CS Department @TU Darmstadt offers a full position for a Postdoctoral Researcher, available immediately and for 2 years.Our mission is to demonstrate that privacy can be…",
    "page_checked": "2026-12-04",
    "official": "https://encrypto.de/POSTDOC"
+  },
+  {
+   "id": "336a43e6deea",
+   "title": "PhD student · University of Surrey",
+   "url": "https://www.surrey.ac.uk/fees-and-funding/studentships/post-quantum-primitives-secure-multi-user-cloud-storage",
+   "source": "IACR Jobs",
+   "level": "phd",
+   "fields": [
+    "crypto"
+   ],
+   "region": "uk",
+   "country": "GB",
+   "posted": "2026-12-14",
+   "deadline": "2027-01-17",
+   "rolling": false,
+   "seen": "2026-12-14",
+   "excerpt": "University of Surrey; Guildford, United Kingdom. This studentship will investigate cryptographic problems faced when designing advanced end-to-end encrypted storage functionalities, resistant to quantum computing attacks. The Surrey Centre for Cyber Security, at the University…",
+   "official": "https://www.surrey.ac.uk/fees-and-funding/studentships/post-quantum-primitives-secure-multi-user-cloud-storage",
+   "page_checked": "2026-12-14"
   },
   {
    "id": "0f785880d4e0",
@@ -308,9 +364,27 @@
    "posted": "2026-12-01",
    "deadline": "2027-01-31",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Graz University of Technology. Join our Cryptographic Engineering research team at the Technical University of Graz (TU Graz) in Austria! We are seeking one PhD researcher. You will contribute to advancing the implementation security of cryptography. The Cryptographic…",
    "official": "https://jobs.tugraz.at/en/jobs/903e2a17-07fc-4e26-8043-e5f12df5e108/apply?preview=true"
+  },
+  {
+   "id": "2bb90b7af359",
+   "title": "Postdoctoral Fellowship in Computer-Aided Cryptology, with Focus on Symmetric Cryptology",
+   "url": "https://umustipendie.varbi.com/en/what:job/jobID:1001146/",
+   "source": "IACR Jobs",
+   "level": "postdoc",
+   "fields": [
+    "crypto"
+   ],
+   "region": "global",
+   "country": "",
+   "posted": "2026-12-14",
+   "deadline": "2027-01-31",
+   "rolling": false,
+   "seen": "2026-12-14",
+   "excerpt": "Umeå University, Swedensity. The project focuses on research in computer-aided symmetric cryptology. This includes developing and evaluating formal methods, and applying them to new and existing primitives, constructions and protocols. The research group works mainly on provable…",
+   "official": "https://umustipendie.varbi.com/en/what:job/jobID:1001146/"
   },
   {
    "id": "4d612ebb2c24",
@@ -326,7 +400,7 @@
    "posted": "2026-12-01",
    "deadline": "2027-02-11",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "King's College London. We are recruiting a postdoc to work with us on “practical advanced post-quantum cryptography from lattices”. The precise nature of the work is quite flexible within the area of lattice-based cryptography. This is an 18-month fixed-term position. Contact…",
    "page_checked": "2026-12-01",
    "official": "https://martinralbrecht.wordpress.com/2026/11/25/postdoc-position-in-lattice-based-cryptography-3/"
@@ -345,7 +419,7 @@
    "posted": "2026-11-12",
    "deadline": "2027-02-15",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "University of Skövde Masters Degree Deadline: 15 Jan/15 Feb 2027 (annual) Study in: Sweden Course starts August 2027 Brief description: The University of Skövde Master’s Scholarships, funded by the Swedish Council for Higher Education, help citizens of countries outside the…",
    "page_checked": "2026-11-12",
    "official": ""
@@ -383,7 +457,7 @@
    "posted": "2026-11-02",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Competitive Salary: Mohamed bin Zayed University of Artificial Intelligence: Description The Computing and Mathematical Sciences Division at Mohamed bin Zayed University of Artificial Intelligence (MBZUAI) invites Abu Dhabi, United Arab Emirates",
    "page_checked": "2026-11-12",
    "official": ""
@@ -422,7 +496,7 @@
    "posted": "2026-11-06",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "New Jersey Institute of Technology, Newark, New Jersey, USA. I am recruiting motivated Ph.D. students to join my new research group in the Department of Computer Science at NJIT, located in Newark, New Jersey. My research focuses on applied cryptography, particularly the design…",
    "page_checked": "2026-11-07",
    "official": ""
@@ -499,7 +573,7 @@
    "posted": "2026-11-11",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Research Fellow – Quantum Hacking and Practical Quantum Security Evaluation (Fraunhofer@NTU) The Fraunhofer Singapore Research Centre FSR@NTU is an independent research centre established at Nanyang Technological University (NTU). It forms part of the Fraunhofer-Gesellschaft…",
    "page_checked": "2026-12-10",
    "official": ""
@@ -518,7 +592,7 @@
    "posted": "2026-11-12",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Competitive Salary: Virginia Tech: Job Description With a presence in both Blacksburg and Washington D.C. metro areas, the Virginia Tech National Security Institute (VNTSI) serves Arlington, Virginia, United States",
    "page_checked": "2026-11-14",
    "official": ""
@@ -537,7 +611,7 @@
    "posted": "2026-11-17",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Salary Not specified: University of Rhode Island: Postdoctoral Fellow (Interdisciplinary / Cyber Security) Posting Number: SF02158 Position Type: Professional Staff Union: Non-Union Rhode Island, United States",
    "page_checked": "2026-12-05",
    "official": ""
@@ -556,7 +630,7 @@
    "posted": "2026-11-18",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Research Fellow Position Young and research-intensive, Nanyang Technological University, Singapore (NTU Singapore) is ranked among the world's top universities. NTU's College of Computing and Data Science (CCDS) is a leading college that is known for its excellent curriculum…",
    "page_checked": "2026-11-19",
    "official": ""
@@ -576,27 +650,8 @@
    "posted": "2026-11-23",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "King's College London, Department of Informatics; London, UK. We invite applications for a PhD studentship in the Department of Informatics at King's College London. The position focuses on cryptography in the real world, with possible research directions including…",
-   "page_checked": "2026-11-24",
-   "official": ""
-  },
-  {
-   "id": "dfba444b5df4",
-   "title": "Postdoctoral Research Associate / Research Associate / Hardware Engineer in Hardware Security",
-   "url": "https://iacr.org/jobs/item/4322",
-   "source": "IACR Jobs",
-   "level": "postdoc",
-   "fields": [
-    "hardware"
-   ],
-   "region": "uk",
-   "country": "GB",
-   "posted": "2026-11-23",
-   "deadline": "",
-   "rolling": false,
-   "seen": "2026-12-13",
-   "excerpt": "The University of Sheffield. Postdoctoral Research Associate / Research Associate / Hardware Engineer in Hardware Security Institution: The University of Sheffield Duration: 28 Months (Fixed-Term) Start Date: 1st December About the Role We are inviting applications for a…",
    "page_checked": "2026-11-24",
    "official": ""
   },
@@ -614,7 +669,7 @@
    "posted": "2026-11-23",
    "deadline": "",
    "rolling": true,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Free University Brussels (ULB). The ULB Crypto Group is recruiting a postdoctoral researcher to work on the cryptanalysis of post-quantum cryptography protocols. The ideal candidate will have expertise on the classical and quantum cryptanalysis of multivariate and/or code-based…",
    "page_checked": "2026-11-24",
    "official": ""
@@ -634,7 +689,7 @@
    "posted": "2026-11-24",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "MOHAMMED VI POLYTECHNIC UNIVERSITY: UM6P college of Computing is looking for motivated and talented a Postdoctoral researcher in the area of Blockchain and IoT Security. Benguerir, Morocco (MA)",
    "page_checked": "2026-11-24",
    "official": ""
@@ -653,7 +708,7 @@
    "posted": "2026-11-26",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "The net salary per month is 2000 USD: MOHAMMED VI POLYTECHNIC UNIVERSITY: The Mohammed VI Polytechnic University (UM6P) invites applications for a postdoctoral fellow position in plant stress biology ... Benguerir, Morocco (MA)",
    "page_checked": "2026-11-26",
    "official": ""
@@ -673,7 +728,7 @@
    "posted": "2026-12-01",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Mohammed VI polytechnic University. The College of Computing at Mohammed VI Polytechnic University (UM6P), Benguerir, Morocco, is currently looking for motivated and talented Postdoctoral researcher in the area of Blockchain and IoT Security. The successful candidates will…",
    "page_checked": "2026-12-01",
    "official": ""
@@ -692,7 +747,7 @@
    "posted": "2026-12-02",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Projektbeskrivning Forskarutbildningsämne: Datalogi KTH söker en doktorand till projektet LEAKGUARD, som undersöker hur processorers beteende kan äventyra säkerhet och integritetsskydd i implementationer av kryptografiska protokoll. Forskningen behandlar läckage av…",
    "page_checked": "2026-12-07",
    "official": "https://kth.varbi.com/en/what:job/jobID:996608/"
@@ -752,10 +807,29 @@
    "posted": "2026-12-08",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Research Fellow In Systems And Control School of Electrical and Electronic Engineering is one of the founding Schools of the Nanyang Technological University. Built on a culture of excellence, the School is renowned for its high academic standards and research. With over 3,000…",
    "page_checked": "2026-12-08",
    "official": ""
+  },
+  {
+   "id": "c8c1d0b42fec",
+   "title": "PhD Student (Foundations of Cryptography and/or Formal Methods for Cryptography)",
+   "url": "https://www.chalmers.se/en/about-chalmers/work-with-us/vacancies/",
+   "source": "IACR Jobs",
+   "level": "phd",
+   "fields": [
+    "crypto"
+   ],
+   "region": "europe",
+   "country": "SE",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "rolling": false,
+   "seen": "2026-12-14",
+   "excerpt": "Chalmers University of Technology. Depending on the interests of the applicant, possible research topics include fine-grained and bounded space cryptography, realization of idealized models, and similar topics in foundational cryptography as well as work on the intersection of…",
+   "official": "https://www.chalmers.se/en/about-chalmers/work-with-us/vacancies/",
+   "page_checked": "2026-12-14"
   },
   {
    "id": "c3a2e9ec168c",
@@ -768,10 +842,10 @@
    ],
    "region": "usa",
    "country": "US",
-   "posted": "2026-12-13",
+   "posted": "2026-12-14",
    "deadline": "",
    "rolling": true,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Houston, Texas, Department : INFO SCI TECHNOLOGY Salary : Commensurate with Experience/Education Description : Possesses, understands, and applies a comprehensive knowledge in area of specialization. Develops understanding and skills to allow for completion of assignments that…",
    "page_checked": "2026-11-01",
    "official": ""
@@ -787,10 +861,10 @@
    ],
    "region": "usa",
    "country": "US",
-   "posted": "2026-12-13",
+   "posted": "2026-12-14",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "excerpt": "Albany, New York, Location: Albany, NY Category: Faculty Job Type: Full-time Posted On: Tue Oct 6 2026 Job Description: About CEHC : The mission of the College of Emergency Preparedness, Homeland Security, and Cybersecurity (CEHC) is to bring together people, technology and…",
    "page_checked": "2026-11-01",
    "official": ""
@@ -798,327 +872,327 @@
  ],
  "programs": {
   "sfs": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "cispa-phd": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "mpi-sp": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "cyberus": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "ncsc-ace": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "isc2-scholarships": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "wicys": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "google-phd": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "msr-phd": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "nvidia-fellowship": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "apple-aiml": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "ellis-phd": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "ercim": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "msca-dn": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "mbzuai": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "kaust": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "chevening": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "commonwealth": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "gates-cambridge": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "rhodes": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "daad": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "erasmus-mundus": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "swiss-excellence": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "eth-esop": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "eiffel": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "si-scholarship": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "stipendium-hungaricum": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "fulbright": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "nsf-grfp": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "knight-hennessy": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "csc": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "hkpfs": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "mext": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "gks": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "singa": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "hec": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "turkiye": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "australia-awards": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-hec": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-hec-portal": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-daad-pk": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-usefp": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-peef": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-euraxess": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-msca": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-daad-db": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": false,
-   "fails": 23
+   "fails": 24
   },
   "dir-jobsacuk": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-findaphd": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-findamasters": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-academictransfer": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-academicpositions": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-universitypositions": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-scholarshipportal": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-research-germany": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-studyinnl": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-studyinfinland": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-studyinsweden": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-campusfrance": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-canada": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-manaaki": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-studyinjapan": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-studyinkorea": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-campuschina": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-worldbank": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   },
   "dir-iacr": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "ok": true,
    "fails": 0
   }
