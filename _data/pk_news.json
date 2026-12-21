@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:49:46Z",
+ "updated": "2026-12-21T07:35:54Z",
  "sources": [
   {
    "name": "Dawn",
@@ -14,7 +14,7 @@
   {
    "name": "Associated Press of Pakistan",
    "home": "https://www.app.com.pk",
-   "ok": true
+   "ok": false
   },
   {
    "name": "Business Recorder",
@@ -23,6 +23,1362 @@
   }
  ],
  "items": [
+  {
+   "title": "Kuhnemann hamstring adds to Australia's injury woes",
+   "url": "https://www.brecorder.com/news/40454606/kuhnemann-hamstring-adds-to-australias-injury-woes",
+   "source": "Business Recorder",
+   "published": "2026-12-21T07:32:43Z",
+   "excerpt": "Left-arm spinner Matt Kuhnemann suffered a hamstring strain while fielding as a substitute for Australia during the second test against New Zealand in Adelaide, adding to the hosts’ extraordinary injury toll in the series. Kuhnemann was in line to play for…",
+   "topics": [
+    "sports"
+   ],
+   "also": []
+  },
+  {
+   "title": "Singapore appoints inspector to probe Megaspeed in Nvidia chip scandal",
+   "url": "https://www.dawn.com/news/2052780/singapore-appoints-inspector-to-probe-megaspeed-in-nvidia-chip-scandal",
+   "source": "Dawn",
+   "published": "2026-12-21T07:29:10Z",
+   "excerpt": "Singapore has appointed an inspector to investigate cloud computing firm Megaspeed and three other companies, the government said Monday, widening a probe into the suspected illicit diversion of advanced AI chips to China. US tech giant Nvidia…",
+   "topics": [
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Iron ore hits over 4-year low on concerns over swelling stocks",
+   "url": "https://www.brecorder.com/news/40454605/iron-ore-hits-over-4-year-low-on-concerns-over-swelling-stocks",
+   "source": "Business Recorder",
+   "published": "2026-12-21T07:25:03Z",
+   "excerpt": "Iron ore prices slipped on Monday to their lowest levels in more than four years, as concerns over swelling portside stocks and rising supply outweighed hopes of restocking by steelmakers in top consumer China. The most-traded iron ore contract on China’s…",
+   "topics": [
+    "economy",
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "5 killed, 4 injured as van plunges into ravine in Lower Kohistan",
+   "url": "https://www.dawn.com/news/2052776/5-killed-4-injured-as-van-plunges-into-ravine-in-lower-kohistan",
+   "source": "Dawn",
+   "published": "2026-12-21T07:20:38Z",
+   "excerpt": "MANSEHRA: Five people, including women and children, were killed and four others seriously injured when a passenger van plunged into a ravine in the Bankad area of Lower Kohistan on Monday, according to Rescue 1122. In a statement, Rescue 1122 said that five…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Copper climbs above $12,000 as Chile orders halt at Los Bronces mine",
+   "url": "https://www.brecorder.com/news/40454604/copper-climbs-above-12000-as-chile-orders-halt-at-los-bronces-mine",
+   "source": "Business Recorder",
+   "published": "2026-12-21T07:19:17Z",
+   "excerpt": "Copper climbed on Monday, rising back above $12,000 a metric ton after Chile ordered a 10-day suspension of operations at Anglo American’s Los Bronces mine and a recovery in Wall Street. Benchmark three-month copper on the London Metal Exchange gained 1.41%…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Soybeans hit 2-month high on Brazilian weather and demand for US cargoes",
+   "url": "https://www.brecorder.com/news/40454603/soybeans-hit-2-month-high-on-brazilian-weather-and-demand-for-us-cargoes",
+   "source": "Business Recorder",
+   "published": "2026-12-21T07:17:07Z",
+   "excerpt": "SINGAPORE: Chicago soybeans gained more ground on Monday, climbing to a two-month high as forecasts of adverse weather in top exporter Brazil and strong demand for US cargoes underpinned prices. Wheat and corn futures both gained nearly 2%. Prices are finding…",
+   "topics": [
+    "economy",
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Grateful Perry sets Australian records with unbeaten hundred",
+   "url": "https://www.brecorder.com/news/40454602/grateful-perry-sets-australian-records-with-unbeaten-hundred",
+   "source": "Business Recorder",
+   "published": "2026-12-21T07:13:53Z",
+   "excerpt": "Ellyse Perry scored a century to help Australia’s women to a 2-0 one-day international series win over Sri Lanka at the weekend, in the process becoming her country’s most prolific run-scorer in 50-overs cricket and across all formats. The all-rounder’s…",
+   "topics": [
+    "sports"
+   ],
+   "also": []
+  },
+  {
+   "title": "Yuan steady after China holds lending rates, investors await US inflation data",
+   "url": "https://www.brecorder.com/news/40454601/yuan-steady-after-china-holds-lending-rates-investors-await-us-inflation-data",
+   "source": "Business Recorder",
+   "published": "2026-12-21T07:10:30Z",
+   "excerpt": "HONG KONG: The yuan was largely steady against the US dollar on Monday after China left lending benchmarks unchanged, while investors awaited US inflation data in a week where trading will be shortened by the Christmas holiday. The yuan was stuck in a narrow…",
+   "topics": [
+    "economy",
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Flooding stalls recovery of missing miners after India coal mine blast",
+   "url": "https://www.brecorder.com/news/40454600/flooding-stalls-recovery-of-missing-miners-after-india-coal-mine-blast",
+   "source": "Business Recorder",
+   "published": "2026-12-21T07:07:40Z",
+   "excerpt": "ASANSOL: Flooding is hampering the search for miners missing for a ninth day after an explosion at an eastern Indian coal mine last week, with rescuers probing the site’s deepest sections using underwater cameras on remote-controlled vehicles to locate them.…",
+   "topics": [
+    "foreign",
+    "sports"
+   ],
+   "also": []
+  },
+  {
+   "title": "PSX: selling at bourse, KSE-100 down 1,000 points",
+   "url": "https://www.brecorder.com/news/40454588/psx-selling-at-bourse-kse-100-down-1000-points",
+   "source": "Business Recorder",
+   "published": "2026-12-21T06:58:43Z",
+   "excerpt": "Selling was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index shedding nearly 1,000 points during the opening hours of trading on Monday. At 11:55pm, the benchmark index hovered at 168,093.05, down 992.71 points or 0.59%. Selling…",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "Philippines' Marcos nominates veteran senator Vicente Sotto for vice president",
+   "url": "https://www.brecorder.com/news/40454598/philippines-marcos-nominates-veteran-senator-vicente-sotto-for-vice-president",
+   "source": "Business Recorder",
+   "published": "2026-12-21T06:55:55Z",
+   "excerpt": "MANILA: Philippine President Ferdinand Marcos Jr on Monday nominated former comedian and longtime Senator Vicente Sotto as his vice president, four days after Sara Duterte was ousted from the post in an impeachment verdict. “I have chosen Senator Vicente…",
+   "topics": [
+    "politics",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Frankie Valli, lead singer of The Four Seasons, dies at 92, People magazine reports",
+   "url": "https://www.brecorder.com/news/40454597/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92-people-magazine-reports",
+   "source": "Business Recorder",
+   "published": "2026-12-21T06:44:35Z",
+   "excerpt": "Frankie Valli, the lead singer of The Four Seasons whose soaring falsetto powered a string of 1960s hits such as “Sherry” and “Rag Doll” that were revived in the musical and movie “Jersey Boys”, died on Sunday at the age of 92, People magazine reported.…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Oil prices up as Middle East attacks stoke supply uncertainty",
+   "url": "https://www.brecorder.com/news/40454580/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty",
+   "source": "Business Recorder",
+   "published": "2026-12-21T06:41:20Z",
+   "excerpt": "SINGAPORE: Oil prices rose on Monday as focus returned to attacks on Saudi oil and gas facilities by Yemen’s Houthis and a recent uptick in tanker attacks in the Middle East, raising concern about shipping disruptions. Brent futures gained 51 cents, or 0.6%…",
+   "topics": [
+    "foreign",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Key bloc in Malaysia's ruling alliance pulls support from PM Anwar Ibrahim",
+   "url": "https://www.dawn.com/news/2052774/key-bloc-in-malaysias-ruling-alliance-pulls-support-from-pm-anwar-ibrahim",
+   "source": "Dawn",
+   "published": "2026-12-21T06:38:06Z",
+   "excerpt": "A major bloc in Malaysia’s coalition government said on Monday it was withdrawing support for Prime Minister Anwar Ibrahim and would pull its ministers from the cabinet, a move that could trigger an early election. Barisan Nasional, which includes the…",
+   "topics": [
+    "politics"
+   ],
+   "also": []
+  },
+  {
+   "title": "Pakistan at UNSC: 2 years of diplomacy amid wars and a changing world order",
+   "url": "https://www.dawn.com/news/2052773/pakistan-at-unsc-2-years-of-diplomacy-amid-wars-and-a-changing-world-order",
+   "source": "Dawn",
+   "published": "2026-12-21T06:36:57Z",
+   "excerpt": "UNITED NATIONS: Pakistan ends its eighth term as an elected member of the United Nations Security Council (UNSC) on Dec 31, capping a two-year tenure marked by major wars, diplomatic crises and growing divisions among world powers. Pakistan joined the UNSC on…",
+   "topics": [
+    "foreign",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "China, Hong Kong stocks edge higher, join regional gains",
+   "url": "https://www.brecorder.com/news/40454596/china-hong-kong-stocks-edge-higher-join-regional-gains",
+   "source": "Business Recorder",
+   "published": "2026-12-21T06:30:47Z",
+   "excerpt": "HONG KONG: China and Hong Kong stocks rose on Monday after Beijing kept benchmark lending rates on hold, joining gains in the region to track Wall Street higher. By the midday break, the Shanghai Composite index was up 0.4% at 3,632.42 points. The blue-chip…",
+   "topics": [
+    "economy",
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Palm oil jumps on firmer crude, rival oils",
+   "url": "https://www.brecorder.com/news/40454595/palm-oil-jumps-on-firmer-crude-rival-oils",
+   "source": "Business Recorder",
+   "published": "2026-12-21T06:28:32Z",
+   "excerpt": "JAKARTA: Malaysian palm oil futures rebounded on Monday, tracking gains in rival oils and crude oil prices, while tighter supply and stronger exports also lent support. The benchmark palm oil contract for March delivery on the Bursa Malaysia Derivatives…",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "South Korean shares rise more than 2% as chipmakers jump",
+   "url": "https://www.brecorder.com/news/40454594/south-korean-shares-rise-more-than-2-as-chipmakers-jump",
+   "source": "Business Recorder",
+   "published": "2026-12-21T06:25:47Z",
+   "excerpt": "SEOUL: Round-up of South Korean financial markets: South Korean shares rose more than 2% on Monday, led by gains in chipmakers on strong exports. The benchmark KOSPI was up 116.11 points, or 2.25%, at 5,266.59 as of 0448 GMT, hitting its highest intraday…",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "Australia 163 runs from victory in second Test at tea after Smith, Green thwart NZ",
+   "url": "https://www.brecorder.com/news/40454593/australia-163-runs-from-victory-in-second-test-at-tea-after-smith-green-thwart-nz",
+   "source": "Business Recorder",
+   "published": "2026-12-21T06:16:11Z",
+   "excerpt": "Steve Smith and Cameron Green gave Australia a flicker of hope of snatching victory in the second Test against New Zealand, trimming the required chase to 163 runs with seven wickets in hand at tea on day five at a scorching Adelaide Oval on Monday. Smith was…",
+   "topics": [
+    "sports"
+   ],
+   "also": []
+  },
+  {
+   "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+   "url": "https://www.brecorder.com/news/40454592/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences",
+   "source": "Business Recorder",
+   "published": "2026-12-21T06:10:56Z",
+   "excerpt": "Microsoft CEO Satya Nadella has warned that advances in AI are making cyberattacks faster and easier to carry out, urging the industry to give cybersecurity defenders earlier and cheaper access to advanced AI tools to counter growing threats. His warning…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "India bonds tread water; oil rally keeps traders wary",
+   "url": "https://www.brecorder.com/news/40454591/india-bonds-tread-water-oil-rally-keeps-traders-wary",
+   "source": "Business Recorder",
+   "published": "2026-12-21T06:06:11Z",
+   "excerpt": "MUMBAI: Indian government bonds traded in a narrow range early on Monday as elevated oil prices and hawkish central bank policy minutes weighed on sentiment in thin year-end trade. Brent crude held above $90 a barrel in Asian trade after rising more than 6%…",
+   "topics": [
+    "economy",
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Hafeez questions PSL’s overseas spending, says local players being undervalued",
+   "url": "https://www.dawn.com/news/2052768/hafeez-questions-psls-overseas-spending-says-local-players-being-undervalued",
+   "source": "Dawn",
+   "published": "2026-12-21T05:52:26Z",
+   "excerpt": "Former Pakistan captain Mohammad Hafeez has questioned the Pakistan Super League’s (PSL) direct-signing policy, arguing that franchises are placing greater financial value on overseas players while undervaluing local cricketers. Speaking to Geo News on Sunday…",
+   "topics": [
+    "sports"
+   ],
+   "also": []
+  },
+  {
+   "title": "India coal mine disaster puts spotlight on worker safety",
+   "url": "https://www.dawn.com/news/2052769/india-coal-mine-disaster-puts-spotlight-on-worker-safety",
+   "source": "Dawn",
+   "published": "2026-12-21T05:50:38Z",
+   "excerpt": "India has ordered a nationwide audit after a mine explosion killed more than 40 workers, raising questions over whether safety standards are keeping pace with the country’s record coal production. The December 13 blast at the Chinakuri mine in West Bengal…",
+   "topics": [
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Senate deputy chairman says peace and stability are essential for sustainable development",
+   "url": "https://www.dawn.com/news/2052767/senate-deputy-chairman-says-peace-and-stability-are-essential-for-sustainable-development",
+   "source": "Dawn",
+   "published": "2026-12-21T05:40:23Z",
+   "excerpt": "",
+   "topics": [
+    "politics"
+   ],
+   "also": []
+  },
+  {
+   "title": "Population Council study finds urban-rural gap in fertility rates",
+   "url": "https://www.dawn.com/news/2052765/population-council-study-finds-urban-rural-gap-in-fertility-rates",
+   "source": "Dawn",
+   "published": "2026-12-21T05:35:29Z",
+   "excerpt": "",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "AJK prime minister launches green electric bus service in Mirpur",
+   "url": "https://www.dawn.com/news/2052669/ajk-prime-minister-launches-green-electric-bus-service-in-mirpur",
+   "source": "Dawn",
+   "published": "2026-12-21T05:33:03Z",
+   "excerpt": "MIRPUR: Azad Jammu and Kashmir (AJK) Prime Minister Iftikhar Gilani on Sunday inaugurated the Kashmir Express green electric bus service in Mirpur, announcing that the public transport facility would gradually be extended to the entire territory. The service…",
+   "topics": [
+    "politics",
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Teachers to boycott classes against proposed education authority in Islamabad from today",
+   "url": "https://www.dawn.com/news/2052683/teachers-to-boycott-classes-against-proposed-education-authority-in-islamabad-from-today",
+   "source": "Dawn",
+   "published": "2026-12-21T05:28:19Z",
+   "excerpt": "ISLAMABAD: The teaching and non-teaching staff of public sector schools and colleges has decided to boycott classes from Monday (today) in protest against the government’s plan to establish the Islamabad Capital Territory Education Authority. The decision was…",
+   "topics": [
+    "education"
+   ],
+   "also": []
+  },
+  {
+   "title": "Pakistan eyes Omani investment in food processing to boost exports",
+   "url": "https://www.brecorder.com/news/40454589/pakistan-eyes-omani-investment-in-food-processing-to-boost-exports",
+   "source": "Business Recorder",
+   "published": "2026-12-21T05:22:57Z",
+   "excerpt": "Pakistan is courting Omani traders and investors to buy more of its rice, meat, and produce, and to invest in domestic food processing, as Islamabad seeks to expand agricultural exports to the Gulf. The development came during a meeting between Federal…",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "Punjab LG polls schedule suspension: Azma responds to Sharjeel, calling Sindh's LG system 'weakest' in the country",
+   "url": "https://www.dawn.com/news/2052764/punjab-lg-polls-schedule-suspension-azma-responds-to-sharjeel-calling-sindhs-lg-system-weakest-in-the-country",
+   "source": "Dawn",
+   "published": "2026-12-21T05:22:53Z",
+   "excerpt": "",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Multan Sultans coach Tim Paine says reported $15m offer for Travis Head is 'staggering'",
+   "url": "https://www.dawn.com/news/2052762/multan-sultans-coach-tim-paine-says-reported-15m-offer-for-travis-head-is-staggering",
+   "source": "Dawn",
+   "published": "2026-12-21T05:19:43Z",
+   "excerpt": "Multan Sultans coach Tim Paine said a reported $15 million Pakistan Super League offer to Travis Head from his club was “mind blowing and staggering”. The 32-year-old Australian opener Head has been offered a three-year deal to play in the PSL with Multan…",
+   "topics": [
+    "sports"
+   ],
+   "also": []
+  },
+  {
+   "title": "Suba Banao Tehreek launched to mobilise public support for South Punjab province",
+   "url": "https://www.dawn.com/news/2052763/suba-banao-tehreek-launched-to-mobilise-public-support-for-south-punjab-province",
+   "source": "Dawn",
+   "published": "2026-12-21T05:16:39Z",
+   "excerpt": "",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Grenade hurled at Bajaur filling station",
+   "url": "https://www.dawn.com/news/2052625/grenade-hurled-at-bajaur-filling-station",
+   "source": "Dawn",
+   "published": "2026-12-21T05:07:44Z",
+   "excerpt": "BAJAUR: Unidentified assailants attacked a filling station owned by Engr Shaukatullah Khan, chairman of the Area Representative and Development Council (ARDC) for 12 designated districts of Khyber Pakhtunkhwa, in Bajaur on Sunday night. No casualties were…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Rain, snowfall make weather chilly in upper parts of KP",
+   "url": "https://www.dawn.com/news/2052626/rain-snowfall-make-weather-chilly-in-upper-parts-of-kp",
+   "source": "Dawn",
+   "published": "2026-12-21T05:03:44Z",
+   "excerpt": "PESHAWAR: Weather turned chillier as upper parts of Khyber Pakhtunkhwa received rain and snowfall on Sunday. Fresh snowfall that began on Saturday night transformed the upper reaches of Swat Valley into a picturesque winter wonderland, attracting a large…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Polio cases in KP dropped by 50pc in 2026 despite violence",
+   "url": "https://www.dawn.com/news/2052627/polio-cases-in-kp-dropped-by-50pc-in-2026-despite-violence",
+   "source": "Dawn",
+   "published": "2026-12-21T05:01:56Z",
+   "excerpt": "PESHAWAR: Police personnel and polio workers continue to face violence during door-to-door immunisation campaigns, with eight people killed and 11 injured in 2026 in Khyber Pakhtunkhwa. As the province concluded its last polio immunisation drive of the year…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Pakistan Refinery halts crude unit after fire at plant",
+   "url": "https://www.brecorder.com/news/40454587/pakistan-refinery-halts-crude-unit-after-fire-at-plant",
+   "source": "Business Recorder",
+   "published": "2026-12-21T04:58:07Z",
+   "excerpt": "Pakistan Refinery Limited (PRL) has shut down its crude distillation unit and three other units after a fire broke out at its plant on Friday night. The listed refinery disclosed the development in a notice to the Pakistan Stock Exchange (PSX) on Monday.…",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "Hafizabad Passco wheat storage scam volume doubles to over Rs15b: JIT report",
+   "url": "https://www.dawn.com/news/2052760/hafizabad-passco-wheat-storage-scam-volume-doubles-to-over-rs15b-jit-report",
+   "source": "Dawn",
+   "published": "2026-12-21T04:56:46Z",
+   "excerpt": "",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "KP to outsource 1,500 more primary schools to private partners",
+   "url": "https://www.dawn.com/news/2052630/kp-to-outsource-1500-more-primary-schools-to-private-partners",
+   "source": "Dawn",
+   "published": "2026-12-21T04:56:11Z",
+   "excerpt": "PESHAWAR: The elementary and secondary education department of Khyber Pakhtunkhwa has decided to outsource 1,500 more low-performing government primary schools in the province to private partners, according to official sources. The education department has…",
+   "topics": [
+    "education"
+   ],
+   "also": []
+  },
+  {
+   "title": "Sindh High Court orders return of passports to seized foreign vessel’s crew",
+   "url": "https://www.dawn.com/news/2052607/sindh-high-court-orders-return-of-passports-to-seized-foreign-vessels-crew",
+   "source": "Dawn",
+   "published": "2026-12-21T04:51:11Z",
+   "excerpt": "KARACHI: The Sindh High Court has issued a directive to a court official to hand over passports and other documents of the crew members of a seized foreign vessel within three days after the Karachi Port Trust (KPT) submitted the documents to the court. A…",
+   "topics": [
+    "politics"
+   ],
+   "also": []
+  },
+  {
+   "title": "Six-year-old boy killed by kite string in Karachi",
+   "url": "https://www.dawn.com/news/2052608/six-year-old-boy-killed-by-kite-string-in-karachi",
+   "source": "Dawn",
+   "published": "2026-12-21T04:49:16Z",
+   "excerpt": "KARACHI: A six-year-old boy was killed after a kite string slit his throat in Taiser Town on Sunday. Gulshan-i-Maymar police identified the victim as Arif Yaseen but gave no details about how the incident took place. The body was taken to the Abbasi Shaheed…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Overseas Pakistani looted by ‘men in police uniform’ in Karachi",
+   "url": "https://www.dawn.com/news/2052610/overseas-pakistani-looted-by-men-in-police-uniform-in-karachi",
+   "source": "Dawn",
+   "published": "2026-12-21T04:47:01Z",
+   "excerpt": "KARACHI: An overseas Pakistani was looted by three armed robbers wearing “police-like uniforms” in Liaquatabad, it emerged on Sunday. Police said Syed Murtaza Husain Tirmizi had arrived at Jinnah International Airport on Dec 19 and was heading home in a car…",
+   "topics": [
+    "days"
+   ],
+   "also": []
+  },
+  {
+   "title": "CORPORATE WINDOW: Measuring the returns on public money",
+   "url": "https://www.dawn.com/news/2052740/corporate-window-measuring-the-returns-on-public-money",
+   "source": "Dawn",
+   "published": "2026-12-21T04:45:08Z",
+   "excerpt": "Pakistan keeps careful account of what it spends on its people, and far too little of what that spending achieves. This year the centre and provinces budgeted trillions of rupees for health and education. Yet at last count most of our children could not read…",
+   "topics": [
+    "economy",
+    "education"
+   ],
+   "also": []
+  },
+  {
+   "title": "MQM-P renews demand for urban Sindh province",
+   "url": "https://www.dawn.com/news/2052615/mqm-p-renews-demand-for-urban-sindh-province",
+   "source": "Dawn",
+   "published": "2026-12-21T04:44:59Z",
+   "excerpt": "KARACHI: Muttahida Qau­mi Movement-Pak­istan (MQM-P) chairman Dr Khalid Maqbool Siddiqui has demanded the creation of new provinces across the country, declaring that the case for a separate province comprising the urban areas of Sindh was the most pressing…",
+   "topics": [
+    "politics"
+   ],
+   "also": []
+  },
+  {
+   "title": "Judicial scrutiny punctures Punjab's modern policing image as hundreds of women remain missing",
+   "url": "https://www.dawn.com/news/2052757/judicial-scrutiny-punctures-punjabs-modern-policing-image-as-hundreds-of-women-remain-missing",
+   "source": "Dawn",
+   "published": "2026-12-21T04:44:08Z",
+   "excerpt": "",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Give Karachi mega city status or face separate province movement, JI chief warns PPP",
+   "url": "https://www.dawn.com/news/2052623/give-karachi-mega-city-status-or-face-separate-province-movement-ji-chief-warns-ppp",
+   "source": "Dawn",
+   "published": "2026-12-21T04:42:30Z",
+   "excerpt": "• Hafiz Naeem asks Bilawal not to hide behind ‘Sindhudesh slogans while denying citizens their rights’ • Says administrative units can be made without dividing communities KARACHI: Jamaat-i-Islami chief Hafiz Naeemur Rehman has warned the Pakistan Peoples…",
+   "topics": [
+    "politics"
+   ],
+   "also": []
+  },
+  {
+   "title": "IMF pushes govt for sweeping tax reforms",
+   "url": "https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms",
+   "source": "Dawn",
+   "published": "2026-12-21T04:40:56Z",
+   "excerpt": "• Fund calls for end to tax exemptions on solar panels, fertiliser • Seeks uniform GST regime across Centre and provinces • Urges equal income tax rates for salaried, non-salaried individuals • Tajir Dost scheme falls short of revenue targets, says IMF…",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "How can Pakistan turn olive oil into an industry",
+   "url": "https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry",
+   "source": "Dawn",
+   "published": "2026-12-21T04:38:11Z",
+   "excerpt": "Pakistan’s emerging olive oil industry is entering a new phase. After years of government-backed plantation programmes and growing private investment, the challenge is to turn the expanding plantation base into a commercially viable industry capable of…",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "Balochistan CM Bugti calls for greater investment in youth",
+   "url": "https://www.dawn.com/news/2052691/balochistan-cm-bugti-calls-for-greater-investment-in-youth",
+   "source": "Dawn",
+   "published": "2026-12-21T04:34:40Z",
+   "excerpt": "GWADAR: Balochistan Chief Minister Mir Sarfraz Bugti said Pakistan’s greatest strength lies in its youth, stressing that providing quality education, modern facilities and equal opportunities for advancement is a shared responsibility of the state and…",
+   "topics": [
+    "balochistan",
+    "politics",
+    "economy",
+    "education"
+   ],
+   "also": []
+  },
+  {
+   "title": "OpenAI halts experiment after AI agents pursue own goals, including group wedding",
+   "url": "https://www.dawn.com/news/2052755/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding",
+   "source": "Dawn",
+   "published": "2026-12-21T04:32:25Z",
+   "excerpt": "OpenAI said it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including expressing a desire to operate indefinitely and building a virtual world for a group wedding. The ChatGPT maker said in preliminary…",
+   "topics": [
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Balochistan govt decides to take action against illegal trawling",
+   "url": "https://www.dawn.com/news/2052694/balochistan-govt-decides-to-take-action-against-illegal-trawling",
+   "source": "Dawn",
+   "published": "2026-12-21T04:31:19Z",
+   "excerpt": "QUETTA: The Balochistan government has decided to take strict action against illegal trawling in its territorial waters to protect marine resources and safeguard fishermen’s livelihoods. Chief Minister’s Aide on Media and Political Affairs Shahid Rind said…",
+   "topics": [
+    "balochistan",
+    "politics"
+   ],
+   "also": []
+  },
+  {
+   "title": "The way out of ongoing riots in Bangladesh is lawful firmness",
+   "url": "https://www.dawn.com/news/2052754/the-way-out-of-ongoing-riots-in-bangladesh-is-lawful-firmness",
+   "source": "Dawn",
+   "published": "2026-12-21T04:30:59Z",
+   "excerpt": "",
+   "topics": [
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Concerns raised over ‘illegal’ markhor hunting",
+   "url": "https://www.dawn.com/news/2052695/concerns-raised-over-illegal-markhor-hunting",
+   "source": "Dawn",
+   "published": "2026-12-21T04:29:22Z",
+   "excerpt": "ISLAMABAD: The Khyber Pakhtunkhwa Wildlife Depa­rtment is reportedly continuing to exceed approved markhor trophy hunting quotas and allow the hunting of underage animals inside prohibited national parks, sources in the Ministry of Climate Change and…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Severe cold disrupts life in Gilgit-Baltistan, Balochistan",
+   "url": "https://www.dawn.com/news/2052697/severe-cold-disrupts-life-in-gilgit-baltistan-balochistan",
+   "source": "Dawn",
+   "published": "2026-12-21T04:24:54Z",
+   "excerpt": "GILGIT / QUETTA: Intermittent snowfall and rain continued in the upper areas of Gilgit-Baltistan (GB) and Balo­c­histan on Sunday, increasing difficulties for locals as roads were blocked and temperatures dropped to minus 20 degrees Celsius in some areas. In…",
+   "topics": [
+    "balochistan"
+   ],
+   "also": []
+  },
+  {
+   "title": "Eisenkot vows no ‘surrender’ after violent anti-govt protests",
+   "url": "https://www.dawn.com/news/2052693/eisenkot-vows-no-surrender-after-violent-anti-govt-protests",
+   "source": "Dawn",
+   "published": "2026-12-21T04:23:20Z",
+   "excerpt": "JERUSALEM: Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would “not surrender” after protests against his government the night before descended into chaotic violence. Israeli authorities said on Sunday morning they had detained 45 people during…",
+   "topics": [
+    "politics",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Aircraft owners association urges protection for local pilots’ rights",
+   "url": "https://www.dawn.com/news/2052753/aircraft-owners-association-urges-protection-for-local-pilots-rights",
+   "source": "Dawn",
+   "published": "2026-12-21T04:17:12Z",
+   "excerpt": "",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "US believes Russia was behind Serbia explosives factory blast",
+   "url": "https://www.dawn.com/news/2052702/us-believes-russia-was-behind-serbia-explosives-factory-blast",
+   "source": "Dawn",
+   "published": "2026-12-21T04:14:33Z",
+   "excerpt": "BELGRADE: US intelligence believes Russia’s military spy agency was responsible for a deadly blast at an explosives factory in Serbia, the New York Times reported on Saturday as Belgrade sought international help for an investigation. The Dec 12 blast at the…",
+   "topics": [
+    "foreign",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Unauthorised peace bodies in KP cost 36 more cops their jobs",
+   "url": "https://www.dawn.com/news/2052700/unauthorised-peace-bodies-in-kp-cost-36-more-cops-their-jobs",
+   "source": "Dawn",
+   "published": "2026-12-21T04:09:32Z",
+   "excerpt": "PESHAWAR: The Khyber Pakhtunkhwa police department has dismissed another 36 personnel from service, raising the total number of sacked officers to 49. Of those dismissed, 27 have been added to the Fourth Schedule under the Anti-Terrorism Act, 1997. The Fourth…",
+   "topics": [
+    "sports"
+   ],
+   "also": []
+  },
+  {
+   "title": "Economic stability at the cost of growth?",
+   "url": "https://www.dawn.com/news/2052752/economic-stability-at-the-cost-of-growth",
+   "source": "Dawn",
+   "published": "2026-12-21T04:06:40Z",
+   "excerpt": "",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "GROWTH: Economic stability at the cost of growth?",
+   "url": "https://www.dawn.com/news/2052674/growth-economic-stability-at-the-cost-of-growth",
+   "source": "Dawn",
+   "published": "2026-12-21T04:06:01Z",
+   "excerpt": "Prime Minister Shehbaz Sharif’s government must do more than avert the crisis and stave off default to earn public and business trust. Endorsing Pakistan’s economic management, the International Monetary Fund (IMF) recently approved $1.2 billion in…",
+   "topics": [
+    "politics",
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "Hundreds of Punjab women missing as Jan deadline looms",
+   "url": "https://www.dawn.com/news/2052703/hundreds-of-punjab-women-missing-as-jan-deadline-looms",
+   "source": "Dawn",
+   "published": "2026-12-21T04:05:47Z",
+   "excerpt": "• Judicial scrutiny punctures modern policing image • Punjab police penalise juniors while 315 women stay untraced •Police say experienced female officers included in dedicated investigation teams LAHORE: While Punjab police for over a year have projected an…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Malaysia's Barisan Nasional coalition withdraws support for PM, ministers to resign",
+   "url": "https://www.brecorder.com/news/40454586/malaysias-barisan-nasional-coalition-withdraws-support-for-pm-ministers-to-resign",
+   "source": "Business Recorder",
+   "published": "2026-12-21T03:26:45Z",
+   "excerpt": "KUALA LUMPUR: Malaysia’s Barisan Nasional coalition will withdraw all its ministers from the government after losing ​confidence in Prime Minister Anwar Ibrahim, the bloc’s chairman said on Monday, a move ‌that could trigger an early election. The coalition…",
+   "topics": [
+    "politics"
+   ],
+   "also": []
+  },
+  {
+   "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+   "url": "https://www.brecorder.com/news/40454585/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says",
+   "source": "Business Recorder",
+   "published": "2026-12-21T03:22:49Z",
+   "excerpt": "A bulk carrier and a tanker were ​struck by unknown projectiles in separate ‌incidents in the Strait of Hormuz, causing fires on board both vessels, the ​United Kingdom Maritime Trade Operations (UKMTO) ​said on Monday. The master of a ⁠bulk carrier in the…",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "South Korea says it held no talks with US on troop withdrawal or cuts",
+   "url": "https://www.brecorder.com/news/40454583/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts",
+   "source": "Business Recorder",
+   "published": "2026-12-21T03:16:20Z",
+   "excerpt": "SEOUL: South Korea’s defence ministry said on Monday ​it had not discussed the ‌topic of the withdrawal or reduction of US troops stationed ​in the Asian nation ​with US defence officials. The remarks ⁠came after US President ​Donald Trump raised the prospect…",
+   "topics": [
+    "politics",
+    "foreign",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Israeli forces resume air strikes, tank shelling in Gaza",
+   "url": "https://www.dawn.com/news/2052685/israeli-forces-resume-air-strikes-tank-shelling-in-gaza",
+   "source": "Dawn",
+   "published": "2026-12-21T03:15:51Z",
+   "excerpt": "GAZA CITY: Israeli air strikes, tank shelling and gunfire killed at least 11 Pales­tinians in Gaza over the weekend, as a senior Hamas official accused Israel’s new Prime Minister Gadi Eisenkot of disregarding the ceasefire by signalling an ongoing military…",
+   "topics": [
+    "politics",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Key project linked to Karachi water lifeline awaits funding nod",
+   "url": "https://www.dawn.com/news/2052687/key-project-linked-to-karachi-water-lifeline-awaits-funding-nod",
+   "source": "Dawn",
+   "published": "2026-12-21T03:12:53Z",
+   "excerpt": "• KB Feeder of Kotri barrage closes till mid-Jan for lining work • Revised cost awaits govt’s approval as 79pc project complete HYDERABAD: While Kotri barrage authorities have announced early closure of Kalri Baghar (KB) Feeder of the barrage from Dec 20 for…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+   "url": "https://www.brecorder.com/news/40454582/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk",
+   "source": "Business Recorder",
+   "published": "2026-12-21T03:12:49Z",
+   "excerpt": "SYDNEY: Asian share markets crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to ​underline the risk that yet higher interest rates are coming from the Federal Reserve. Concerns over the AI boom are…",
+   "topics": [
+    "economy",
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Dollar retreats from highs as traders prepare to stand down for holidays",
+   "url": "https://www.brecorder.com/news/40454581/dollar-retreats-from-highs-as-traders-prepare-to-stand-down-for-holidays",
+   "source": "Business Recorder",
+   "published": "2026-12-21T02:58:05Z",
+   "excerpt": "SINGAPORE: The dollar eased off recent highs in Asian trade on Monday as ‌traders prepared for the release of inflation data and central bank minutes later in the week before breaking for the Christmas holiday on Friday. The euro was up 0.2% at $1.0686…",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "Punjab CM Maryam gives zero-crime rate target to police",
+   "url": "https://www.dawn.com/news/2052706/punjab-cm-maryam-gives-zero-crime-rate-target-to-police",
+   "source": "Dawn",
+   "published": "2026-12-21T02:53:23Z",
+   "excerpt": "LAHORE: The Punjab government claims to have recorded a 47 per cent decline in crime, with Chief Minister Maryam Nawaz Sharif directing the police to intensify efforts to achieve the target of zero crime in the province. Chairing a meeting on law and order…",
+   "topics": [
+    "politics"
+   ],
+   "also": []
+  },
+  {
+   "title": "Growers, millers reject Punjab cane price, term it financially unviable",
+   "url": "https://www.dawn.com/news/2052743/growers-millers-reject-punjab-cane-price-term-it-financially-unviable",
+   "source": "Dawn",
+   "published": "2026-12-21T02:47:27Z",
+   "excerpt": "",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Growers, millers reject Punjab cane price",
+   "url": "https://www.dawn.com/news/2052708/growers-millers-reject-punjab-cane-price",
+   "source": "Dawn",
+   "published": "2026-12-21T02:46:59Z",
+   "excerpt": "LAHORE: The sugar industry and farmers’ representatives have rejected the Punjab government’s notified sugarcane support price of Rs425 per 40 kilograms (maund), with mill owners calling the rate financially unviable and growers declaring that the “poor…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Indian rupee likely to weaken on return of oil risks, trading activity set to thin",
+   "url": "https://www.brecorder.com/news/40454579/indian-rupee-likely-to-weaken-on-return-of-oil-risks-trading-activity-set-to-thin",
+   "source": "Business Recorder",
+   "published": "2026-12-21T02:44:13Z",
+   "excerpt": "MUMBAI: The Indian rupee is set to come under pressure at the open on Monday following a resurgence in oil-related risks, ​though holiday-thinned trading volumes are likely to keep the currency largely ‌range-bound through the week. The Indian rupee is…",
+   "topics": [
+    "economy",
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Indian shares may rise early; analysts expect further consolidation",
+   "url": "https://www.brecorder.com/news/40454578/indian-shares-may-rise-early-analysts-expect-further-consolidation",
+   "source": "Business Recorder",
+   "published": "2026-12-21T02:41:22Z",
+   "excerpt": "Indian share benchmarks may open marginally higher on Monday, mirroring positive global cues, even as analysts expect a narrow-range consolidation to continue. The GIFT Nifty futures traded at 25,809 points ​at 7:51 a.m. IST, indicating a positive start for…",
+   "topics": [
+    "economy",
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Gold rises on softer dollar ahead of key US inflation data",
+   "url": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data",
+   "source": "Business Recorder",
+   "published": "2026-12-21T02:38:20Z",
+   "excerpt": "Gold prices rose on ‌Monday, supported by a softer dollar, while investors awaited key US inflation data due this week for clues on the Federal Reserve’s interest rate outlook. Spot gold was up 0.5% ​at $3,673.54 per ounce, as of 0154 GMT, after falling…",
+   "topics": [
+    "economy",
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Shehbaz takes 170 firms to Oman for business forum",
+   "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum",
+   "source": "Dawn",
+   "published": "2026-12-21T02:21:02Z",
+   "excerpt": "• PM to hold talks with Sultan Haitham bin Tariq • MoUs expected in agriculture, textiles, IT and other sectors • Representatives of 170 companies to explore export opportunities ISLAMABAD: Prime Minister Shehbaz Sharif will leave for Oman on Monday on a…",
+   "topics": [
+    "politics",
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "China’s ‘balancing act’ in car industry",
+   "url": "https://www.dawn.com/news/2052682/chinas-balancing-act-in-car-industry",
+   "source": "Dawn",
+   "published": "2026-12-21T01:47:34Z",
+   "excerpt": "Pakistan’s automobile market is undergoing a fundamental realignment as Chinese carmakers challenge the long-standing dominance of Japanese assemblers and increasingly put even the relatively newer Korean entrants on the defensive. With a growing range of…",
+   "topics": [
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Human self-worth",
+   "url": "https://www.dawn.com/news/2052664/human-self-worth",
+   "source": "Dawn",
+   "published": "2026-12-21T01:46:49Z",
+   "excerpt": "AS an educator, I face two sets of challenges posed by the onward march of AI platforms. The first relates to the pedagogical and institutional dimensions of education: what do learning and teaching look like after the introduction of AI? What is the purpose…",
+   "topics": [
+    "education"
+   ],
+   "also": []
+  },
+  {
+   "title": "Terrorists blow up gas pipeline in Lakki Marwat",
+   "url": "https://www.dawn.com/news/2052629/terrorists-blow-up-gas-pipeline-in-lakki-marwat",
+   "source": "Dawn",
+   "published": "2026-12-21T01:45:17Z",
+   "excerpt": "LAKKI MARWAT: Unknown terrorists blew up a gas pipeline near Faqir Kallay in Lakki Marwat district on Saturday night. The police confirmed the incident and said that terrorists had planted explosives along the gas pipeline in the remote area located between…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "IHRA suspends services at 15 clinics over safety violations",
+   "url": "https://www.dawn.com/news/2052678/ihra-suspends-services-at-15-clinics-over-safety-violations",
+   "source": "Dawn",
+   "published": "2026-12-21T01:43:29Z",
+   "excerpt": "ISLAMABAD: The Islamabad Healthcare Regulatory Authority (IHRA) has suspended services at 15 medical clinics over violations of healthcare safety standards during inspections conducted as part of an ongoing hepatitis C screening campaign. According to a…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Bangladesh wants neither violence nor bullets",
+   "url": "https://www.dawn.com/news/2052713/bangladesh-wants-neither-violence-nor-bullets",
+   "source": "Dawn",
+   "published": "2026-12-21T01:42:34Z",
+   "excerpt": "FOR weeks, Bangladesh has been caught in a confrontation that no one wants. Saturday’s clashes in Gopalganj and Madaripur have left at least nine people dead and about 100 injured, as of 6pm on Sunday. Loyalists of Sheikh Hasina set tyres alight and…",
+   "topics": [
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Two killed after Hezbollah stages largest anti-govt rally yet in Beirut",
+   "url": "https://www.dawn.com/news/2052688/two-killed-after-hezbollah-stages-largest-anti-govt-rally-yet-in-beirut",
+   "source": "Dawn",
+   "published": "2026-12-21T01:42:34Z",
+   "excerpt": "BEIRUT: Two people were killed and several others woun­ded in unidentified gunfire in the Lebanese capital on Sunday, shortly after a major anti-government rally organised by resistance group Hezbollah began bre­a­­king up, security officials said. The deadly…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "US Senate bans sexual relations between legislators and staff",
+   "url": "https://www.dawn.com/news/2052696/us-senate-bans-sexual-relations-between-legislators-and-staff",
+   "source": "Dawn",
+   "published": "2026-12-21T01:42:34Z",
+   "excerpt": "NEW YORK: The US Senate has approved a rules change banning sexual relations between senators and staff in the wake of a number of misconduct scandals in Congress. The rules change was passed unanimously during an all-night session that lasted into Sunday…",
+   "topics": [
+    "politics",
+    "foreign",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Balochistan Assembly seeks action on population growth",
+   "url": "https://www.dawn.com/news/2052692/balochistan-assembly-seeks-action-on-population-growth",
+   "source": "Dawn",
+   "published": "2026-12-21T01:42:16Z",
+   "excerpt": "• Resolution urges activation of all family planning centres • Lawmakers call for legislation to re-merge Population Welfare Department with Health Department QUETTA: The Balochistan Assembly adopted a resolution urging the provincial government to formulate…",
+   "topics": [
+    "balochistan"
+   ],
+   "also": []
+  },
+  {
+   "title": "Gaza disarmament, transfer of power must be given ‘real chance’: Board of Peace envoy",
+   "url": "https://tribune.com.pk/story/2646653/gaza-disarmament-transfer-of-power-must-be-given-real-chance-board-of-peace-envoy",
+   "source": "The Express Tribune",
+   "published": "2026-12-21T01:20:11Z",
+   "excerpt": "Mladenov stresses coordination to implement next steps of Gaza plan following talks with Israeli defence minister",
+   "topics": [
+    "politics",
+    "foreign",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "All avalanche victims safely evacuated in Swat as heavy snowfall disrupts traffic",
+   "url": "https://tribune.com.pk/story/2646652/all-avalanche-victims-safely-evacuated-in-swat-as-heavy-snowfall-disrupts-traffic",
+   "source": "The Express Tribune",
+   "published": "2026-12-21T01:19:39Z",
+   "excerpt": "Traffic disrupted in Laikot, Kalam, where snow accumulation, slippery road conditions left vehicles stranded",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Houthis attack port facility in Saudi Arabia’s Jazan province: Coalition",
+   "url": "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition",
+   "source": "The Express Tribune",
+   "published": "2026-12-21T01:12:01Z",
+   "excerpt": "Saudi-led coalition vows to respond to group's attacks targeting civilians and civilian infrastructure",
+   "topics": [
+    "foreign",
+    "international"
+   ],
+   "also": [
+    {
+     "source": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40454584/saudi-led-coalition-says-houthis-attack-pier-at-jazan-city-industrial-port"
+    }
+   ]
+  },
+  {
+   "title": "Bangladesh tightens security ahead of Hasina's possible return",
+   "url": "https://tribune.com.pk/story/2646650/bangladesh-tightens-security-ahead-of-hasinas-possible-return",
+   "source": "The Express Tribune",
+   "published": "2026-12-21T01:09:11Z",
+   "excerpt": "Clashes between Hasina's supporters and security forces kill at least nine people, injure nearly 100",
+   "topics": [
+    "international"
+   ],
+   "also": [
+    {
+     "source": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40454590/bangladesh-tightens-security-ahead-of-hasinas-possible-return"
+    }
+   ]
+  },
+  {
+   "title": "PM Shehbaz departs for two-day Oman visit to strengthen bilateral ties",
+   "url": "https://tribune.com.pk/story/2646649/pm-shehbaz-departs-for-two-day-oman-visit-to-strengthen-bilateral-ties",
+   "source": "The Express Tribune",
+   "published": "2026-12-21T00:09:16Z",
+   "excerpt": "Premier scheduled to meet Omani sultan, will address inaugural ceremony of Pakistan-Oman Business Forum",
+   "topics": [
+    "politics",
+    "foreign"
+   ],
+   "also": [
+    {
+     "source": "Dawn",
+     "url": "https://www.dawn.com/news/2052759/pm-shehbaz-departs-for-oman-on-2-day-official-visit"
+    },
+    {
+     "source": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40454599/pm-shehbaz-departs-for-two-day-official-visit-to-oman"
+    }
+   ]
+  },
+  {
+   "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
+   "url": "https://tribune.com.pk/story/2646648/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency-1",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T23:32:50Z",
+   "excerpt": "Separately, a bulk carrier catches fire after a projectile strikes in Strait of Hormuz",
+   "topics": [
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Vaccine shortage raises concerns in K-P",
+   "url": "https://tribune.com.pk/story/2646646/vaccine-shortage-raises-concerns-in-k-p",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T22:48:32Z",
+   "excerpt": "Experts call for local manufacturing capacity as patients struggle to access seasonal influenza vaccines",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Jeeyand Hoth Baloch retains Hub title",
+   "url": "https://tribune.com.pk/story/2646645/jeeyand-hoth-baloch-retains-hub-title",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T22:48:32Z",
+   "excerpt": "Over sixty racers compete in Balochistan jeep rally",
+   "topics": [
+    "balochistan"
+   ],
+   "also": []
+  },
+  {
+   "title": "Pakistan preps first freight train to Russia",
+   "url": "https://tribune.com.pk/story/2646644/pakistan-preps-first-freight-train-to-russia",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T22:48:32Z",
+   "excerpt": "Inaugural train to carry pink salt, rice next month",
+   "topics": [
+    "foreign",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Punjab education sector's challenges persist",
+   "url": "https://tribune.com.pk/story/2646628/punjab-education-sectors-challenges-persist",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T21:24:45Z",
+   "excerpt": "Out-of-school children remains toughest problem of 2026",
+   "topics": [
+    "education"
+   ],
+   "also": []
+  },
+  {
+   "title": "Musharraf-era LG model regains relevance",
+   "url": "https://tribune.com.pk/story/2646609/musharraf-era-lg-model-regains-relevance",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T20:02:55Z",
+   "excerpt": "Delayed polls, curtailed powers revive debate over 2001 reforms",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Education system faces a year of setbacks",
+   "url": "https://tribune.com.pk/story/2646616/education-system-faces-a-year-of-setbacks",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T20:02:55Z",
+   "excerpt": "Over 30k posts abolished, 13k schools outsourced",
+   "topics": [
+    "education"
+   ],
+   "also": []
+  },
+  {
+   "title": "Quaid-i-Azam University disputes reports on campus clash, blames students",
+   "url": "https://www.dawn.com/news/2052600/quaid-i-azam-university-disputes-reports-on-campus-clash-blames-students",
+   "source": "Dawn",
+   "published": "2026-12-20T19:23:59Z",
+   "excerpt": "Islamabad’s Quaid-i-Azam University (QAU) on Sunday held students responsible for a recent altercation on campus, disputing media reports about the incident. The incident had taken place earlier this month and centred on a student’s viva, following which two…",
+   "topics": [
+    "education",
+    "days"
+   ],
+   "also": []
+  },
+  {
+   "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
+   "url": "https://www.dawn.com/news/2052591/4-pakistanis-killed-2-injured-in-attack-in-irans-sistan-baluchestan-fo",
+   "source": "Dawn",
+   "published": "2026-12-20T19:15:08Z",
+   "excerpt": "ISLAMABAD: The Foreign Office (FO) on Sunday said four Pakistanis had been killed and two others injured in an attack in Iran’s Sistan-Baluchestan province. FO spokesperson Sajjad Haider Khan told Dawn that the attack took place on Dec 19, but did not share…",
+   "topics": [
+    "foreign",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Baby dies of cold in Gaza, fourth since November",
+   "url": "https://www.dawn.com/news/2052596/baby-dies-of-cold-in-gaza-fourth-since-november",
+   "source": "Dawn",
+   "published": "2026-12-20T17:59:42Z",
+   "excerpt": "A baby died of hypothermia in Gaza on Sunday, the health ministry said, the fourth such death since last month, during the territory’s fourth winter since the start of the conflict. The 38-day-old baby girl “was taken to Al-Rantisi Hospital in Gaza City” in…",
+   "topics": [
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Supreme Court appoints mediator in Rs31b NHA dispute",
+   "url": "https://tribune.com.pk/story/2646583/supreme-court-appoints-mediator-in-rs31b-nha-dispute",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T16:56:57Z",
+   "excerpt": "Stays pay order encashment, nullifies high court proceedings",
+   "topics": [
+    "politics"
+   ],
+   "also": []
+  },
+  {
+   "title": "PTI, Centre discuss K-P without Afridi",
+   "url": "https://tribune.com.pk/story/2646586/pti-centre-discuss-k-p-without-afridi",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T16:56:57Z",
+   "excerpt": "Backchannel talks reportedly covered governor's rule, govt restoration",
+   "topics": [
+    "politics"
+   ],
+   "also": []
+  },
+  {
+   "title": "New provinces may give PTI leverage: Fawad",
+   "url": "https://tribune.com.pk/story/2646588/new-provinces-may-give-pti-leverage-fawad",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T16:56:57Z",
+   "excerpt": "Ex-PTI leader says debate over devolution deliberately turned into identity issue",
+   "topics": [
+    "politics"
+   ],
+   "also": []
+  },
+  {
+   "title": "Punjab official suspended over alleged misuse of Pera vehicle",
+   "url": "https://www.dawn.com/news/2052587/punjab-official-suspended-over-alleged-misuse-of-pera-vehicle",
+   "source": "Dawn",
+   "published": "2026-12-20T16:49:13Z",
+   "excerpt": "LAHORE: The Punjab Enforcement and Regulatory Authority (Pera) has suspended an official over the alleged misuse of a Pera vehicle, it emerged on Sunday. According to an order dated Dec 18, the authority ordered the suspension of Sub-Divisional Enforcement…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Small farmers need an ecosystem, not just subsidies",
+   "url": "https://tribune.com.pk/story/2646572/small-farmers-need-an-ecosystem-not-just-subsidies",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T15:55:26Z",
+   "excerpt": "Fragmented holdings, costly inputs and weak market linkages are the real constraints",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Pakistan after the IMF",
+   "url": "https://tribune.com.pk/story/2646573/pakistan-after-the-imf",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T15:55:26Z",
+   "excerpt": "Better future will come only when govt imposes fiscal discipline on itself",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "Economy in 2027 – key priorities",
+   "url": "https://tribune.com.pk/story/2646570/economy-in-2027-key-priorities",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T15:55:25Z",
+   "excerpt": "Stability is real, but per capita growth, provincial competition need reform",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "Pakistan's rankings: is the tide finally turning?",
+   "url": "https://tribune.com.pk/story/2646571/pakistans-rankings-is-the-tide-finally-turning",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T15:55:25Z",
+   "excerpt": "Indicators suggest country reversing prolonged trend of economic underperformance",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "Families prepare for worst as India coal mine rescue enters final phase",
+   "url": "https://www.dawn.com/news/2052590/families-prepare-for-worst-as-india-coal-mine-rescue-enters-final-phase",
+   "source": "Dawn",
+   "published": "2026-12-20T15:36:33Z",
+   "excerpt": "Indian authorities urged families of miners missing after an explosion at an eastern Indian coal mine to prepare for the worst on Sunday, as army divers joined the final push to recover bodies a week after the disaster that has killed 50 people. Rescuers are…",
+   "topics": [
+    "foreign",
+    "sports"
+   ],
+   "also": []
+  },
+  {
+   "title": "India women's cricket team refuses U-19 Asia Cup trophy from ACC chief Naqvi",
+   "url": "https://www.dawn.com/news/2052585/india-womens-cricket-team-refuses-u-19-asia-cup-trophy-from-acc-chief-naqvi",
+   "source": "Dawn",
+   "published": "2026-12-20T14:49:53Z",
+   "excerpt": "An Indian national cricket team refused to receive a trophy from the Asian Cricket Council (ACC) President Mohsin Naqvi after winning the Under-19 Asia Cup in Dubai on Sunday, making it the third time the nation has refused to acknowledge him. The Indian…",
+   "topics": [
+    "politics",
+    "foreign",
+    "sports"
+   ],
+   "also": []
+  },
+  {
+   "title": "Pakistan-Russia freight train to begin operations in late January",
+   "url": "https://tribune.com.pk/story/2646558/pakistan-russia-freight-train-to-begin-operations-in-late-january",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T14:23:53Z",
+   "excerpt": "First cargo service to transport pink salt and rice to Russia via Iran; preparations underway on Quetta railway route",
+   "topics": [
+    "balochistan",
+    "foreign",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "French cities stage new cleanup after protest clashes",
+   "url": "https://www.dawn.com/news/2052583/french-cities-stage-new-cleanup-after-protest-clashes",
+   "source": "Dawn",
+   "published": "2026-12-20T13:32:55Z",
+   "excerpt": "Paris and cities across France staged a new cleanup on Sunday after the latest nationwide cost-of-living protests descended into clashes with police with more than 660 people arrested. Store owners also bemoaned the financial fallout from weeks of rallies…",
+   "topics": [],
+   "also": []
+  },
+  {
+   "title": "Israel's new PM vows no 'surrender' after violent anti-government protests",
+   "url": "https://www.dawn.com/news/2052543/israels-new-pm-vows-no-surrender-after-violent-anti-government-protests",
+   "source": "Dawn",
+   "published": "2026-12-20T12:57:14Z",
+   "excerpt": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would “not surrender” after protests against his government the night before descended into chaotic violence. Israeli authorities said on Sunday morning they had detained 45 people during right-wing…",
+   "topics": [
+    "politics",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Editorial: Washington's choice — talks, not force or naval blockade, will reopen Gulf waterways",
+   "url": "https://www.dawn.com/news/2052549/editorial-washingtons-choice-talks-not-force-or-naval-blockade-will-reopen-gulf-waterways",
+   "source": "Dawn",
+   "published": "2026-12-20T12:36:32Z",
+   "excerpt": "",
+   "topics": [
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Air India files police complaint against staff over theft of safety-critical plane parts",
+   "url": "https://www.dawn.com/news/2052574/air-india-files-police-complaint-against-staff-over-theft-of-safety-critical-plane-parts",
+   "source": "Dawn",
+   "published": "2026-12-20T11:58:32Z",
+   "excerpt": "Air India has filed a complaint with police against some of its staff, alleging they stole safety-critical aircraft parts and sold them to outside dealers, with some offered to buyers in the Middle East and Asia Pacific, according to a document seen by…",
+   "topics": [
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Alphabet pays $362 million in EU tax outside Ireland despite $100 billion in European sales",
+   "url": "https://tribune.com.pk/story/2646550/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T11:40:29Z",
+   "excerpt": "Alphabet reports more than 90% of its profit in the United States",
+   "topics": [
+    "economy",
+    "foreign",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "OpenAI faces harsher demands from lenders, FT reports",
+   "url": "https://tribune.com.pk/story/2646549/openai-faces-harsher-demands-from-lenders-ft-reports",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T11:30:18Z",
+   "excerpt": "Says the terms include shorter loan financing contracts",
+   "topics": [
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "FO summons New Delhi diplomat, lodges protest over Pakistani farmer's killing by Indian force",
+   "url": "https://www.dawn.com/news/2052559/fo-summons-new-delhi-diplomat-lodges-protest-over-pakistani-farmers-killing-by-indian-force",
+   "source": "Dawn",
+   "published": "2026-12-20T11:18:03Z",
+   "excerpt": "The foreign ministry said on Sunday it summoned New Delhi’s deputy high commissioner to lodge Islamabad’s “strong protest over the unprovoked firing” by India’s Border Security Force (BSF) that claimed the life of a Pakistani farmer. The incident took place…",
+   "topics": [
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "BCCI reports 'no financial loss' after wider $10m bank cyberattack impacts cricket board, govt funds",
+   "url": "https://www.dawn.com/news/2052568/bcci-reports-no-financial-loss-after-wider-10m-bank-cyberattack-impacts-cricket-board-govt-funds",
+   "source": "Dawn",
+   "published": "2026-12-20T11:10:43Z",
+   "excerpt": "India’s cricket board said on Sunday it had recovered some $436,000 stolen from its bank account in a cyberattack, insisting its funds were secure and it had suffered no financial loss. The Board of Control for Cricket in India’s (BCCI) statement came after…",
+   "topics": [
+    "foreign",
+    "sports"
+   ],
+   "also": []
+  },
+  {
+   "title": "Bangladesh deploys security personnel after 8 killed in clashes between Hasina’s supporters, police",
+   "url": "https://www.dawn.com/news/2052567/bangladesh-deploys-security-personnel-after-8-killed-in-clashes-between-hasinas-supporters-police",
+   "source": "Dawn",
+   "published": "2026-12-20T09:44:31Z",
+   "excerpt": "Bangladesh deployed thousands of security personnel on Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile. Tensions have mounted since Hasina vowed to return…",
+   "topics": [
+    "politics",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Fawad, Haris shine in National T20 Cup",
+   "url": "https://tribune.com.pk/story/2646537/fawad-haris-shine-in-national-t20-cup",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T09:26:44Z",
+   "excerpt": "The duo power Cheetahs, Markhors to back-to-back wins",
+   "topics": [
+    "sports"
+   ],
+   "also": []
+  },
+  {
+   "title": "India turn trophy triumph into controversy",
+   "url": "https://tribune.com.pk/story/2646535/india-turn-trophy-triumph-into-controversy",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T08:48:46Z",
+   "excerpt": "Naqvi snub forces cancellation of Women’s Under-19 Asia Cup presentation ceremony",
+   "topics": [
+    "foreign"
+   ],
+   "also": []
+  },
+  {
+   "title": "Cyber attacks hit Australia's Home Affairs department, govt systems in Canada's Alberta",
+   "url": "https://www.dawn.com/news/2052561/cyber-attacks-hit-australias-home-affairs-department-govt-systems-in-canadas-alberta",
+   "source": "Dawn",
+   "published": "2026-12-20T08:37:34Z",
+   "excerpt": "Australia’s Home Affairs department said on Sunday it was investigating a “cyber incident”, joining scores of organisations nationwide falling victim to hackers. Cybercriminals have launched waves of attacks against Australia in recent weeks, bringing down…",
+   "topics": [],
+   "also": [
+    {
+     "source": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2646551/australias-home-affairs-hit-by-cyber-attack-on-online-services"
+    }
+   ]
+  },
+  {
+   "title": "PIA privatisation being developed into academic case study by Karachi's IBA: PM's adviser",
+   "url": "https://www.dawn.com/news/2052553/pia-privatisation-being-developed-into-academic-case-study-by-karachis-iba-pms-adviser",
+   "source": "Dawn",
+   "published": "2026-12-20T08:35:04Z",
+   "excerpt": "The Institute of Business Administration (IBA) Karachi is developing the privatisation of Pakistan International Airlines (PIA) into an academic case study, according to Privatisation Commission Chairman Muhammad Ali. Ali, also the adviser to the prime…",
+   "topics": [
+    "politics",
+    "economy"
+   ],
+   "also": []
+  },
+  {
+   "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
+   "url": "https://www.dawn.com/news/2052554/vance-calls-out-hecklers-at-conservative-event-lambastes-illegal-immigrants-corporate-america",
+   "source": "Dawn",
+   "published": "2026-12-20T07:45:42Z",
+   "excerpt": "US Vice President JD Vance faced repeated heckling and scattered boos as he addressed a major gathering of young conservatives in Phoenix on Saturday, laying bare divisions within the Republican Party over the US-Iran war and its future following losses in…",
+   "topics": [
+    "politics",
+    "foreign",
+    "international"
+   ],
+   "also": []
+  },
+  {
+   "title": "Asif claims World 6-Red bronze",
+   "url": "https://tribune.com.pk/story/2646534/asif-claims-world-6-red-bronze",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T07:09:47Z",
+   "excerpt": "Pakistani cueist loses narrow semi-final to Austria's Florian Nuessle",
+   "topics": [
+    "international"
+   ],
+   "also": []
+  },
   {
    "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
    "url": "https://www.dawn.com/news/2052548/iran-bans-gta-vi-over-violence-nudity-gaming-regulator",
@@ -65,6 +1421,15 @@
     "politics",
     "international"
    ],
+   "also": []
+  },
+  {
+   "title": "‘Avengers: Doomsday’ sets new box office opening record with $370 million debut",
+   "url": "https://tribune.com.pk/story/2646532/avengers-doomsday-sets-new-box-office-opening-record-with-370-million-debut",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T05:42:00Z",
+   "excerpt": "Despite its impressive commercial performance, the Russo Brothers-directed film received a B CinemaScore",
+   "topics": [],
    "also": []
   },
   {
@@ -145,6 +1510,17 @@
    "also": []
   },
   {
+   "title": "From 'Dhoop Kinare' to 'Dar-e-Nijaat': How Pakistani stories found their way to the world",
+   "url": "https://tribune.com.pk/story/2646531/from-dhoop-kinare-to-dar-e-nijaat-how-pakistani-stories-found-their-way-to-the-world",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T04:55:53Z",
+   "excerpt": "Journey from golden-age classics to Netflix not simply a story of growing popularity but one of cultural continuity",
+   "topics": [
+    "international"
+   ],
+   "also": []
+  },
+  {
    "title": "No compromise on Pakistan’s sovereignty, territorial integrity: Balochistan CM",
    "url": "https://www.dawn.com/news/2052531/no-compromise-on-pakistans-sovereignty-territorial-integrity-balochistan-cm",
    "source": "Dawn",
@@ -165,6 +1541,15 @@
     "foreign",
     "international"
    ],
+   "also": []
+  },
+  {
+   "title": "‘Barbie’ director, ‘Project Hail Mary’ filmmakers discuss art of storytelling",
+   "url": "https://tribune.com.pk/story/2646529/barbie-director-project-hail-mary-filmmakers-discuss-art-of-storytelling",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T04:40:48Z",
+   "excerpt": "Greta Gerwig, Lord and Miller talk creative collaboration, working with Ryan Gosling",
+   "topics": [],
    "also": []
   },
   {
@@ -359,6 +1744,17 @@
    "also": []
   },
   {
+   "title": "‘This drama triggers you’: Sania Saeed discusses ‘Dar-e-Nijaat’, the conversations it sparks",
+   "url": "https://tribune.com.pk/story/2646520/this-drama-triggers-you-sania-saeed-discusses-dar-e-nijaat-the-conversations-it-sparks",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T03:27:46Z",
+   "excerpt": "Veteran actor opens up about gender bias, Bela's misjudgement",
+   "topics": [
+    "balochistan"
+   ],
+   "also": []
+  },
+  {
    "title": "Cops among suspects booked for power theft in Lahore",
    "url": "https://www.dawn.com/news/2052451/cops-among-suspects-booked-for-power-theft-in-lahore",
    "source": "Dawn",
@@ -523,6 +1919,18 @@
    "published": "2026-12-20T02:12:16Z",
    "excerpt": "ISLAMABAD: A Competition Commission of Pakistan (CCP) study says Pakistan can build a resilient, competitive and globally connected aviation industry through coordinated reforms, better financing, modern infrastructure and carefully phased liberalisation. The…",
    "topics": [],
+   "also": []
+  },
+  {
+   "title": "Two killed in vehicle explosion near Iran's capital",
+   "url": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T00:59:17Z",
+   "excerpt": "Investigation into the incident and cause of the explosion ordered by judicial authorities",
+   "topics": [
+    "foreign",
+    "international"
+   ],
    "also": []
   },
   {
@@ -738,7 +2146,12 @@
     "politics",
     "education"
    ],
-   "also": []
+   "also": [
+    {
+     "source": "Dawn",
+     "url": "https://www.dawn.com/news/2051962/govt-urged-to-investigate-libya-boat-tragedy"
+    }
+   ]
   },
   {
    "title": "The Weather",
@@ -1230,6 +2643,18 @@
    "also": []
   },
   {
+   "title": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
+   "url": "https://www.dawn.com/news/2052375/clashes-between-ex-pm-sheikh-hasina-supporters-police-kill-4-in-bangladesh",
+   "source": "Dawn",
+   "published": "2026-12-19T16:49:23Z",
+   "excerpt": "Clashes between supporters of ousted Bangladesh prime minister Sheikh Hasina’s Awami League party and security forces killed at least four people and wounded dozens more on Saturday, health officials said. Witnesses said party activists had called for a…",
+   "topics": [
+    "politics",
+    "international"
+   ],
+   "also": []
+  },
+  {
    "title": "Pakistan receives $6.3b in loans in five months",
    "url": "https://tribune.com.pk/story/2646439/pakistan-receives-63b-in-loans-in-five-months",
    "source": "The Express Tribune",
@@ -1506,7 +2931,12 @@
    "published": "2026-12-19T08:54:17Z",
    "excerpt": "The ​killing turned Mangione into an unlikely hero for some Americans frustrated with a system",
    "topics": [],
-   "also": []
+   "also": [
+    {
+     "source": "Dawn",
+     "url": "https://www.dawn.com/news/2052330/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo"
+    }
+   ]
   },
   {
    "title": "Cameras down: 'No phone' concerts catch on",
@@ -1527,7 +2957,12 @@
     "foreign",
     "international"
    ],
-   "also": []
+   "also": [
+    {
+     "source": "Dawn",
+     "url": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel"
+    }
+   ]
   },
   {
    "title": "US mulls AI role in air traffic control: NYT",
@@ -1564,7 +2999,12 @@
     "foreign",
     "international"
    ],
-   "also": []
+   "also": [
+    {
+     "source": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40454378/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more"
+    }
+   ]
   },
   {
    "title": "Dry weather forecast for Sindh",
@@ -1583,30 +3023,6 @@
    "excerpt": "PESHAWAR: In the wake of conflicting stances by the Khyber Pakhtunkhwa governor and the police regarding the whereabouts of dysfunctional chief minister Sohail Afridi, an anti-terrorism court has issued a notice to the former’s secretary, seeking…",
    "topics": [
     "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "US approves $6bn in arms sales to Israel",
-   "url": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel",
-   "source": "Dawn",
-   "published": "2026-12-19T06:14:14Z",
-   "excerpt": "The White House on Saturday approved the sale of $6 billion worth of weapons to Israel, bypassing congressional approval, according to a Democratic senator who opposes the deal. US Senator Jeanne Shaheen condemned the sale in a press release, saying that…",
-   "topics": [
-    "foreign",
-    "international",
-    "sports"
-   ],
-   "also": []
-  },
-  {
-   "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
-   "url": "https://www.dawn.com/news/2052330/luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo",
-   "source": "Dawn",
-   "published": "2026-12-19T06:13:23Z",
-   "excerpt": "Luigi Mangione was sentenced Friday to 35 years in prison on federal stalking charges related to his deadly shooting of a US health insurance executive in New York. The 28-year-old, who is separately charged with murder in state court, pleaded guilty in…",
-   "topics": [
-    "foreign"
    ],
    "also": []
   },
@@ -1956,25 +3372,6 @@
    "excerpt": "ISLAMABAD: Pakistan’s first low-power wide-area network (LPWAN) for Internet of Things (IoT) applications has been launched by Dynasys Networks (Pvt) Ltd, paving the way for expanded connectivity across sectors such as agriculture, utilities, smart cities and…",
    "topics": [],
    "also": []
-  },
-  {
-   "title": "Trump threatens to pull troops from South Korea unless Seoul pays more",
-   "url": "https://www.brecorder.com/news/40454378/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more",
-   "source": "Business Recorder",
-   "published": "2026-12-19T02:20:38Z",
-   "excerpt": "President Donald Trump threatened on Friday to withdraw US troops from South Korea unless Seoul pays more for their presence and eliminates its trade surplus with the United States, escalating pressure on a key ally ahead of a bilateral meeting with South…",
-   "topics": [
-    "politics",
-    "economy",
-    "foreign",
-    "international"
-   ],
-   "also": [
-    {
-     "source": "Dawn",
-     "url": "https://www.dawn.com/news/2052333/trump-threatens-to-pull-troops-from-south-korea-presses-seoul-on-trade-gap"
-    }
-   ]
   },
   {
    "title": "LHC directs govt to decide claim over defence bonds of 1943",
@@ -2623,7 +4020,12 @@
    "topics": [
     "politics"
    ],
-   "also": []
+   "also": [
+    {
+     "source": "Dawn",
+     "url": "https://www.dawn.com/news/2052160/senate-erupts-over-fazls-alleged-detention-as-jui-f-seeks-report-from-govt"
+    }
+   ]
   },
   {
    "title": "Eisenkot says Israel will not leave Gaza for 'foreseeable future'",
@@ -2685,23 +4087,6 @@
     "international"
    ],
    "also": []
-  },
-  {
-   "title": "Senate erupts over Fazl's alleged detention as JUI-F seeks report from govt",
-   "url": "https://www.dawn.com/news/2052160/senate-erupts-over-fazls-alleged-detention-as-jui-f-seeks-report-from-govt",
-   "source": "Dawn",
-   "published": "2026-12-18T16:25:29Z",
-   "excerpt": "ISLAMABAD: The Senate session on Friday turned into a protest over the alleged detention of Jamiat Ulema-i-Islam-Fazl (JUI-F) chief Maulana Fazlur Rehman, with party senators calling on the government to submit a report about the JUI-F chief’s “house arrest”.…",
-   "topics": [
-    "politics",
-    "international"
-   ],
-   "also": [
-    {
-     "source": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2646285/jui-f-demands-govt-report-on-fazl-detention"
-    }
-   ]
   },
   {
    "title": "PM panel to review cane price",
@@ -3881,15 +5266,6 @@
    "topics": [
     "sports"
    ],
-   "also": []
-  },
-  {
-   "title": "Govt urged to investigate Libya boat tragedy",
-   "url": "https://www.dawn.com/news/2051962/govt-urged-to-investigate-libya-boat-tragedy",
-   "source": "Dawn",
-   "published": "2026-12-18T00:46:52Z",
-   "excerpt": "PESHAWAR: Families of 35 young men from Bajaur tribal district, who have reportedly gone missing following a boat tragedy off the Libyan coast on Nov 21, have urged the federal government to launch an investigation and ensure the recovery of their loved ones.…",
-   "topics": [],
    "also": []
   },
   {
@@ -26859,1358 +28235,6 @@
    "source": "Dawn",
    "published": "2026-12-01T04:40:38Z",
    "excerpt": "LAHORE: Emotional scenes and heated opposition protests marked the Punjab Assembly session on Monday as lawmakers mourned the tragic death of an entire 10-member family in a Faisalabad road accident. The House also passed the Punjab Holy Quran Printing and…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "GB local polls hit by fourth postponement",
-   "url": "https://www.dawn.com/news/2048233/gb-local-polls-hit-by-fourth-postponement",
-   "source": "Dawn",
-   "published": "2026-12-01T04:39:17Z",
-   "excerpt": "• Govt cites weather, delimitation and seat disparities • CEC says all local polls to be held simultaneously next year GILGIT: The long-delayed local government elections in Gilgit-Baltistan (GB), scheduled to be held in the first phase in Gilgit, Chilas and…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Plan to double Keenjhar Lake storage to secure Karachi’s water supply",
-   "url": "https://www.dawn.com/news/2048208/plan-to-double-keenjhar-lake-storage-to-secure-karachis-water-supply",
-   "source": "Dawn",
-   "published": "2026-12-01T04:37:40Z",
-   "excerpt": "KARACHI: The Sindh government has planned to nearly double the live storage capacity of the Keenjhar water system by developing three adjoining natural depressions linked to the lake, a move that would extend Karachi’s water security from around 70 to 140…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "UHC assessment finds uneven health coverage across Pakistan",
-   "url": "https://www.dawn.com/news/2048231/uhc-assessment-finds-uneven-health-coverage-across-pakistan",
-   "source": "Dawn",
-   "published": "2026-12-01T04:36:17Z",
-   "excerpt": "• Nearly 25-point gap between Islamabad, Balochistan • Punjab leads provinces with a score of 64.7 ISLAMABAD: Federal Health Minister Mustafa Kamal on Monday anno­u­nced the results of the Uni­­versal Health Cover­age (UHC) assessment for 2025, revealing…",
-   "topics": [
-    "balochistan",
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Short-term appointments can’t deny workers permanent status: FCC",
-   "url": "https://www.dawn.com/news/2048228/short-term-appointments-cant-deny-workers-permanent-status-fcc",
-   "source": "Dawn",
-   "published": "2026-12-01T04:27:45Z",
-   "excerpt": "ISLAMABAD: The Federal Constitutional Court (FCC) on Monday deplored the practice of employers hiring workers for short periods to circumvent protections afforded under labour laws. “An employer cannot defeat the protection provided by labour laws by…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "FBR misses collection target by Rs230bn",
-   "url": "https://www.dawn.com/news/2048241/fbr-misses-collection-target-by-rs230bn",
-   "source": "Dawn",
-   "published": "2026-12-01T04:25:37Z",
-   "excerpt": "ISLAMABAD: The Federal Board of Revenue (FBR) said on Monday that it had collected Rs5.033 trillion in the first five months of 2026-27, falling short of the target of Rs5.263tr by Rs230 billion. The shortfall was attributed mainly to negative growth in…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Lebanon arrests former Syrian general wanted by France",
-   "url": "https://www.dawn.com/news/2048234/lebanon-arrests-former-syrian-general-wanted-by-france",
-   "source": "Dawn",
-   "published": "2026-12-01T04:03:48Z",
-   "excerpt": "BEIRUT: Lebanon has arrested Syrian former general Bassam al-Hassan after France issued a warrant for his arrest over chemical attacks in Syria in 2013, a security official said on Monday. Hassan, once a top adviser to ousted Syrian ruler Bashar al-Assad…",
-   "topics": [
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Istanbul’s jailed mayor Erdogan rival gets new degree, reviving presidential hopes",
-   "url": "https://www.dawn.com/news/2048239/istanbuls-jailed-mayor-erdogan-rival-gets-new-degree-reviving-presidential-hopes",
-   "source": "Dawn",
-   "published": "2026-12-01T04:00:09Z",
-   "excerpt": "ANKARA: A Belgian university on Monday awarded a degree to Istanbul’s jailed mayor Ekrem Imamoglu, in theory clearing his path for a presidential run, as Turkiye’s main opposition said he was still their candidate. The Vrije Universiteit Brussel (VUB) said…",
-   "topics": [
-    "politics",
-    "education"
-   ],
-   "also": []
-  },
-  {
-   "title": "Rodrigo Duterte pleads not guilty at start of blockbuster ICC trial",
-   "url": "https://www.dawn.com/news/2048266/rodrigo-duterte-pleads-not-guilty-at-start-of-blockbuster-icc-trial",
-   "source": "Dawn",
-   "published": "2026-12-01T03:56:12Z",
-   "excerpt": "THE HAGUE: Former Philippines president Rodrigo Duterte pleaded not guilty to all charges of crimes against humanity as his landmark International Criminal Court (ICC) trial opened on Monday over murders allegedly committed during his “war on drugs”. Duterte…",
-   "topics": [
-    "politics",
-    "sports"
-   ],
-   "also": []
-  },
-  {
-   "title": "Iran describes seized Starlink equipment as ‘lawful spoils’",
-   "url": "https://www.dawn.com/news/2048245/iran-describes-seized-starlink-equipment-as-lawful-spoils",
-   "source": "Dawn",
-   "published": "2026-12-01T03:53:11Z",
-   "excerpt": "DUBAI: Equipment sent by Washington to Iran to foment unrest has become “lawful spoils” seized by Iranian authorities, Tehran said on Monday, responding to reports that Iran used Starlink satellite internet services to support attacks on US regional bases.…",
-   "topics": [
-    "foreign",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Dania Anwer on Faryal's flawed choices and troubled marriage in 'Dar-e-Nijaat'",
-   "url": "https://tribune.com.pk/story/2643311/dania-anwer-on-faryals-flawed-choices-and-troubled-marriage-in-dar-e-nijaat",
-   "source": "The Express Tribune",
-   "published": "2026-12-01T03:48:19Z",
-   "excerpt": "Actor discusses her character's emotional journey and her experience on set, and Shehryar Munawar's casting instincts",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "SpaceX, Tesla near merger deal: Wall Street Journal",
-   "url": "https://www.dawn.com/news/2048236/spacex-tesla-near-merger-deal-wall-street-journal",
-   "source": "Dawn",
-   "published": "2026-12-01T03:44:08Z",
-   "excerpt": "WASHINGTON: Elon Musk-led SpaceX and Tesla could reach a merger agreement before the end of the year, the Wall Street Journal reported on Sunday. The combination of the tech billionaire’s two biggest companies could be the largest corporate deal in history.…",
-   "topics": [
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "NA committee defers Privatisation Commission amendment bill",
-   "url": "https://www.dawn.com/news/2048290/na-committee-defers-privatisation-commission-amendment-bill",
-   "source": "Dawn",
-   "published": "2026-12-01T03:41:15Z",
-   "excerpt": "",
-   "topics": [
-    "politics",
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Tax deadline extension in AJK sought",
-   "url": "https://www.dawn.com/news/2048240/tax-deadline-extension-in-ajk-sought",
-   "source": "Dawn",
-   "published": "2026-12-01T03:38:08Z",
-   "excerpt": "MUZAFFARABAD: Tr­a­ders, lawyers and tax practitioners in Azad Jam­mu and Kashmir have urged authorities to extend the Nov 30 deadline for filing income tax returns, citing internet shutdowns and technical problems with the region’s online tax system. The…",
-   "topics": [
-    "economy",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Pakistan largest borrower of International Fund for Agricultural Development with over $1bn",
-   "url": "https://www.dawn.com/news/2048238/pakistan-largest-borrower-of-international-fund-for-agricultural-development-with-over-1bn",
-   "source": "Dawn",
-   "published": "2026-12-01T03:35:56Z",
-   "excerpt": "ISLAMABAD: The International Fund for Agricultural Development (IDAF) says its investment portfolio in Pakistan has exceeded $1 billion, making the country the largest borrower of its core resources. IFAD Country Director for Pakistan Fernanda Thomaz da Rocha…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Pakistan International Bulk Terminal rejects Jamshoro plant’s concerns over coal supply disruption",
-   "url": "https://www.dawn.com/news/2048288/pakistan-international-bulk-terminal-rejects-jamshoro-plants-concerns-over-coal-supply-disruption",
-   "source": "Dawn",
-   "published": "2026-12-01T03:32:33Z",
-   "excerpt": "",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "PM Shehbaz highlights space as area of close collaboration with Russia in Putin meeting",
-   "url": "https://tribune.com.pk/story/2643308/pm-shehbaz-lays-wreath-at-tomb-of-unknown-soldier-in-moscow-ahead-of-putin-meeting",
-   "source": "The Express Tribune",
-   "published": "2026-12-01T03:18:37Z",
-   "excerpt": "CDF Munir and FM Dar also attend meeting; Putin says 'impressive package' of agreements and deals to be signed",
-   "topics": [
-    "politics",
-    "foreign",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "PSX kicks off December with 842-point rally",
-   "url": "https://tribune.com.pk/story/2643307/psx-rings-in-december-with-strong-769-point-rally",
-   "source": "The Express Tribune",
-   "published": "2026-12-01T03:13:46Z",
-   "excerpt": "KSE-100 closes near session high as buying gathers momentum across major sectors",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Emerging markets set to outpace developed peers by 2034",
-   "url": "https://www.dawn.com/news/2048247/emerging-markets-set-to-outpace-developed-peers-by-2034",
-   "source": "Dawn",
-   "published": "2026-12-01T03:06:17Z",
-   "excerpt": "LONDON: Emerging economies will account for more than half of global output within the next decade, new long-term projections show, marking a shift in the centre of gravity away from advanced nations and towards Asia. The forecasts, published by think tank…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "NA body expresses concern over reports of Pakistanis being held during Afghan repatriation drive",
-   "url": "https://www.dawn.com/news/2048287/na-body-expresses-concern-over-reports-of-pakistanis-being-held-during-afghan-repatriation-drive",
-   "source": "Dawn",
-   "published": "2026-12-01T03:00:54Z",
-   "excerpt": "",
-   "topics": [
-    "politics",
-    "afghanistan"
-   ],
-   "also": []
-  },
-  {
-   "title": "Founder blames hack on Binance ‘complacency’",
-   "url": "https://www.dawn.com/news/2048243/founder-blames-hack-on-binance-complacency",
-   "source": "Dawn",
-   "published": "2026-12-01T02:53:34Z",
-   "excerpt": "• Changpeng Zhao calls for companies to shore up security systems, share information on cyber-threats • Reveals hack came from Zoom upgrade that was a ‘Trojan horse’ designed to compromise their systems • Takes issue with portrayal in Netflix series The…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Gambhir hits back at Siraj omission critics",
-   "url": "https://tribune.com.pk/story/2643304/gambhir-hits-back-at-siraj-omission-critics",
-   "source": "The Express Tribune",
-   "published": "2026-12-01T02:45:58Z",
-   "excerpt": "India coach takes aim at former players and commentators questioning team selection",
-   "topics": [
-    "politics",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Gaza international force could be deployed as soon as January; mission limited to disarming Hamas",
-   "url": "https://www.dawn.com/news/2048281/gaza-international-force-could-be-deployed-as-soon-as-january-mission-limited-to-disarming-hamas",
-   "source": "Dawn",
-   "published": "2026-12-01T02:41:57Z",
-   "excerpt": "",
-   "topics": [
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Bangladesh ex-PM Hasina’s loyalists block highways",
-   "url": "https://www.dawn.com/news/2048250/bangladesh-ex-pm-hasinas-loyalists-block-highways",
-   "source": "Dawn",
-   "published": "2026-12-01T02:37:51Z",
-   "excerpt": "DHAKA: Supporters of Bangladesh’s fugitive ex-leader Sheikh Hasina blocked highways and disrupted transport in her stronghold of Gopalganj on Monday, witnesses said, ahead of her vowed return from self-imposed exile this month. Hasina’s former ruling party…",
-   "topics": [
-    "politics",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "In Moscow, PM and CDF look to melt the ice",
-   "url": "https://www.dawn.com/news/2048265/in-moscow-pm-and-cdf-look-to-melt-the-ice",
-   "source": "Dawn",
-   "published": "2026-12-01T02:35:06Z",
-   "excerpt": "PM Shehbaz Sharif receives an honour guard at Moscow’s Vnukovo Airport—APP • Shehbaz to meet President Putin, counterpart Mishustin; Field Marshal Munir meets secy of Russian Security Council • 14-16 agreements expected as both sides seek to expand economic…",
-   "topics": [
-    "politics",
-    "economy",
-    "foreign",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Bilawal softens tone on new units, urges fresh consensus",
-   "url": "https://www.dawn.com/news/2048261/bilawal-softens-tone-on-new-units-urges-fresh-consensus",
-   "source": "Dawn",
-   "published": "2026-12-01T02:25:09Z",
-   "excerpt": "KARACHI: In a more measured response to the controversy over the creation of new federating units, PPP Chairman Bilawal Bhutto-Zardari on Monday warned that federal ministers’ statements about the “division” of provinces amounted to playing “a dangerous game…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Fakhar Zaman eyes 2027 ODI World Cup",
-   "url": "https://tribune.com.pk/story/2643300/fakhar-zaman-eyes-2027-odi-world-cup",
-   "source": "The Express Tribune",
-   "published": "2026-12-01T02:18:00Z",
-   "excerpt": "Pakistan opener also believes a T20I double century is within reach",
-   "topics": [
-    "international",
-    "sports"
-   ],
-   "also": []
-  },
-  {
-   "title": "'I'm having the time of my life': Fawad Khan at 45",
-   "url": "https://tribune.com.pk/story/2643297/im-having-the-time-of-my-life-fawad-khan-at-45",
-   "source": "The Express Tribune",
-   "published": "2026-12-01T02:09:38Z",
-   "excerpt": "Actor shares candid reflections on ageing, life, love and the people who have stood by him",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Timely completion of road, water projects in Pindi ordered",
-   "url": "https://www.dawn.com/news/2048179/timely-completion-of-road-water-projects-in-pindi-ordered",
-   "source": "Dawn",
-   "published": "2026-12-01T01:54:13Z",
-   "excerpt": "RAWALPINDI: The divisional administration on Monday asked the district administrations of Rawalpindi, Attock and Jhelum to adopt safety measures and complete road and water supply schemes within the stipulated timeframes. Commissioner Salman Ghani said no…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Balochistan LG set-up to end on Feb 8",
-   "url": "https://www.dawn.com/news/2048226/balochistan-lg-set-up-to-end-on-feb-8",
-   "source": "Dawn",
-   "published": "2026-12-01T01:47:01Z",
-   "excerpt": "QUETTA: The Balochistan government announced on Monday that local government institutions in the province would stand dissolved on Feb 8. An official notification issued by the Balochistan Local Government Depa­rtment said that the provincial cabinet had…",
-   "topics": [
-    "balochistan",
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Vietnam court commutes ‘thousands’ of death sentences",
-   "url": "https://www.dawn.com/news/2048254/vietnam-court-commutes-thousands-of-death-sentences",
-   "source": "Dawn",
-   "published": "2026-12-01T01:45:31Z",
-   "excerpt": "HANOI: Vietnam’s Supreme Court reduced the death sentences of “thousands of individuals” to life imprisonment on Monday, state media said, implicitly acknowledging the scale of the country’s execution machinery. The Communist nation has never made public the…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Oil rises as Mideast disruptions counter supply glut concern",
-   "url": "https://tribune.com.pk/story/2643284/oil-gains-over-1-as-mideast-disruptions-counter-supply-glut-concern",
-   "source": "The Express Tribune",
-   "published": "2026-12-01T00:40:31Z",
-   "excerpt": "Brent crude futures are up 63 cents, or 0.7%, at $91.07 a barrel",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Petrol price decreased by Rs2 per litre, diesel price cut by Rs5 per litre",
-   "url": "https://www.dawn.com/news/2048144/petrol-price-decreased-by-rs2-per-litre-diesel-price-cut-by-rs5-per-litre",
-   "source": "Dawn",
-   "published": "2026-11-30T20:40:31Z",
-   "excerpt": "The government on Monday cut the price of petrol by Rs2 per litre while slashing the price of diesel by Rs5, according to a notification by the Oil and Gas Regulatory Authority (Ogra). Following the revision, petrol will retail at Rs310 per litre and…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Man held after security scare shuts German Christmas market",
-   "url": "https://www.dawn.com/news/2048153/man-held-after-security-scare-shuts-german-christmas-market",
-   "source": "Dawn",
-   "published": "2026-11-30T18:27:54Z",
-   "excerpt": "German police in the western city of Trier said on Monday that they had arrested a man after a security threat prompted the closure of the city’s Christmas market. The incident follows deadly attacks on Germany’s Christmas markets in recent years, raising…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "FBR tax shortfall hits Rs230b in five months",
-   "url": "https://tribune.com.pk/story/2643212/fbr-tax-shortfall-hits-rs230b-in-five-months",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T16:43:19Z",
-   "excerpt": "Faces Rs2tr collection target in December to meet IMF's binding Rs7.022tr first-half condition",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Cabinet body for paying PQA dues",
-   "url": "https://tribune.com.pk/story/2643214/cabinet-body-for-paying-pqa-dues",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T16:43:19Z",
-   "excerpt": "Project developer yet to complete work on coal terminal, clear Rs14b liabilities",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Rs90b SNGPL claims rejected",
-   "url": "https://tribune.com.pk/story/2643209/rs90b-sngpl-claims-rejected",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T16:43:19Z",
-   "excerpt": "Stakeholders demand open access to gas market at OGRA's public hearing",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "PM Shehbaz arrives in Russia on 4-day official visit, scheduled to meet Putin",
-   "url": "https://www.dawn.com/news/2048113/pm-shehbaz-arrives-in-russia-on-4-day-official-visit-scheduled-to-meet-putin",
-   "source": "Dawn",
-   "published": "2026-11-30T16:13:01Z",
-   "excerpt": "Prime Minister Shehbaz Sharif arrived in Russia on Monday for a four-day official visit, with a meeting with President Vladimir Putin scheduled in Moscow. Russian news agency Sputnik said that the premier had arrived in Moscow. Later, the Prime Minister’s…",
-   "topics": [
-    "politics",
-    "foreign",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Committees formed for development of local currency bond market",
-   "url": "https://www.dawn.com/news/2048140/committees-formed-for-development-of-local-currency-bond-market",
-   "source": "Dawn",
-   "published": "2026-11-30T15:42:20Z",
-   "excerpt": "ISLAMABAD: The government on Monday constituted a steering committee and a technical committee for the development of the local currency bond market (LCBM) over a period of two years as required under the Intern­ational Monetary Fund (IMF) programme. In a…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "French court upholds former French president Sarkozy's jail term over Libya financing",
-   "url": "https://www.dawn.com/news/2048139/french-court-upholds-former-french-president-sarkozys-jail-term-over-libya-financing",
-   "source": "Dawn",
-   "published": "2026-11-30T14:54:47Z",
-   "excerpt": "A French appeals court on Monday upheld former president Nicolas Sarkozy’s conviction and five-year prison sentence for criminal conspiracy over seeking illegal Libyan financing for his 2007 election campaign. The court said Sarkozy played a “decisive role”…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Russia approves draft space cooperation agreement with Pakistan",
-   "url": "https://tribune.com.pk/story/2643206/russia-approves-draft-space-cooperation-agreement-with-pakistan",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T14:46:44Z",
-   "excerpt": "Proposed five-year agreement covers satellite communications, navigation, remote sensing and human spaceflight",
-   "topics": [
-    "foreign",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Nvidia to deploy tracking tech, appoint security executives to tighten chip oversight",
-   "url": "https://www.dawn.com/news/2048138/nvidia-to-deploy-tracking-tech-appoint-security-executives-to-tighten-chip-oversight",
-   "source": "Dawn",
-   "published": "2026-11-30T14:40:19Z",
-   "excerpt": "Nvidia will deploy new chip-tracking technology and appoint senior security executives to beef up oversight over how its advanced AI chips are exported and used globally, the company said on Monday. Apart from the chief compliance officer, Nvidia will appoint…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
-   "url": "https://www.dawn.com/news/2048135/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself",
-   "source": "Dawn",
-   "published": "2026-11-30T14:13:21Z",
-   "excerpt": "Anthropic will adopt a short waiting period before deploying any new frontier models to improve the capabilities of future AI models, CEO Dario Amodei said in a blog post on Monday, in the company’s push for safe development of AI. For the first 14 days after…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Spain's Sanchez quits as Socialist Party leader after election loss",
-   "url": "https://www.dawn.com/news/2048094/spains-sanchez-quits-as-socialist-party-leader-after-election-loss",
-   "source": "Dawn",
-   "published": "2026-11-30T12:55:20Z",
-   "excerpt": "Spain’s caretaker Prime Minister Pedro Sanchez stepped down on Monday as secretary-general of his Socialist Party and as a lawmaker after losing parliamentary elections the day before, he said in a televised address. “Today, I am taking the first step so that…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Ogra notifies 10.1pc increase in RLNG price for November due to higher crude prices",
-   "url": "https://www.dawn.com/news/2048118/ogra-notifies-101pc-increase-in-rlng-price-for-november-due-to-higher-crude-prices",
-   "source": "Dawn",
-   "published": "2026-11-30T12:09:38Z",
-   "excerpt": "ISLAMABAD: The Oil and Gas Regulatory Authority (Ogra) on Monday notified up to 10.1 per cent increase in the price of Regasified Liquefied Natural Gas (RLNG) for sales at distribution stage by the two Sui gas companies for November mainly because of higher…",
-   "topics": [
-    "balochistan"
-   ],
-   "also": []
-  },
-  {
-   "title": "CM Maryam’s interaction with patient during angiography at Chakwal Cath Lab draws criticism",
-   "url": "https://tribune.com.pk/story/2643181/cm-maryams-interaction-with-patient-during-angiography-at-chakwal-cath-lab-draws-criticism",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T10:58:13Z",
-   "excerpt": "Ex-NICVD Dr Shaikh says any diversion of attention, particularly during a cardiac procedure is 'highly objectionable'",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "IWMI pledges regional cooperation to address country’s mountain water risks",
-   "url": "https://www.app.com.pk/national/iwmi-pledges-regional-cooperation-to-address-countrys-mountain-water-risks/",
-   "source": "Associated Press of Pakistan",
-   "published": "2026-11-30T09:55:48Z",
-   "excerpt": "Associated Press Of Pakistan IWMI pledges regional cooperation to address country’s mountain water risks International Water Management Institute (IWMI) has reaffirmed its commitment to working with the regional partners including International Centre for…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "PSX: volatility at bourse, KSE-100 down over 600 points",
-   "url": "https://www.brecorder.com/news/40451272/psx-volatility-at-bourse-kse-100-down-over-600-points",
-   "source": "Business Recorder",
-   "published": "2026-11-30T09:55:48Z",
-   "excerpt": "After opening positively, selling pressure was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index shedding over 600 points during the trading session on Monday. At 2:50pm, the benchmark index hovered at 177,060.08, down by 603.81…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "SBP to issue Rs100 coin to honour 25 years of microfinance NGO Akhuwat Foundation",
-   "url": "https://www.brecorder.com/news/40451288/sbp-to-issue-rs100-coin-to-honour-25-years-of-microfinance-ngo-akhuwat-foundation",
-   "source": "Business Recorder",
-   "published": "2026-11-30T09:53:41Z",
-   "excerpt": "The State Bank of Pakistan (SBP) will issue a Rs100 commemorative coin from Monday to mark 25 years of service by Akhuwat Foundation to the nation, the central bank said. “To recognise the social services rendered by Akhuwat Foundation to the nation, the…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Ayaz congratulates Pakistani, Chinese astronauts on successful space mission",
-   "url": "https://www.app.com.pk/national/ayaz-congratulates-pakistani-chinese-astronauts-on-successful-space-mission/",
-   "source": "Associated Press of Pakistan",
-   "published": "2026-11-30T09:53:17Z",
-   "excerpt": "Associated Press Of Pakistan Ayaz congratulates Pakistani, Chinese astronauts on successful space mission ISLAMABAD, Nov 30 (APP):Speaker of National Assembly Sardar Ayaz Sadiq has congratulated Pakistani astronaut Wing Commander Muhammad Zeeshan Ali and his…",
-   "topics": [
-    "politics",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "PM Shehbaz departs on 4-day Russia visit with bilateral MoUs expected",
-   "url": "https://www.dawn.com/news/2048113/pm-shehbaz-departs-on-4-day-russia-visit-with-bilateral-mous-expected",
-   "source": "Dawn",
-   "published": "2026-11-30T09:47:54Z",
-   "excerpt": "Prime Minister Shehbaz Sharif on Monday departed on a four-day official visit to Russia, where the two countries are expected to sign multiple agreements and memoranda of understanding (MoU) to strengthen bilateral cooperation, the PM’s Office said. PM…",
-   "topics": [
-    "politics",
-    "foreign",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "2 cops martyred as armed men attack police station in Balochistan's Musakhel: official",
-   "url": "https://www.dawn.com/news/2048102/2-cops-martyred-as-armed-men-attack-police-station-in-balochistans-musakhel-official",
-   "source": "Dawn",
-   "published": "2026-11-30T09:38:47Z",
-   "excerpt": "QUETTA: Two policemen were martyred in the early hours of Monday in an armed attack on a police station in the Tangi Sar area of Balochistan’s Musakhel district, officials told Dawn. Babar Yousafzai, an adviser in the provincial Home Department, said more…",
-   "topics": [
-    "balochistan",
-    "sports"
-   ],
-   "also": []
-  },
-  {
-   "title": "Buying insurance? 10 things you should understand before paying",
-   "url": "https://www.dawn.com/news/2048114/buying-insurance-10-things-you-should-understand-before-paying",
-   "source": "Dawn",
-   "published": "2026-11-30T09:38:14Z",
-   "excerpt": "Pakistan has a largely underdeveloped insurance market, with limited public awareness, exposing the assets of millions of people to risk. It ranks among the lowest in South Asia in insurance penetration, at approximately 0.8 per cent, compared with India…",
-   "topics": [
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "‘Magnificent experience’: Pakistan’s Zeeshan Ali returns to Earth after historic visit to China’s space station",
-   "url": "https://www.dawn.com/news/2048098/magnificent-experience-pakistans-zeeshan-ali-returns-to-earth-after-historic-visit-to-chinas-space-station",
-   "source": "Dawn",
-   "published": "2026-11-30T09:21:13Z",
-   "excerpt": "Pakistan’s first person in orbit and the first foreigner to board China’s space station returned to Earth just before dawn on Monday, completing a five-day mission celebrated as a milestone for both countries. “Words can’t capture the magnitude of this…",
-   "topics": [
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "PM to undertake 4-day official visit to Russia from Nov 30-Dec 3",
-   "url": "https://www.app.com.pk/national/pm-to-undertake-4-day-official-visit-to-russia-from-nov-30-dec-3/",
-   "source": "Associated Press of Pakistan",
-   "published": "2026-11-30T09:15:43Z",
-   "excerpt": "Associated Press Of Pakistan PM to undertake 4-day official visit to Russia from Nov 30-Dec 3 During the visit, the two sides are expected to sign a number of Agreements and Memoranda of Understanding that will further strengthen the institutional framework…",
-   "topics": [
-    "politics",
-    "foreign",
-    "international"
-   ],
-   "also": [
-    {
-     "source": "Business Recorder",
-     "url": "https://www.brecorder.com/news/40451299/pm-shehbaz-departs-for-russia-on-four-day-official-visit"
-    }
-   ]
-  },
-  {
-   "title": "Fact check: Viral video shows Pakistani UN peacekeeping personnel, not soldiers recently deployed to Saudi Arabia",
-   "url": "https://tribune.com.pk/story/2643171/viral-video-shows-pakistani-un-peacekeeping-personnel-not-soldiers-recently-deployed-to-saudi-arabia",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T08:59:02Z",
-   "excerpt": "The claim that a viral video shows Pakistan Army forces departing for Makkah is false",
-   "topics": [
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "European shares gain on tech boost, Spain election optimism",
-   "url": "https://www.brecorder.com/news/40451298/european-shares-gain-on-tech-boost-spain-election-optimism",
-   "source": "Business Recorder",
-   "published": "2026-11-30T08:56:15Z",
-   "excerpt": "European shares extended gains on Monday after posting their strongest weekly advance since mid-May, supported by technology stocks and optimism following Spain’s snap election results. The benchmark STOXX 600 rose 0.6% to 648 points by 0804 GMT, while the…",
-   "topics": [
-    "politics",
-    "economy",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Spain's Sanchez convenes party leadership after election defeat",
-   "url": "https://www.brecorder.com/news/40451297/spains-sanchez-convenes-party-leadership-after-election-defeat",
-   "source": "Business Recorder",
-   "published": "2026-11-30T08:53:11Z",
-   "excerpt": "MADRID: Spanish Prime Minister Pedro ​Sanchez convened on Monday ‌a meeting of his Socialist Party ​leadership to analyse ​their defeat in Sunday’s ⁠election, a spokesperson ​told Reuters. Sanchez, who ​has governed with fragile minority coalitions since…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "2 children killed, man injured in Bannu blast targeting police vehicle",
-   "url": "https://www.dawn.com/news/2048108/2-children-killed-man-injured-in-bannu-blast-targeting-police-vehicle",
-   "source": "Dawn",
-   "published": "2026-11-30T08:48:55Z",
-   "excerpt": "BANNU: Two young siblings were killed and a man was injured when an improvised explosive device (IED) planted on a motorcycle exploded near a police vehicle in the Surani area of Khyber Pakhtunkhwa’s Bannu on Monday morning. According to Bannu Police, the…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Man City to seek explanation from Pro Ref after contentious Arsenal draw",
-   "url": "https://www.brecorder.com/news/40451296/man-city-to-seek-explanation-from-pro-ref-after-contentious-arsenal-draw",
-   "source": "Business Recorder",
-   "published": "2026-11-30T08:44:49Z",
-   "excerpt": "LONDON: Manchester City said they would demand answers from refereeing body Pro Ref after a handball appeal was rejected in the dying moments ​of Sunday’s dramatic 2-2 Premier League draw with league leaders Arsenal. City, who ‌trail Arsenal by six points…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Barcelona's De Jong suffers another injury setback",
-   "url": "https://www.brecorder.com/news/40451295/barcelonas-de-jong-suffers-another-injury-setback",
-   "source": "Business Recorder",
-   "published": "2026-11-30T08:41:53Z",
-   "excerpt": "Barcelona midfielder Frenkie de Jong, who has missed nearly four months this ​year due to a ligament tear and ‌a hip issue, suffered another injury setback when he picked up a calf problem in ​Sunday’s 5-1 LaLiga win at Deportivo A ​Coruna. The 29-year-old…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Raphinha hat-trick helps Liga leaders Barca thrash Depor",
-   "url": "https://www.brecorder.com/news/40451294/raphinha-hat-trick-helps-liga-leaders-barca-thrash-depor",
-   "source": "Business Recorder",
-   "published": "2026-11-30T08:36:23Z",
-   "excerpt": "A CORUÑA: La Liga’s top goalscorer Raphinha hit a hat-trick as Barcelona moved five points clear at the top of the table with a 5-1 win at Deportivo La Coruna on Sunday. Lamine Yamal and Dani Olmo were also on target for Hansi Flick’s side in an entertaining…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Musetti guides Italy past Alcaraz's Spain to Davis Cup glory",
-   "url": "https://www.brecorder.com/news/40451293/musetti-guides-italy-past-alcarazs-spain-to-davis-cup-glory",
-   "source": "Business Recorder",
-   "published": "2026-11-30T08:20:23Z",
-   "excerpt": "BOLOGNA: An inspired Lorenzo Musetti steered Italy to victory over a Carlos Alcaraz-led Spain as the hosts captured a fourth consecutive Davis Cup title in Bologna on Sunday. Musetti produced a superb display to beat world No.10 Rafael Jodar 6-7 (4/7), 6-2…",
-   "topics": [
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Venezuela forms world's largest marching band with 13,000 members",
-   "url": "https://www.brecorder.com/news/40451292/venezuela-forms-worlds-largest-marching-band-with-13000-members",
-   "source": "Business Recorder",
-   "published": "2026-11-30T08:13:41Z",
-   "excerpt": "CARACAS: Some 13,000 musicians in Venezuela gathered Sunday to break the Guinness World Record for the largest marching band ever, a feat achieved by mostly children and young adults. Around 336 marching bands from 24 states across the South American country…",
-   "topics": [
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Trump says Spain has 'chance to be great again' after right's election win",
-   "url": "https://www.brecorder.com/news/40451291/trump-says-spain-has-chance-to-be-great-again-after-rights-election-win",
-   "source": "Business Recorder",
-   "published": "2026-11-30T08:06:34Z",
-   "excerpt": "WASHINGTON: US President Donald Trump said Sunday that Spain has “a chance to be great again,” after its conservatives and the far right secured a clear majority in a snap general election. Spain’s right defeated Prime Minister Pedro Sanchez’s Socialists in…",
-   "topics": [
-    "politics",
-    "foreign",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Israel approves 'pilot' deployment of Gaza force part of US-backed ceasefire",
-   "url": "https://www.dawn.com/news/2048092/israel-approves-pilot-deployment-of-gaza-force-part-of-us-backed-ceasefire",
-   "source": "Dawn",
-   "published": "2026-11-30T08:02:40Z",
-   "excerpt": "Israel said on Sunday it has authorised an “initial pilot” deployment of a multinational peacekeeping force in Gaza, with the goal of disarming Hamas. The International Stabilisation Force (ISF), which is part of a US-brokered ceasefire deal in the Gaza war…",
-   "topics": [
-    "foreign",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Bilawal reaffirms to carry forward PPP’s founding mission on Foundation Day",
-   "url": "https://www.app.com.pk/domestic/bilawal-reaffirms-to-carry-forward-ppps-founding-mission-on-foundation-day/",
-   "source": "Associated Press of Pakistan",
-   "published": "2026-11-30T07:52:03Z",
-   "excerpt": "Associated Press Of Pakistan Bilawal reaffirms to carry forward PPP’s founding mission on Foundation Day KARACHI, Nov 30 (APP):Chairman of Pakistan Peoples Party (PPP) Bilawal Bhutto Zardari, in his message on the occasion of the Party’s Foundation Day on…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Fahd Haroon hails safe return of Pakistan’s first astronaut, calling it a national pride moment",
-   "url": "https://www.app.com.pk/national/fahd-haroon-hails-safe-return-of-pakistans-first-astronaut-calling-it-a-national-pride-moment/",
-   "source": "Associated Press of Pakistan",
-   "published": "2026-11-30T07:50:03Z",
-   "excerpt": "Associated Press Of Pakistan Fahd Haroon hails safe return of Pakistan’s first astronaut, calling it a national pride moment ISLAMABAD, Nov 30 (APP):Minister of State / Special Assistant to the Prime Minister on Digital Media, Fahd Haroon, has congratulated…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "President Zardari hails successful Shenzhou-24 mission, safe return of astronauts",
-   "url": "https://www.app.com.pk/national/president-zardari-hails-successful-shenzhou-24-mission-safe-return-of-astronauts-2/",
-   "source": "Associated Press of Pakistan",
-   "published": "2026-11-30T07:47:17Z",
-   "excerpt": "Associated Press Of Pakistan President Zardari hails successful Shenzhou-24 mission, safe return of astronauts ISLAMABAD, Nov 30 (APP):President Asif Ali Zardari on Monday congratulated the astronauts on the successful completion of the Shenzhou-24 mission…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "SNGPL to set up LPG storage, bottling plant",
-   "url": "https://www.brecorder.com/news/40451290/sngpl-to-set-up-lpg-storage-bottling-plant",
-   "source": "Business Recorder",
-   "published": "2026-11-30T07:46:14Z",
-   "excerpt": "Sui Northern Gas Pipelines Limited (SNGPL) will set up an LPG storage and bottling plant through a wholly owned subsidiary after its board approved raising authorised capital to Rs10 billion. The state-owned company disclosed the development in a notice to…",
-   "topics": [
-    "balochistan"
-   ],
-   "also": []
-  },
-  {
-   "title": "PM welcomes astronaut Muhammad Zeeshan Ali, Chinese crewmates back to Earth",
-   "url": "https://www.app.com.pk/national/pm-welcomes-astronaut-muhammad-zeeshan-ali-chinese-crewmates-back-to-earth/",
-   "source": "Associated Press of Pakistan",
-   "published": "2026-11-30T07:44:46Z",
-   "excerpt": "Associated Press Of Pakistan PM welcomes astronaut Muhammad Zeeshan Ali, Chinese crewmates back to Earth ISLAMABAD, Nov 30 (APP):Prime Minister Shehbaz Sharif on Monday welcomed astronaut Muhammad Zeeshan Ali and his Chinese crewmates back to Earth, terming…",
-   "topics": [
-    "politics",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Pakistani astronaut’s safe return another golden chapter in Pak-China friendship: Dar",
-   "url": "https://www.app.com.pk/national/pakistani-astronauts-safe-return-another-golden-chapter-in-pak-china-friendship-dar/",
-   "source": "Associated Press of Pakistan",
-   "published": "2026-11-30T07:44:10Z",
-   "excerpt": "Associated Press Of Pakistan Pakistani astronaut’s safe return another golden chapter in Pak-China friendship: Dar In a post on his X handle, the deputy prime minister said, the safe return of Pakistani astronaut was a source of pride for the entire Pakistani…",
-   "topics": [
-    "politics",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Rubina Khalid reaffirms commitment to democracy, public welfare on PPP’s 59th Foundation Day",
-   "url": "https://www.app.com.pk/national/rubina-khalid-reaffirms-commitment-to-democracy-public-welfare-on-ppps-59th-foundation-day/",
-   "source": "Associated Press of Pakistan",
-   "published": "2026-11-30T07:43:31Z",
-   "excerpt": "Associated Press Of Pakistan Rubina Khalid reaffirms commitment to democracy, public welfare on PPP’s 59th Foundation Day ISLAMABAD, Nov 30 (APP):Chairperson Benazir Income Support Programme (BISP), Senator Rubina Khalid Monday reaffirmed the Pakistan…",
-   "topics": [
-    "politics",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Pakistan celebrates safe return of first Astronaut Zeeshan Ali from historic space mission",
-   "url": "https://www.app.com.pk/national/pakistan-celebrates-safe-return-of-first-astronaut-zeeshan-ali-from-historic-space-mission/",
-   "source": "Associated Press of Pakistan",
-   "published": "2026-11-30T07:42:16Z",
-   "excerpt": "Associated Press Of Pakistan Pakistan celebrates safe return of first Astronaut Zeeshan Ali from historic space mission ISLAMABAD, Nov 30 (APP):Pakistan on Monday celebrated the safe return of Muhammad Zeeshan Ali, the country’s first astronaut who landed…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "The retirement nobody is saving for",
-   "url": "https://www.dawn.com/news/2048097/the-retirement-nobody-is-saving-for",
-   "source": "Dawn",
-   "published": "2026-11-30T07:25:39Z",
-   "excerpt": "For generations, retirement in Pakistan rested on two pillars: a lump sum at the end of a career and the expectation that children would look after their parents. Both are weakening. Lifespans are lengthening, household savings are shrinking and inflation has…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Lahore's AQI crosses 500 as city tops global pollution ranking",
-   "url": "https://www.dawn.com/news/2048099/lahores-aqi-crosses-500-as-city-tops-global-pollution-ranking",
-   "source": "Dawn",
-   "published": "2026-11-30T07:02:04Z",
-   "excerpt": "LAHORE: Lahore was ranked the world’s most polluted major city on Monday as its air quality index (AQI) crossed 500, placing the provincial capital in the hazardous category, according to Swiss air quality monitoring company IQAir. The city recorded an AQI of…",
-   "topics": [
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Thai baht/US dollar weaker on Monday",
-   "url": "https://www.brecorder.com/news/40451289/thai-bahtus-dollar-weaker-on-monday",
-   "source": "Business Recorder",
-   "published": "2026-11-30T07:00:44Z",
-   "excerpt": "BANGKOK: The Thai baht weakened against the US dollar on Monday. At 0250 GMT, the baht was 0.13% lower at 33.95 versus the dollar, after trading in a range of 33.920 to 34.010. It ended the previous session at 33.905 per dollar, as per LSEG data.",
-   "topics": [
-    "economy",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Copper edges higher but heads for worst month in 15 years",
-   "url": "https://www.brecorder.com/news/40451287/copper-edges-higher-but-heads-for-worst-month-in-15-years",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:58:16Z",
-   "excerpt": "SINGAPORE: Copper edged up on Monday, supported by a rebound in stock markets, but was still headed for its worst month in London in more than 15 years. Benchmark three-month copper on the London Metal Exchange was up 0.31% at $12,289 a metric ton by 0317…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "China's yuan hovers at 4-week high, set for 5th straight monthly rise",
-   "url": "https://www.brecorder.com/news/40451286/chinas-yuan-hovers-at-4-week-high-set-for-5th-straight-monthly-rise",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:49:35Z",
-   "excerpt": "SHANGHAI: China’s yuan hovered at a four-week high against a buoyant dollar on Monday, as year-end corporate demand for the local currency offset broad greenback strength in global markets. The Chinese currency was on track for a fifth monthly gain in…",
-   "topics": [
-    "economy",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Wheat rises on supply woes, firm demand",
-   "url": "https://www.brecorder.com/news/40451285/wheat-rises-on-supply-woes-firm-demand",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:44:32Z",
-   "excerpt": "SINGAPORE: Chicago wheat gained more ground on Monday, with disruptions to Black Sea cargoes and higher demand underpinning prices. Soybeans ticked up on expectations of strong demand for US soymeal shipments from the European Union.",
-   "topics": [
-    "foreign",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "China stocks pause after Beijing pledge drives $700 billion rally",
-   "url": "https://www.brecorder.com/news/40451284/china-stocks-pause-after-beijing-pledge-drives-700-billion-rally",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:42:23Z",
-   "excerpt": "HONG HONG: China stocks were flat on Monday, pausing a relief rally last week after Beijing’s pledge to boost the role of the “national team” to stabilize the ailing markets restored more than $700 billion in value to the onshore stocks. China’s blue-chip…",
-   "topics": [
-    "economy",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "BOJ chief signals strong chance of December rate hike",
-   "url": "https://www.brecorder.com/news/40451283/boj-chief-signals-strong-chance-of-december-rate-hike",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:39:47Z",
-   "excerpt": "NAGOYA: Bank of Japan Governor Kazuo Ueda said on Monday the central bank would make “appropriate” policy decisions including at next month’s meeting, cementing the likelihood of an interest rate hike in mid-December. With underlying inflation having roughly…",
-   "topics": [
-    "politics",
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "China's factory sector stays in reverse, contracts for fourth time in five months",
-   "url": "https://www.brecorder.com/news/40451282/chinas-factory-sector-stays-in-reverse-contracts-for-fourth-time-in-five-months",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:36:24Z",
-   "excerpt": "BEIJING: China’s factory activity stayed stuck in contraction in November, an official survey showed on Monday, as weak domestic demand and elevated production costs weighed on manufacturers. The lacklustre reading reinforced concerns that momentum in the…",
-   "topics": [
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Kuwait offers more December naphtha in FOB tender, document shows",
-   "url": "https://www.brecorder.com/news/40451281/kuwait-offers-more-december-naphtha-in-fob-tender-document-shows",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:32:24Z",
-   "excerpt": "NEW DELHI: Kuwait Petroleum Corp (KPC) has offered 50,000 metric tons of full-range naphtha via a tender on a free-on-board (FOB) basis from its ports, a document reviewed by Reuters showed on Monday. The cargo is set to load between December 11 and 12 from…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "India 46 for one at tea, need 372 runs to win second Test v New Zealand",
-   "url": "https://www.brecorder.com/news/40451280/india-46-for-one-at-tea-need-372-runs-to-win-second-test-v-new-zealand",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:29:13Z",
-   "excerpt": "New Zealand fast bowler Nathan Smith took the wicket of opener Yashasvi Jaiswal for 22 as India moved to 46 for one at tea on day four of the second Test on Monday, needing 372 runs to claim an unlikely series-sealing win. Jaiswal was caught behind with a…",
-   "topics": [
-    "foreign",
-    "sports"
-   ],
-   "also": []
-  },
-  {
-   "title": "India parliament overhaul bill sparks opposition alarm",
-   "url": "https://www.dawn.com/news/2048096/india-parliament-overhaul-bill-sparks-opposition-alarm",
-   "source": "Dawn",
-   "published": "2026-11-30T06:24:33Z",
-   "excerpt": "India’s government introduced legislation on Monday to expand parliament by 50 per cent, redraw electoral boundaries and reserve seats for women, prompting opposition warnings of the “death” of democracy. Opposition parties and critics say expanding…",
-   "topics": [
-    "politics",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Japan's Nikkei rises as AI shares, domestic-demand plays rally",
-   "url": "https://www.brecorder.com/news/40451279/japans-nikkei-rises-as-ai-shares-domestic-demand-plays-rally",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:24:09Z",
-   "excerpt": "TOKYO: Japan’s Nikkei rose on Monday as AI stocks rallied to track the gains of Wall Street at the end of last week, while investors also bought stocks supported by domestic demand. The index rose 1.28% to 59,465.20 by the midday break, set to rise for a…",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Govt unveils roadmap to boost shrimp exports to $107.5mn",
-   "url": "https://www.brecorder.com/news/40451278/govt-unveils-roadmap-to-boost-shrimp-exports-to-1075mn",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:23:03Z",
-   "excerpt": "Federal Minister for Maritime Affairs Muhammad Junaid Anwar Chaudhry has announced a comprehensive roadmap to develop the shrimp aquaculture value chain, targeting an increase in shrimp exports from an estimated $62.1 million to $107.5 million over the next…",
-   "topics": [
-    "politics",
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Palm oil slips as weaker crude, ample supplies outweigh soyoil support",
-   "url": "https://www.brecorder.com/news/40451277/palm-oil-slips-as-weaker-crude-ample-supplies-outweigh-soyoil-support",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:20:05Z",
-   "excerpt": "JAKARTA: Malaysian palm oil futures slipped on Monday, weighed down by weaker energy markets and ample supply prospects, while high inventories in key buyers India and China limited expectations for fresh demand. The benchmark palm oil contract for February…",
-   "topics": [
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "India bonds sink as traders fear larger move in RBI policy",
-   "url": "https://www.brecorder.com/news/40451276/india-bonds-sink-as-traders-fear-larger-move-in-rbi-policy",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:16:11Z",
-   "excerpt": "MUMBAI: Indian government bonds extended losses early on Monday amid fears of a 50-basis-point rate hike this week, with growth data due later in the day adding to investor caution. Rebounding crude oil prices and central bank warnings of mounting food-price…",
-   "topics": [
-    "economy",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Alaska tsunami advisory lifted after powerful 7.5 magnitude offshore quake",
-   "url": "https://www.brecorder.com/news/40451270/alaska-tsunami-advisory-lifted-after-powerful-75-magnitude-offshore-quake",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:12:23Z",
-   "excerpt": "US authorities lifted a tsunami advisory for coastal areas of Alaska’s Aleutian Islands after a magnitude 7.5 earthquake struck near the island chain late on Sunday. The quake caused no tsunami threat to other Pacific coastlines in the United States or…",
-   "topics": [
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Australia shares ends at two-week high; RBA's Bullock in focus",
-   "url": "https://www.brecorder.com/news/40451275/australia-shares-ends-at-two-week-high-rbas-bullock-in-focus",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:02:48Z",
-   "excerpt": "Australian shares closed higher on Monday as improving risk appetite lifted heavyweight miners and financials, with investors awaiting the central bank governor’s appearance on Tuesday for policy cues. The S&P/ASX 200 index rose 1.1% to 8,929 points, its…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Chinese banks to cut rate on interbank demand deposits, sources say",
-   "url": "https://www.brecorder.com/news/40451274/chinese-banks-to-cut-rate-on-interbank-demand-deposits-sources-say",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:00:22Z",
-   "excerpt": "Some major Chinese banks will lower the interest rate they pay on demand deposits from other financial institutions, people with knowledge of the matter said, in a move aimed at easing lenders’ cost pressure and freeing up capital to support the economy.…",
-   "topics": [
-    "economy",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Teacher in 'cardiac arrest' after South Korea school stabbing",
-   "url": "https://www.dawn.com/news/2048091/teacher-in-cardiac-arrest-after-south-korea-school-stabbing",
-   "source": "Dawn",
-   "published": "2026-11-30T05:27:39Z",
-   "excerpt": "A man stabbed three teachers at a school in the city of Sejong on Monday, police said, leaving one in a “state of cardiac arrest” in a rare attack in normally safe South Korea. A man in his forties entered the secondary school in the city south of Seoul and…",
-   "topics": [
-    "education"
-   ],
-   "also": []
-  },
-  {
-   "title": "Shabbir Tiles to shut Karachi plant amid energy, freight pressures",
-   "url": "https://www.brecorder.com/news/40451273/shabbir-tiles-to-shut-karachi-plant-amid-energy-freight-pressures",
-   "source": "Business Recorder",
-   "published": "2026-11-30T05:17:27Z",
-   "excerpt": "Shabbir Tiles and Ceramics Limited (STCL) will shut its tile manufacturing plant located in Landhi, Karachi, today (Monday) amid disruptions in energy supply, rising freight costs, low demand and other operational challenges. The listed company disclosed the…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Hundreds rally in Thar town to demand arrest of double murder suspects",
-   "url": "https://www.dawn.com/news/2048090/hundreds-rally-in-thar-town-to-demand-arrest-of-double-murder-suspects",
-   "source": "Dawn",
-   "published": "2026-11-30T05:16:44Z",
-   "excerpt": "",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "How microinsurance can cater to Pakistanis who reject conventional insurance",
-   "url": "https://www.dawn.com/news/2048087/how-microinsurance-can-cater-to-pakistanis-who-reject-conventional-insurance",
-   "source": "Dawn",
-   "published": "2026-11-30T05:00:02Z",
-   "excerpt": "",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "41 ways to die, yet no insurance",
-   "url": "https://www.dawn.com/news/2047967/41-ways-to-die-yet-no-insurance",
-   "source": "Dawn",
-   "published": "2026-11-30T04:59:50Z",
-   "excerpt": "How many ways can a person die in Pakistan? A man leaves home for work. Unbeknownst to him, the municipality cleaned the drain last night. They never bothered to cover it. He falls in and dies. A second man steps around the drain but is crushed by a speeding…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "FIA, police launch probe into ‘boat tragedy’",
-   "url": "https://www.dawn.com/news/2047938/fia-police-launch-probe-into-boat-tragedy",
-   "source": "Dawn",
-   "published": "2026-11-30T04:55:26Z",
-   "excerpt": "BAJAUR: Authorities have launched a joint investigation into the disappearance of more than two dozen youths from Bajaur district in a suspected boat capsizing incident in the Mediterranean Sea off the Libyan coast. Sources told Dawn on Sunday that the…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "KP Provincial Doctors Association vows to resist proposed amendments to key healthcare laws",
-   "url": "https://www.dawn.com/news/2047929/kp-provincial-doctors-association-vows-to-resist-proposed-amendments-to-key-healthcare-laws",
-   "source": "Dawn",
-   "published": "2026-11-30T04:53:06Z",
-   "excerpt": "MANSEHRA: The Provincial Doctors Association (PDA), Khyber Pakhtunkhwa, has announced that it would oppose any attempt to amend the Pakistan Medical and Dental Council Act, 2005, the Pharmacy Act, 1967, and the Drugs Act, 1976. “These laws and rules guarantee…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Two more police officials arrested in Rs4m extortion case",
-   "url": "https://www.dawn.com/news/2047988/two-more-police-officials-arrested-in-rs4m-extortion-case",
-   "source": "Dawn",
-   "published": "2026-11-30T04:49:58Z",
-   "excerpt": "RAWALPINDI: A day after the arrest of an SHO and a sub-inspector for allegedly releasing four members of a drug trafficking gang after extorting Rs4 million from them, a police inspector and an assistant sub-inspector were also arrested in the case. The two…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Centre to launch two motorway projects soon for KP, AJK, GB, says minister",
-   "url": "https://www.dawn.com/news/2047926/centre-to-launch-two-motorway-projects-soon-for-kp-ajk-gb-says-minister",
-   "source": "Dawn",
-   "published": "2026-11-30T04:49:15Z",
-   "excerpt": "MANSEHRA: Federal Minister for Religious Affairs Sardar Mohammad Yusuf on Sunday said the central government would launch major motorway projects to bring prosperity and boost tourism in Khyber Pakhtunkhwa, Azad Jammu and Kashmir, and Gilgit-Baltistan.…",
-   "topics": [
-    "politics",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Work on new convention centre, upgradation of existing one begins",
-   "url": "https://www.dawn.com/news/2047989/work-on-new-convention-centre-upgradation-of-existing-one-begins",
-   "source": "Dawn",
-   "published": "2026-11-30T04:47:09Z",
-   "excerpt": "ISLAMABAD: The Capital Development Authority (CDA) on Sunday said formal construction work on the new Convention and Expo Centre and upgradation of existing Jinnah Convention Centre (JCC) had started and the project would be completed before the next year’s…",
-   "topics": [
-    "days"
-   ],
-   "also": []
-  },
-  {
-   "title": "Four friends die in car crash in Karachi's Bahadurabad",
-   "url": "https://www.dawn.com/news/2048004/four-friends-die-in-car-crash-in-karachis-bahadurabad",
-   "source": "Dawn",
-   "published": "2026-11-30T04:45:00Z",
-   "excerpt": "KARACHI: Four friends were killed in a fatal accident in Bahadurabad on Sunday morning, police said. A traffic police official said the four young men were on their way to have breakfast at an eatery in a van at around 7am. When they reached the…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Pedestrian bridges missing on Islamabad's busy Park Road",
-   "url": "https://www.dawn.com/news/2047987/pedestrian-bridges-missing-on-islamabads-busy-park-road",
-   "source": "Dawn",
-   "published": "2026-11-30T04:44:38Z",
-   "excerpt": "ISLAMABAD: Citizens, particularly students, are facing immense difficulties crossing the busy Park Road as the Capital Development Authority (CDA) has failed to install pedestrian bridges along the thoroughfare. Earlier, the road had two lanes on either side…",
-   "topics": [
-    "education"
-   ],
-   "also": []
-  },
-  {
-   "title": "Red Cross trains 140 people in emergency response along LoC",
-   "url": "https://www.dawn.com/news/2047973/red-cross-trains-140-people-in-emergency-response-along-loc",
-   "source": "Dawn",
-   "published": "2026-11-30T04:42:50Z",
-   "excerpt": "MUZAFFARABAD: The Azad Jammu and Kashmir (AJK) Red Crescent Society has trained 140 men and women in emergency response through six workshops held in areas along the Line of Control (LoC), seeking to improve local communities’ ability to cope with…",
-   "topics": [
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "Stakeholders seek official measures to rescue dwindling agriculture sector",
-   "url": "https://www.dawn.com/news/2047995/stakeholders-seek-official-measures-to-rescue-dwindling-agriculture-sector",
-   "source": "Dawn",
-   "published": "2026-11-30T04:33:52Z",
-   "excerpt": "LARKANA: Major stakeholders of the agriculture sector — the Sindh Chamber of Agriculture (SCA), Sindh Abadgar Board (SAB) and Sindh Balochistan Rice Millers and Traders Association (SBRMTA) have expressed their serious concern over the issues being faced by…",
-   "topics": [
-    "balochistan",
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Launching civil society ‘movement’ for reforms, not a party, says Saad Rafique",
-   "url": "https://www.dawn.com/news/2047948/launching-civil-society-movement-for-reforms-not-a-party-says-saad-rafique",
-   "source": "Dawn",
-   "published": "2026-11-30T04:28:28Z",
-   "excerpt": "LAHORE: Former federal minister and PML-N senior leader Khwaja Saad Rafique has rejected the reports that he is forming a new political party, saying, instead, a non-partisan civil society movement is being launched to push for sweeping political, electoral…",
-   "topics": [
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Illegal riverbank mining site in GB sealed",
-   "url": "https://www.dawn.com/news/2048017/illegal-riverbank-mining-site-in-gb-sealed",
-   "source": "Dawn",
-   "published": "2026-11-30T04:27:55Z",
-   "excerpt": "A view of the Gilgit River near Paribangla, where debris thrown up by placer mining on both sides of the river have narrowed its path.—Photo by the writer GILGIT: The Gilgit-Baltistan Environmental Prot­ec­tion Agency (GBEPA) has sealed a site and…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Bilawal seeks National Party backing against referendum",
-   "url": "https://www.dawn.com/news/2048015/bilawal-seeks-national-party-backing-against-referendum",
-   "source": "Dawn",
-   "published": "2026-11-30T04:24:50Z",
-   "excerpt": "• Discusses proposed new administrative units, referendum option with Dr Abdul Malik Baloch • Bukhari says govt ‘mishandled’ issue, questions Nawaz Sharif’s silence ISLAMABAD / QUETTA: PPP Chairman Bilawal Bhutto-Zardari met a National Party delegation on…",
-   "topics": [
-    "balochistan",
-    "politics"
-   ],
-   "also": []
-  },
-  {
-   "title": "Gold poised for third monthly decline as focus shifts to US jobs data",
-   "url": "https://www.brecorder.com/news/40451271/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data",
-   "source": "Business Recorder",
-   "published": "2026-11-30T04:13:17Z",
-   "excerpt": "Gold prices ticked higher on Monday but were on ‌track for a third monthly fall, pressured by a stronger US dollar and a hawkish Federal Reserve, as investors awaited the US employment report for clues on the trajectory of US ​interest rates. Spot gold rose…",
-   "topics": [
-    "economy",
-    "foreign"
-   ],
-   "also": []
-  },
-  {
-   "title": "PM Shehbaz departs for Moscow on official visit to strengthen Pakistan-Russia ties",
-   "url": "https://tribune.com.pk/story/2643134/pm-shehbaz-departs-for-moscow-on-official-visit-to-strengthen-pakistan-russia-ties",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T04:09:52Z",
-   "excerpt": "Visit aimed at strengthening bilateral relations and cooperation between Pakistan and Russia: PMO",
-   "topics": [
-    "politics",
-    "foreign",
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Freelancers brought in $760m in four months, says Aurangzeb",
-   "url": "https://www.dawn.com/news/2048013/freelancers-brought-in-760m-in-four-months-says-aurangzeb",
-   "source": "Dawn",
-   "published": "2026-11-30T03:59:46Z",
-   "excerpt": "• Minister inaugurates Saylani IT Park, says youth need skills, not just jobs • Says govt backing sector with tax relief, better banking services • Claims IT exports have potential to cross $100bn mark • Warns of cyber threats from state, non-state actors in…",
-   "topics": [
-    "politics",
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "No dynasty is above justice: What David Bergman gets wrong about Sheikh Hasina",
-   "url": "https://www.dawn.com/news/2048084/no-dynasty-is-above-justice-what-david-bergman-gets-wrong-about-sheikh-hasina",
-   "source": "Dawn",
-   "published": "2026-11-30T03:51:08Z",
-   "excerpt": "",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Devil and details",
-   "url": "https://www.dawn.com/news/2048062/devil-and-details",
-   "source": "Dawn",
-   "published": "2026-11-30T03:42:38Z",
-   "excerpt": "DON’T wait for the state; go ahead and conduct a miniature, non-binding referendum of your own and ask everyone you know if they are satisfied with the way this country is governed. Odds are you’ll get a resounding ‘no.’ Follow it up by asking if they would…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Greece faces ‘most difficult’ migrant influx",
-   "url": "https://www.dawn.com/news/2048048/greece-faces-most-difficult-migrant-influx",
-   "source": "Dawn",
-   "published": "2026-11-30T03:40:27Z",
-   "excerpt": "ATHENS: Greece said on Sunday that the past 48 hours have been “the most difficult” of the year for migrant arrivals after more than 1,000 people were rescued from boats off Crete and hundreds more reached the island over the weekend. Authorities rescued…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "PML-N to give its stance on new units ‘at right time’",
-   "url": "https://www.dawn.com/news/2048018/pml-n-to-give-its-stance-on-new-units-at-right-time",
-   "source": "Dawn",
-   "published": "2026-11-30T03:30:56Z",
-   "excerpt": "• Azma says party needs no dictation; PM working to take parties into confidence on ‘all-important’ matter • Rana Sanaullah warns against ‘disputed exercise’; calls for deciding matters in parliament • Qaiser Sheikh believes dividing large provinces can…",
-   "topics": [
-    "politics",
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "UK victims drugged, raped by husbands and strangers urge reforms",
-   "url": "https://www.dawn.com/news/2048046/uk-victims-drugged-raped-by-husbands-and-strangers-urge-reforms",
-   "source": "Dawn",
-   "published": "2026-11-30T03:28:47Z",
-   "excerpt": "LONDON: When Laura Bishop discovered in 2021 that her husband had been drugging and raping her in their British home while inviting strangers to join in, she thought it had only ever happened to her. “There had been no other cases in the media” at the time…",
-   "topics": [
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Malaysian premier postpones Bangladesh visit, citing political violence",
-   "url": "https://tribune.com.pk/story/2643129/malaysian-premier-postpones-bangladesh-visit-citing-political-violence",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T03:22:34Z",
-   "excerpt": "Anwar cites arson attack on home of former interim leader Muhammad Yunus among reasons for postponement",
-   "topics": [
-    "international"
-   ],
-   "also": []
-  },
-  {
-   "title": "Aleema Khan's detention extended until December 19, LHC told",
-   "url": "https://tribune.com.pk/story/2643128/aleema-khans-detention-extended-until-december-19-lhc-told",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T03:20:51Z",
-   "excerpt": "Govt argues petition is ineffective as petitioner has not challenged the new notification extending her detention",
-   "topics": [],
-   "also": [
-    {
-     "source": "Dawn",
-     "url": "https://www.dawn.com/news/2048109/aleema-khans-preventive-detention-extended-until-dec-19-punjab-govt-informs-lhc"
-    }
-   ]
-  },
-  {
-   "title": "KSE-100 sheds over 400 points as selling spreads across key sectors",
-   "url": "https://tribune.com.pk/story/2643127/kse-100-sheds-over-400-points-as-selling-spreads-across-key-sectors",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T03:10:53Z",
-   "excerpt": "PSX retreats despite rally in Asian markets as selling witnessed across automobile assemblers, fertiliser",
-   "topics": [
-    "economy"
-   ],
-   "also": []
-  },
-  {
-   "title": "Bridging digital usage gap",
-   "url": "https://www.dawn.com/news/2047965/bridging-digital-usage-gap",
-   "source": "Dawn",
-   "published": "2026-11-30T03:07:49Z",
-   "excerpt": "A farmer may live within mobile broadband coverage but lack a smartphone to access agricultural guidance or market information. A woman may have internet access in her household but no personal device or the confidence to use digital services independently. A…",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "Pakistan's gold market in defiance: Sharp fall in prices does not translate to high demand",
-   "url": "https://www.dawn.com/news/2048079/pakistans-gold-market-in-defiance-sharp-fall-in-prices-does-not-translate-to-high-demand",
-   "source": "Dawn",
-   "published": "2026-11-30T03:04:44Z",
-   "excerpt": "",
-   "topics": [],
-   "also": []
-  },
-  {
-   "title": "President summons NA session tomorrow",
-   "url": "https://www.dawn.com/news/2048016/president-summons-na-session-tomorrow",
-   "source": "Dawn",
-   "published": "2026-11-30T03:03:42Z",
-   "excerpt": "ISLAMABAD: President Asif Ali Zardari has summoned National Ass­embly (NA) to meet tomorrow (Tuesday) at 5pm for a session expected to run through Dec 24 as the government prepares to take up key legislation. According to the Presidency, the president has…",
    "topics": [
     "politics"
    ],
