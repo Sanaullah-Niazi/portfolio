@@ -1,11 +1,6 @@
 {
- "updated": "2026-12-27T10:41:44Z",
+ "updated": "2026-12-28T12:23:24Z",
  "sources": [
-  {
-   "name": "IACR Jobs",
-   "home": "https://iacr.org/jobs/",
-   "count": 16
-  },
   {
    "name": "Max Planck Society",
    "home": "https://www.mpg.de/career",
@@ -24,7 +19,7 @@
   {
    "name": "The Chronicle of Higher Education Jobs",
    "home": "https://jobs.chronicle.com",
-   "count": 2
+   "count": 1
   },
   {
    "name": "Inside Higher Ed Careers",
@@ -75,6 +70,11 @@
    "name": "Mid Sweden University",
    "home": "https://miun.varbi.com/en/",
    "count": 0
+  },
+  {
+   "name": "jobRxiv",
+   "home": "https://jobrxiv.org",
+   "count": 6
   },
   {
    "name": "Times Higher Education Jobs",
@@ -140,7 +140,7 @@
    "posted": "2026-12-01",
    "deadline": "2027-01-04",
    "rolling": false,
-   "seen": "2026-12-27",
+   "seen": "2026-12-28",
    "excerpt": "£38,448 to £46,970 per annum: UNIVERSITY OF SURREY: The Computer Science Research Centre at the University of Surrey is seeking to recruit an outstanding research fellow ... Surrey, United Kingdom",
    "page_checked": "2026-12-01",
    "official": ""
@@ -253,7 +253,7 @@
    "posted": "2026-11-12",
    "deadline": "2027-01-10",
    "rolling": false,
-   "seen": "2026-12-26",
+   "seen": "2026-12-28",
    "excerpt": "Postdoctoral Research Fellow in Privacy-Preserving Cryptography MathQuEST Postdoctoral Researcher on post-quantum cryptography This Postdoctoral position at Monash University is to undertake research on post-quantum cryptography as part of the ARC Centre of Excellence in…",
    "page_checked": "2026-11-12",
    "official": ""
@@ -330,7 +330,7 @@
    "posted": "2026-12-18",
    "deadline": "2027-01-17",
    "rolling": false,
-   "seen": "2026-12-27",
+   "seen": "2026-12-28",
    "excerpt": "$132,533 - $157,381 + 17% superannuation : UNIVERSITY OF SYDNEY: We are currently seeking a Postdoctoral Research Fellow to contribute to the partnership's Capturing Value from Soil Security project. Narrabri, Australia",
    "page_checked": "2026-12-18",
    "official": ""
@@ -405,7 +405,7 @@
    "posted": "2026-11-12",
    "deadline": "2027-02-15",
    "rolling": false,
-   "seen": "2026-12-27",
+   "seen": "2026-12-28",
    "excerpt": "University of Skövde Masters Degree Deadline: 15 Jan/15 Feb 2027 (annual) Study in: Sweden Course starts August 2027 Brief description: The University of Skövde Master’s Scholarships, funded by the Swedish Council for Higher Education, help citizens of countries outside the…",
    "page_checked": "2026-11-12",
    "official": ""
@@ -448,25 +448,6 @@
    "excerpt": "Texas A&M University - Central Texas: Job TitlePostdoctoral Researcher/Assistant Research Scientist – AI, Cybersecurity & High-Performance Research ComputingAgencyTexas A&M University - Ce Killeen, TX",
    "page_checked": "2026-11-01",
    "official": "https://www.tamuct.edu/human-resources/employment-opportunities.html"
-  },
-  {
-   "id": "fa3fa8967e80",
-   "title": "Virginia Tech: Research Associate or Research Scientist, Cyber Security",
-   "url": "https://jobs.chronicle.com/job/38065831/research-associate-or-research-scientist-cyber-security/?TrackID=10&utm_source=rss&utm_medium=feed&utm_campaign=general",
-   "source": "The Chronicle of Higher Education Jobs",
-   "level": "postdoc",
-   "fields": [
-    "general"
-   ],
-   "region": "usa",
-   "country": "US",
-   "posted": "2026-11-12",
-   "deadline": "",
-   "rolling": false,
-   "seen": "2026-12-27",
-   "excerpt": "Competitive Salary: Virginia Tech: Job Description With a presence in both Blacksburg and Washington D.C. metro areas, the Virginia Tech National Security Institute (VNTSI) serves Arlington, Virginia, United States",
-   "page_checked": "2026-11-14",
-   "official": ""
   },
   {
    "id": "38df616c1734",
@@ -605,9 +586,9 @@
    "official": ""
   },
   {
-   "id": "3de2c5c45132",
+   "id": "918475bda115",
    "title": "Doktorand inom läckagemedveten verifiering av kryptografiska protokoll",
-   "url": "https://kth.varbi.com/en/what:job/jobID:996608/",
+   "url": "https://kth.varbi.com/se/what:job/jobID:996608/",
    "source": "KTH Royal Institute of Technology",
    "level": "phd",
    "fields": [
@@ -618,10 +599,10 @@
    "posted": "2026-12-02",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-27",
+   "seen": "2026-12-28",
    "excerpt": "Projektbeskrivning Forskarutbildningsämne: Datalogi KTH söker en doktorand till projektet LEAKGUARD, som undersöker hur processorers beteende kan äventyra säkerhet och integritetsskydd i implementationer av kryptografiska protokoll. Forskningen behandlar läckage av…",
-   "page_checked": "2026-12-23",
-   "official": "https://kth.varbi.com/en/what:job/jobID:996608/"
+   "official": "https://kth.varbi.com/se/what:job/jobID:996608/",
+   "page_checked": "2026-12-28"
   },
   {
    "id": "52267ab7d108",
@@ -678,15 +659,15 @@
    "posted": "2026-12-08",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-26",
+   "seen": "2026-12-28",
    "excerpt": "Research Fellow In Systems And Control School of Electrical and Electronic Engineering is one of the founding Schools of the Nanyang Technological University. Built on a culture of excellence, the School is renowned for its high academic standards and research. With over 3,000…",
    "page_checked": "2026-12-08",
    "official": ""
   },
   {
-   "id": "421203d4ddb5",
+   "id": "7330aec2e6be",
    "title": "Postdoktor inom cybersäker reglering av autonoma system",
-   "url": "https://kth.varbi.com/en/what:job/jobID:1002302/",
+   "url": "https://kth.varbi.com/se/what:job/jobID:1002302/",
    "source": "KTH Royal Institute of Technology",
    "level": "postdoc",
    "fields": [
@@ -697,10 +678,10 @@
    "posted": "2026-12-15",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-27",
+   "seen": "2026-12-28",
    "excerpt": "Arbetsuppgifter Hur skyddar vi autonoma system mot cyberattacker som riktas mot deras reglersystem? Sådana attacker kan skada både människor och miljö. Vi söker en postdoktor till DYNACON, ett WASP NEST-projekt som samlar forskargrupper vid KTH, Lunds universitet och Linköpings…",
-   "page_checked": "2026-12-23",
-   "official": "https://kth.varbi.com/en/what:job/jobID:1002302/"
+   "official": "https://kth.varbi.com/se/what:job/jobID:1002302/",
+   "page_checked": "2026-12-28"
   },
   {
    "id": "061de5047cd5",
@@ -716,7 +697,7 @@
    "posted": "2026-12-16",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-27",
+   "seen": "2026-12-28",
    "excerpt": "Beskrivning av verksamheten Avdelningen för säkerhets- och nätverkssystem vid Institutionen för elektro- och informationsteknik vid Lunds Tekniska Högskola, LTH, Lunds universitet, bedriver forskning inom kryptografi, datorsäkerhet, kommunikationsnät och artificiell intelligens.…",
    "page_checked": "2026-12-18",
    "official": "https://lu.varbi.com/en/what:job/jobID:994272/"
@@ -735,7 +716,7 @@
    "posted": "2026-12-17",
    "deadline": "",
    "rolling": true,
-   "seen": "2026-12-27",
+   "seen": "2026-12-28",
    "excerpt": "University at Albany: Category:: Faculty Subscribe:: Department:: Cybersecurity - 04042 Locations:: Albany, NY Posted:: Oct 6, 2026 Closes:: Open Until Filled Type:: Full- Albany, NY",
    "page_checked": "2026-12-18",
    "official": ""
@@ -756,7 +737,7 @@
    "posted": "2026-12-18",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-26",
+   "seen": "2026-12-28",
    "excerpt": "Postdoc in Systems Security and Privacy We invite applications for a post-doctoral research position with the Secure Systems Group (SSG) group at EECS/SCS. We are looking for a highly motivated individual with a very strong background and interest in systems security and…",
    "page_checked": "2026-12-19",
    "official": ""
@@ -775,7 +756,7 @@
    "posted": "2026-12-18",
    "deadline": "",
    "rolling": false,
-   "seen": "2026-12-26",
+   "seen": "2026-12-28",
    "excerpt": "Doctoral Student in Electrical Engineering Focusing Towards Post-Quantum Cryptography Lund University was founded in 1666 and is repeatedly ranked among the world's top universities. The University has around 46,000 students and 8,500 staff based in Lund, Helsingborg, and Malmö.…",
    "page_checked": "2026-12-19",
    "official": ""
@@ -830,10 +811,10 @@
    ],
    "region": "usa",
    "country": "US",
-   "posted": "2026-12-27",
+   "posted": "2026-12-28",
    "deadline": "",
    "rolling": true,
-   "seen": "2026-12-27",
+   "seen": "2026-12-28",
    "excerpt": "Houston, Texas, Department : INFO SCI TECHNOLOGY Salary : Commensurate with Experience/Education Description : Possesses, understands, and applies a comprehensive knowledge in area of specialization. Develops understanding and skills to allow for completion of assignments that…",
    "page_checked": "2026-11-01",
    "official": ""
@@ -841,327 +822,327 @@
  ],
  "programs": {
   "sfs": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "cispa-phd": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "mpi-sp": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "cyberus": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "ncsc-ace": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "isc2-scholarships": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "wicys": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "google-phd": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "msr-phd": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "nvidia-fellowship": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "apple-aiml": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "ellis-phd": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "ercim": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "msca-dn": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "mbzuai": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "kaust": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "chevening": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "commonwealth": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "gates-cambridge": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "rhodes": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "daad": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "erasmus-mundus": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "swiss-excellence": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "eth-esop": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "eiffel": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "si-scholarship": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "stipendium-hungaricum": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "fulbright": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "nsf-grfp": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "knight-hennessy": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "csc": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "hkpfs": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "mext": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "gks": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "singa": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
-   "fails": 1
+   "fails": 0
   },
   "hec": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "turkiye": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "australia-awards": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-hec": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-hec-portal": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-daad-pk": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-usefp": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-peef": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-euraxess": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-msca": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-daad-db": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-jobsacuk": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-findaphd": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-findamasters": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-academictransfer": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-academicpositions": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-universitypositions": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-scholarshipportal": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-research-germany": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-studyinnl": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-studyinfinland": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-studyinsweden": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-campusfrance": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-canada": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-manaaki": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-studyinjapan": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-studyinkorea": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-campuschina": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-worldbank": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   },
   "dir-iacr": {
-   "checked": "2026-12-27",
+   "checked": "2026-12-28",
    "ok": true,
    "fails": 0
   }
